@@ -1,4 +1,4 @@
-[[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware) DVS provides [Centaurus|DVS_Centaurus]]HD capture card for [End-User Applications and Hardware](/End-User_Applications_and_Hardware).
+DVS provides [Centaurus|DVS_Centaurus]] HD capture card for [[End-User Applications and Hardware]].
 
 Digitale Videosysteme - DVS
 ---------------------------
