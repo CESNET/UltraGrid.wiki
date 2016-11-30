@@ -1,4 +1,4 @@
-Centaurus is the new video I/O single board solution from [[DVS](/DVS). Combining the proven technologies from the popular SDStationOEM and [HDStationOEM](/HDStationOEM) boards, Centaurus offers developers even more flexibility, power and reliability. Based on [PCI-X](/Wikipedia:PCI-X) bus architecture, Centaurus supports all video formats from standard definition, PAL and NTSC, through high definition to full 2K film resolution. Developers will appreciate the flexibility of the tried and tested [DVS API](/DVS_API). In addition Centaurus supports [OpenMLTM|OpenMLTM]]and is, of course, shipped with a DVS software developer kit.
+Centaurus is the new video I/O single board solution from [[DVS]]. Combining the proven technologies from the popular SDStationOEM and [HDStationOEM](/HDStationOEM) boards, Centaurus offers developers even more flexibility, power and reliability. Based on [PCI-X](/Wikipedia:PCI-X) bus architecture, Centaurus supports all video formats from standard definition, PAL and NTSC, through high definition to full 2K film resolution. Developers will appreciate the flexibility of the tried and tested [[DVS API]]. In addition Centaurus supports [[OpenMLTM]] and is, of course, shipped with a DVS software developer kit.
 
 ![Centaurus board](Media/Centaurus15x10_300.jpg) 
 
@@ -6,9 +6,9 @@ Centaurus is the new video I/O single board solution from [[DVS](/DVS). Combinin
 
 More information can be found [manufacturers website](http://www.dvs.de/english/products/oem/centaurus.html). Estimated retail price is around 7.000 EUR.
 
-I've checked what architectures are supported with this card under Linux. [[Olivier Gappa|DVS#Contact_information]]told me, they support IA32, IA64, and AMD64. They also support additional 64-bit platforms like Irix and they are not planning to support \*BSD. The drivers are provided as binaries, but they should be able to link to any custom kernel - reportedly.
+I've checked what architectures are supported with this card under Linux. [[Olivier Gappa|DVS#Contact-information]] told me, they support IA32, IA64, and AMD64. They also support additional 64-bit platforms like Irix and they are not planning to support \*BSD. The drivers are provided as binaries, but they should be able to link to any custom kernel - reportedly.
 
-Finally, they have measured [latency of the processing](/HD_card_latencies), which depends on mode to some extent, but on average, it's about 6us. They also claim to be the lowest latency card on the market.
+Finally, they have measured [[latency of the processing|HD-card-latencies]], which depends on mode to some extent, but on average, it's about 6us. They also claim to be the lowest latency card on the market.
 
 Documentation
 -------------
