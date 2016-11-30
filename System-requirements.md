@@ -11,12 +11,12 @@ Recommended Setup:
     -   Tested version: 2x 2-core Opteron CPUs,64-bit Ubuntu (both latest and LTS), Fedora, Debian and openSUSE
 -   OpenGL3 - compatible card
     -   Proprietary drivers strongly recommended
-    -   DXT compression on GPU requires OpenGL 3.1. DXT decompress needs GL_EXT_texture_compression_s3tc - if use Linux and Intel graphics, please read a note [here](/Compression_Settings#DXT_Compression).
+    -   DXT compression on GPU requires OpenGL 3.1. DXT decompress needs GL_EXT_texture_compression_s3tc - if use Linux and Intel graphics, please read a note [[here|Compression_Settings#DXT_Compression]].
 -   JPEG compression requires a CUDA-capable NVidia GPU with compute capability &gt;= 2.0 (eg. NVidia GeForce 4xx or newer)
 -   For uncompressed 1.5Gbps streams (either sending or receiving), 10GbE network interface card is needed
     -   we test with PCIe Myricom 10GbE
--   For SDI send/recieve capabilities, [[AJA, Blackmagick, Bluefish444, DELTACAST, DVS|Tested_cards]]card is required
--   for most recommended and tested HW configurations please refer [this page](/Tested_HW_configurations)
+-   For SDI send/recieve capabilities, [[AJA, Blackmagick, Bluefish444, DELTACAST, DVS|Tested-cards]]card is required
+-   for most recommended and tested HW configurations please refer [[this page|Tested_HW_configurations]]
 
 ### Software
 
@@ -29,8 +29,6 @@ You will need this software (in brackets are optional features for which you'll 
     -   GLUT (preferably freeglut)
 -   DVS SDK/Blackmagic drivers/DELTACAST SDK
 -   NVIDIA CUDA Toolkit (JPEG)
-
-<!-- -->
 
 -   devel packages of these need to be installed as well
 
