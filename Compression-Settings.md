@@ -37,7 +37,7 @@ The resulting command
 
 Decompression is done automatically, but the reciever is required to use the OpenGL display.
 
-**Note:** To see preliminaries for RTDXT please see the [[preliminaries|UltraGrid-Preliminaries]] page.
+**Note:** To see preliminaries for RTDXT please see the [[preliminaries|System-Requirements]] page.
 
 **Note 2:** With Intel graphics card on Linux you need to explicitly enable DXT support which is disabled in the open-source driver for patenting issues. This can be done eg. by installing **libtxc-dxtn-s2tc0** package on Ubuntu.
 

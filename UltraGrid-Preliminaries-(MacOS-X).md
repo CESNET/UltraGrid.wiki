@@ -1,4 +1,4 @@
-This page lists recommended and minimal hardware requirements as well as the software requirements for MacOS X installation of [[[UltraGrid|UltraGrid).(For Linux preliminaries, click [here|UltraGrid-Preliminaries-(Linux)]]]].
+This page lists recommended and minimal hardware requirements as well as the software requirements for MacOS X installation of UltraGrid. (For Linux preliminaries, click [[here|UltraGrid-Preliminaries-(Linux)]].
 
 ### Hardware
 

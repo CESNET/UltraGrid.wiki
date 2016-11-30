@@ -1,4 +1,4 @@
-This page lists recommended and minimal hardware requirements as well as the software requirements for Linux installation of [[UltraGrid](/UltraGrid).(For MacOS X preliminaries, click [here|UltraGrid-Preliminaries-(MacOS-X))]].
+This page lists recommended and minimal hardware requirements as well as the software requirements for Linux installation of UltraGrid. (For MacOS X preliminaries, click [[here|UltraGrid-Preliminaries-(MacOS-X))]].
 
 ### Hardware
 
@@ -24,7 +24,5 @@ You will need these software (in brackets are is a optional feature for which yo
 -   OpenGL (RTDXT sender or OpenGL display on receiver)
 -   GLEW library (DXT sender)
 -   DVS SDK/Blackmagic drivers/Quad drivers
-
-<!-- -->
 
 -   devel packages needs to be installed as well
