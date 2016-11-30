@@ -1,4 +1,4 @@
-![Title Image](Media/MainPage.jpg )
+![Title Image](Media/MainPage.jpg)
 
 **UltraGrid from Laboratory of [Advanced Networking Technologies (SITOLA)](http://www.sitola.cz/)** is a software implementation of high-quality low-latency video and audio transmissions using commodity PC and Mac hardware. UltraGrid uses uncompressed or very low compression-ratio streams to achieve up to 8K resolution with as low as 100ms end-to-end latency. UltraGrid is used, among others in areas like collaborative environments, medical cinematography, broadcasting application and various educational activities.
 
@@ -17,7 +17,7 @@ Features
 -   CUDA accelerated JPEG compression
 -   Libavcodec-backed compressions
 -   Runs on OS X, Windows, and various Linux distributions
--   Support for various [[HD/3G/6G-SDI and HDMI cards|Tested-cards]] (AJA, BlackMagic, BlueFish444, Deltacast, DVS), generic capture APIs (DShow, AVFoundation, V4L2), and computer screen capture
+-   Support for various [HD/3G/6G-SDI and HDMI cards](/Tested_cards "wikilink") (AJA, BlackMagic, BlueFish444, Deltacast, DVS), generic capture APIs (DShow, AVFoundation, V4L2), and computer screen capture
 -   Support for system audio, JACK or SDI-embeeded sound
 -   Dual-link transmission mode (sending via two different routs to achieve larger bandwidth)
 -   [iHDTV](http://www.washington.edu/ihdtv/) compatibility mode
