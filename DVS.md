@@ -48,5 +48,5 @@ Digitale Videosysteme - DVS
 DVS Products
 ------------
 
--   [[Centaurus|DVS-Centaurus]]
--   [[HDStationOEM|HDStationOEM]]
+-   [[DVS Centaurus]]
+-   [[DVS HDStationOEM]]
