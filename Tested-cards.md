@@ -1,0 +1,46 @@
+We have successfully tested and used following I/O devices:
+
+### SDI/DVI/HDMI capture/monitor cards
+
+-   AJA Kona 3/3G/4 (Linux and Mac<sup>\[1\]</sup>, currently capture only)
+
+<!-- -->
+
+-   BlackMagic Design DeckLink 4K Extreme
+-   BlackMagic Design DeckLink HD Extreme 3D+
+-   BlackMagic Design DeckLink Mini Monitor/Recorder
+-   BlackMagic Design DeckLink Pro HD PCIe
+-   BlackMagic Design DeckLink Quad
+-   BlackMagic Design Intensity/Intensity Pro/Intensity Shuffle
+-   BlackMagic Design MultiBridge PCIe
+-   BlackMagic UltraStudio Pro/Thunderbolt
+
+<!-- -->
+
+-   Bluefish444 4K Epoch|SuperNova
+
+<!-- -->
+
+-   DELTACAST DELTA-3G-e 22
+-   DELTACAST DELTA-dvi-e 20
+-   DELTACAST DELTA-hd4k-elp
+
+<!-- -->
+
+-   DVS Centaurus
+-   DVS Centaurus II
+
+<!-- -->
+
+-   Magewell Pro Capture AIO 4K Plus
+-   Magewell Pro Capture AIO
+
+### Videoconferencing systems
+
+-   Logitech CC3000e (Linux - V4L2+ALSA, MSW - DirectShow+Portaudio, OS X - AV Foundation+CoreAudio)
+
+### Webcams
+
+-   Logitech C920 (V4L2, AV Foundation, DirectShow)
+
+\[1\] For Windows support please contact us

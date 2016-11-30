@@ -1,0 +1,45 @@
+UltraGrid is bundled with a packet reflector. There are 2 flavors of reflector - first is **hd-rum** (located in directory hd-rum-multi), which a simple packet reflector that retransmits a received flow to multiple recepients. Second is **hd-rum-transcode** which is capable of transcoding data flows and changing other parameters of flow.
+
+### Hd-rum
+
+Syntax is as following:
+
+`hd-rum 8M 5004 receiver1 receiver2 ...`
+
+where 8M is buffer size and 5004 port (default UltraGrid video port). For audio you'd need use reflector for UltraGrid audio port as well (default is 5006):
+
+`hd-rum 8M 5006 receiver1 receiver2 ...`
+
+### Hd-rum-transcode
+
+The other reflector, called **hd-rum-transcode**, is more powerful. It is capable of transcoding the received video as well as simply retransmitting packets (in a similar way as hd-rum does):
+
+`hd-rum-transcode `<global_opts>` 8M 5004 `<host1_opts>` `<host1>` `<host2_opts>` `<host2>` ... `<hostn_opts>` `<hostn>
+
+Sample usage is:
+
+`hd-rum-transcode 8M 5004 -c libavcodec:codec=H.264 receiver1 receiver2 -m 9000 -c jpeg receiver3`
+
+In this setup, first two arguments are mandatory with following meaning:
+
+-   buffer size (here 8M, so 8 MBytes)
+-   port to listen to
+
+Furthermore:
+
+1.  *receiver1* receives video transcoded to H.264
+2.  *receiver2* receives unaltered data as it is sent by sender to reflector
+3.  *receiver3* gets JPEG data in with Jumbo frames
+
+Options are (always precede host address which they relate to):
+
+-   -P <port> - TX port to be used
+-   -c <compression> - compression
+
+Following options will be used only if '-c' parameter is set:
+
+-   -m <mtu> - MTU size
+-   -l <limiting_bitrate> - bitrate to be shaped to
+-   -f <fec> - FEC that will be used for transmission.
+
+For more info refer to [this page](/Transcoding_reflector "wikilink").
