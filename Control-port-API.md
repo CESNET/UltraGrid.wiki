@@ -48,9 +48,9 @@ Thereafter, if you change first port to a transcoder, you can change compression
 
 You can also add and remove hosts to reflector by commands:
 
-`root delete-port `<id>
-`root create-port `<host>`:`<tx_port>` `<compression>
-`root create-port `<host>`:`<tx_port>
+     root delete-port <id>
+     root create-port <host>:<tx_port> <compression>
+     root create-port <host>:<tx_port>
 
 -   First command removes port with index <index>. Keep in mind that after that, ports' indices of <index>+1 and higher are decremented by one.
 -   Second command appends new output port to the list. By default it is in transcoding mode with compression <compression> (can be "none").
@@ -78,7 +78,7 @@ SSRC reset of RTP stream can be done with following command:
 
 or
 
-`port `<n>` reset-ssrc`
+`port <n> reset-ssrc`
 
 for transcoding reflector's port <n>
 
@@ -124,7 +124,7 @@ to select first input (indexed from zero)
 
 UltraGrid can change video postprocessor on fly with following command:
 
-`postprocss `<new_video_postprocess>
+`postprocss <new_video_postprocess>`
 
 eg.
 
@@ -142,7 +142,7 @@ When you do not want to use any video postprocessor, use following command
 
 Following commands will work on sender only and should not be send to receiver or combined sender/receiver:
 
-`sender-port `<TXport>`|`<videoRXport>`:`<videoTXport>`|`<videoRXport>`:`<videoTXport>`:`<audioRXport>`:`<audioTXport>
+    sender-port <TXport> | <videoRXport>:<videoTXport>|<videoRXport>:<videoTXport>:<audioRXport>:<audioTXport>
 
 Sets requested destination port (optionally specifying source port and ports for audio).
 
@@ -153,7 +153,7 @@ Sets requested receiver address.
 
 #### Receiver only
 
-`receiver-port `<RXport>`|`<videoRXport>`:`<audioRXport>
+    receiver-port <RXport>|<videoRXport>:<audioRXport>
 
 Sets source port for received video (audio).
 
@@ -177,14 +177,13 @@ to disable it.
 Statistics are reported per frame and cumulatively.
 
 Format (sender):
-
-`stats SEND `<port_id>` bufferId `<num>` droppedFrames `<num>` nanoPerFrameActual `<num>` nanoPerFrameExpected `<num>` sendBytesTotal `<num>` timestamp `<millis_since_unix_epoch>` compressMillis `<num>
+     stats SEND <port_id> bufferId <num> droppedFrames <num> nanoPerFrameActual <num> nanoPerFrameExpected <num> sendBytesTotal <num> timestamp <millis_since_unix_epoch> compressMillis <num>
 
 where <port_id> is identifier of output port - *default* for UltraGrid, *<host>:<port>* for every output port of transcoding reflector.
 
 Format (receiver):
 
-`stats RECV bufferId `<num>` expectedPackets `<num>` receivedPackets `<num>` expectedBytes `<num>` receivedBytes `<num>` isCorrupted `<num>` isDisplayed `<num>` timestamp `<millis_since_unix_epoch>` nanoPerFrameDecompress `<num>` nanoPerFrameExpected `<num>` reportedFrames `<num>
+`stats RECV bufferId <num> expectedPackets <num> receivedPackets <num> expectedBytes <num> receivedBytes <num> isCorrupted <num> isDisplayed <num> timestamp <millis_since_unix_epoch> nanoPerFrameDecompress <num> nanoPerFrameExpected <num> reportedFrames <num>`
 
 #### Packet reflector
 
@@ -192,6 +191,6 @@ Statistics are reported in 5 second interval.
 
 Format
 
-`stats FWD receivedBytes `<num>` receivedPackets `<num>` timestamp `<millis_since_unix_epoch>`[ portList `<port_list>`]`
+`stats FWD receivedBytes <num> receivedPackets <num> timestamp <millis_since_unix_epoch>[portList <port_list>]`
 
 where *<port_list>* is a comma separated list of output ports in format *<host>:<port>*, eg. *h1.example.org:5004,h2.example.com:8000*. If *<port_list>* is empty (no active output ports), the keyword *portList* is omitted from the line.
