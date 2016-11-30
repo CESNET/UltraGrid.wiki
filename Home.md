@@ -23,4 +23,4 @@ Features
 -   [iHDTV](http://www.washington.edu/ihdtv/) compatibility mode
 -   3D support
 -   Flexible [RTP-based format](http://www.sitola.cz/files/4K-packet-format.pdf) for HD/2K/4K video
--   for list of recent changes in UltraGrid code see [here](http://seth.ics.muni.cz/gitweb/?p=ultragrid.git;a=blob;f=NEWS;hb=master)
+-   for list of recent changes in UltraGrid code see [here](https://github.com/CESNET/UltraGrid/commits/master)
