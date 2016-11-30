@@ -6,4 +6,4 @@ To add audio support, navigate to the `portaudio` directory and compile it
 ` ./configure`
 ` make`
 
-UltraGrid will automatically recognize the compiled files. You may continue with [UltraGrid setup](/UltraGrid_Setup_(Linux)#Additional_modules "wikilink").
+UltraGrid will automatically recognize the compiled files. You may continue with [UltraGrid setup](/UltraGrid_Setup_(Linux)#Additional_modules).

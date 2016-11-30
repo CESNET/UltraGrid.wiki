@@ -9,7 +9,7 @@ Documents
 Internals
 ---------
 
--   [Adding new modules](/Adding_new_modules "wikilink")
+-   [Adding new modules](/Adding_new_modules)
 
 API changes
 -----------
@@ -32,7 +32,7 @@ C structure audio_frame2 (replacing older audio_frame) is entirely rewritten to 
 Other
 -----
 
--   [Control port API](/Control_port_API "wikilink")
--   [Transcoding reflector](/Transcoding_reflector "wikilink")
--   [H.264 testing](/H.264_testing "wikilink")
--   [Capabilities output format](/Capabilities_output_format "wikilink")
+-   [Control port API](/Control_port_API)
+-   [Transcoding reflector](/Transcoding_reflector)
+-   [H.264 testing](/H.264_testing)
+-   [Capabilities output format](/Capabilities_output_format)

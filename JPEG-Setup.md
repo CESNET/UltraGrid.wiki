@@ -39,4 +39,4 @@ You should verify if JPEG is going to be compiled from the script output. Look f
 ` JPEG ........................ yes`
 ` <--- output omitted -->`
 
-If you have supported NVidia Toolkit and have passed its output to the script (if needed) and you still don't see JPEG support enabled, consider [reporting a bug](/Reporting_bugs "wikilink").
+If you have supported NVidia Toolkit and have passed its output to the script (if needed) and you still don't see JPEG support enabled, consider [reporting a bug](/Reporting_bugs).

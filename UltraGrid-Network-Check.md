@@ -50,7 +50,7 @@ Check whether the path between sender and reciever supports jumbo frames.
 
 <!-- -->
 
--   check whether the buffers are set correctly with `sysctl`. The directions to set them can be found at the appropriate [setup page](/Setup_UltraGrid "wikilink")
+-   check whether the buffers are set correctly with `sysctl`. The directions to set them can be found at the appropriate [setup page](/Setup_UltraGrid)
 
 <!-- -->
 

@@ -1,1 +1,1 @@
-1.  REDIRECT [DeckLink Setup (Linux)](/DeckLink_Setup_(Linux) "wikilink")
+1.  REDIRECT [DeckLink Setup (Linux)](/DeckLink_Setup_(Linux))

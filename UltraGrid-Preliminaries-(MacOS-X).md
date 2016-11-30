@@ -1,4 +1,4 @@
-This page lists recommended and minimal hardware requirements as well as the software requirements for MacOS X installation of [UltraGrid](/UltraGrid "wikilink").(For Linux preliminaries, click [here](/UltraGrid_Preliminaries_(Linux) "wikilink")).
+This page lists recommended and minimal hardware requirements as well as the software requirements for MacOS X installation of [UltraGrid](/UltraGrid).(For Linux preliminaries, click [here](/UltraGrid_Preliminaries_(Linux))).
 
 ### Hardware
 
@@ -18,4 +18,4 @@ This page lists recommended and minimal hardware requirements as well as the sof
 
 ### Download
 
-You may download UltraGrid [here](/Download_UltraGrid_(MacOS_X) "wikilink") or check it's performance [here](/UltraGrid_Performance_(MacOS_X) "wikilink").
+You may download UltraGrid [here](/Download_UltraGrid_(MacOS_X)) or check it's performance [here](/UltraGrid_Performance_(MacOS_X)).

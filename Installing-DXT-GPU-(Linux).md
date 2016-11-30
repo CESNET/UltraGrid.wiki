@@ -1,1 +1,1 @@
-1.  REDIRECT [RTGPU Setup (Linux)](/RTGPU_Setup_(Linux) "wikilink")
+1.  REDIRECT [RTGPU Setup (Linux)](/RTGPU_Setup_(Linux))

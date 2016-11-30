@@ -1,1 +1,1 @@
-1.  REDIRECT [UltraGrid Setup (Linux)](/UltraGrid_Setup_(Linux) "wikilink")
+1.  REDIRECT [UltraGrid Setup (Linux)](/UltraGrid_Setup_(Linux))

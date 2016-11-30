@@ -1,1 +1,1 @@
-1.  REDIRECT [Demos](/Demos "wikilink")
+1.  REDIRECT [Demos](/Demos)

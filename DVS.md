@@ -1,4 +1,4 @@
-[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware "wikilink") DVS provides [Centaurus](/DVS_Centaurus "wikilink") HD capture card for [End-User Applications and Hardware](/End-User_Applications_and_Hardware "wikilink").
+[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware) DVS provides [Centaurus](/DVS_Centaurus) HD capture card for [End-User Applications and Hardware](/End-User_Applications_and_Hardware).
 
 Digitale Videosysteme - DVS
 ---------------------------
@@ -48,5 +48,5 @@ Digitale Videosysteme - DVS
 DVS Products
 ------------
 
--   [Centaurus](/DVS_Centaurus "wikilink")
--   [HDStationOEM](/HDStationOEM "wikilink")
+-   [Centaurus](/DVS_Centaurus)
+-   [HDStationOEM](/HDStationOEM)

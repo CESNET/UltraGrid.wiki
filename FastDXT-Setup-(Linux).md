@@ -13,4 +13,4 @@ Enter the FastDXT directory and compile it:
 ` cd FastDXT/`
 ` make`
 
-The feature will be automatically recognized by UltraGrid. You may proceed with the [UltraGrid setup](/UltraGrid_Setup_(Linux)#Additional_modules "wikilink").
+The feature will be automatically recognized by UltraGrid. You may proceed with the [UltraGrid setup](/UltraGrid_Setup_(Linux)#Additional_modules).

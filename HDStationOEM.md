@@ -1,1 +1,1 @@
-1.  REDIRECT [DVS HDStationOEM](/DVS_HDStationOEM "wikilink")
+1.  REDIRECT [DVS HDStationOEM](/DVS_HDStationOEM)

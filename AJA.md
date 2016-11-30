@@ -1,6 +1,6 @@
-[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware "wikilink") __TOC__
+[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware) __TOC__
 
-AJA provides hardware convertors for [End-User Applications and Hardware](/End-User_Applications_and_Hardware "wikilink"), namely [AJA HD10A](/AJA_HD10A "wikilink") and [AJA HDP](/AJA_HDP "wikilink").
+AJA provides hardware convertors for [End-User Applications and Hardware](/End-User_Applications_and_Hardware), namely [AJA HD10A](/AJA_HD10A) and [AJA HDP](/AJA_HDP).
 
 ### Contact information
 
@@ -16,4 +16,4 @@ Document Library
 ----------------
 
 -   [AJA Converter Line-Up](http://www.aja.com/pdfs/AJA_05CatalogWeb.pdf)
--   [Delay in AJA boxes](http://www.aja.com/pdfs/AJA_pathDelays.pdf) [(local PDF)](/Media:AJA_pathDelays.pdf "wikilink")
+-   [Delay in AJA boxes](http://www.aja.com/pdfs/AJA_pathDelays.pdf) [(local PDF)](wiki/Media/AJA_pathDelays.pdf)

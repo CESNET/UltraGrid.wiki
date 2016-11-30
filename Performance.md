@@ -1,7 +1,7 @@
 UltraGrid Performance
 =====================
 
-This site contains the results of performance tests of [UltraGrid](/UltraGrid "wikilink").
+This site contains the results of performance tests of [UltraGrid](/UltraGrid).
 
 End-to-End Latency
 ------------------
@@ -12,8 +12,8 @@ The following table compares performance of individual cards. The results are me
 
 **Setup:**
 
--   Testing machine: [**hd2**](/UltraGrid_Testbed#hd2 "wikilink")
--   Reference machine: [**hd4**](/UltraGrid_Testbed#hd4 "wikilink") with BlackMagic Decklink HD Extreme
+-   Testing machine: [**hd2**](/UltraGrid_Testbed#hd2)
+-   Reference machine: [**hd4**](/UltraGrid_Testbed#hd4) with BlackMagic Decklink HD Extreme
 -   For the test, we used 1080i HD video at 29.97Fps.
 
 | Card                              | send                   | recieve                |
@@ -32,8 +32,8 @@ The following table compares performance of individual cards. The results are me
 
 **Setup:**
 
--   Testing machine: [**hd7**](/UltraGrid_Testbed#hd7 "wikilink")
--   Reference machine: [**hd4**](/UltraGrid_Testbed#hd4 "wikilink") with BlackMagic Decklink HD Extreme
+-   Testing machine: [**hd7**](/UltraGrid_Testbed#hd7)
+-   Reference machine: [**hd4**](/UltraGrid_Testbed#hd4) with BlackMagic Decklink HD Extreme
 -   For the test, we used 1080i HD video at 29.97Fps.
 
 | Card                         | send                  | recieve                |
@@ -49,8 +49,8 @@ The following table compares performance of individual cards. The results are me
 
 **Setup:**
 
--   Testing machine: [**hd7**](/UltraGrid_Testbed#hd7 "wikilink")
--   Reference machine: [**hd4**](/UltraGrid_Testbed#hd4 "wikilink") with BlackMagic Decklink HD Extreme
+-   Testing machine: [**hd7**](/UltraGrid_Testbed#hd7)
+-   Reference machine: [**hd4**](/UltraGrid_Testbed#hd4) with BlackMagic Decklink HD Extreme
 -   For the test, we used 1080i HD video at 29.97Fps.
 
 | Card                              | send                  | recieve               |
@@ -67,7 +67,7 @@ Compression
 
 ### Performance
 
-Here you can see the performance of individual compression modules (encoding). For the measurement purposes, we used machine [**hd2**](/UltraGrid_Testbed#hd2 "wikilink") running Ubuntu as receiver and [**hd7**](/UltraGrid_Testbed#hd7 "wikilink") as sender. We used Decklink HD Extreme as grabbing cards on both sides. We used a 4k video with increasing framerate to pin down the biggest achievable that still offers fluent video experience.
+Here you can see the performance of individual compression modules (encoding). For the measurement purposes, we used machine [**hd2**](/UltraGrid_Testbed#hd2) running Ubuntu as receiver and [**hd7**](/UltraGrid_Testbed#hd7) as sender. We used Decklink HD Extreme as grabbing cards on both sides. We used a 4k video with increasing framerate to pin down the biggest achievable that still offers fluent video experience.
 
 <table>
 <caption><strong>UYVY, 8bit</strong></caption>
@@ -222,7 +222,7 @@ the same in previous case)</p></td>
 
 ### Latency
 
-We also measured the latency added by the compression modules. For the tests 1080p@30fps was used, compressing at [**hd7**](/UltraGrid_Testbed#hd7 "wikilink") running Ubuntu and decompression done by [**hd2**](/UltraGrid_Testbed#hd2 "wikilink").
+We also measured the latency added by the compression modules. For the tests 1080p@30fps was used, compressing at [**hd7**](/UltraGrid_Testbed#hd7) running Ubuntu and decompression done by [**hd2**](/UltraGrid_Testbed#hd2).
 
 | module           | end-to-end latency                |
 |------------------|-----------------------------------|

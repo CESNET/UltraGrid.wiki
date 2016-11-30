@@ -2,7 +2,7 @@ Ultragrid is a command line application, run either via command *uv* (if you ins
 
 `./uv`
 
-On Mac OS X, you can also run UltraGrid from the application bundle. Bundle creation is described [here](/Setup_UltraGrid_(MacOS_X_source)#Creating_application_bundle "wikilink"). If running from bundle, use whole path to the binary inside the bundle:
+On Mac OS X, you can also run UltraGrid from the application bundle. Bundle creation is described [here](/Setup_UltraGrid_(MacOS_X_source)#Creating_application_bundle). If running from bundle, use whole path to the binary inside the bundle:
 
 *<path_to>***`/uv.app/Contents/MacOS/uv`**
 
@@ -74,8 +74,8 @@ If you want to use **gl**, run this command
 
 ### Advanced sender/reciever settings
 
--   [Duplex](/duplex "wikilink")
--   [Bidirectional simplex](/bidirectional_simplex "wikilink")
+-   [Duplex](/duplex)
+-   [Bidirectional simplex](/bidirectional_simplex)
 
 Advanced Settings
 -----------------

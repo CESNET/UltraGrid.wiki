@@ -1,8 +1,8 @@
 General Information
 -------------------
 
--   Different [resolutions](/resolutions "wikilink")
--   Information on [HD bandwidth](/HD_bandwidth "wikilink")
+-   Different [resolutions](/resolutions)
+-   Information on [HD bandwidth](/HD_bandwidth)
 
 Signal Conversion
 -----------------
@@ -33,8 +33,8 @@ HD Capture Cards
 
 Other HD capture cards available and possibly useful:
 
--   [DVS](/DVS "wikilink")
-    -   [DVS HDStationOEM](/DVS_HDStationOEM "wikilink")
+-   [DVS](/DVS)
+    -   [DVS HDStationOEM](/DVS_HDStationOEM)
 -   [AJA](http://www.aja.com/)
     -   [KONA cards](http://www.aja.com/products_kona.html)
     -   [XENA cards](http://www.aja.com/products_xena.html)
@@ -45,7 +45,7 @@ Other HD capture cards available and possibly useful:
 -   [bluefish444](http://www.bluefish444.com/)
     -   [HD|Fury *et al.* cards](http://www.bluefish444.com/support/oem/)
 
-However, these cards are usually intended for editing and thus not optimized for latency. Mike Wellings reported interesting results about [card latencies](/HD_card_latencies "wikilink"). Other cards possibly supported in Linux are listed at [Linux Media Art Cinerella](http://www.lmahd.com/cinelerra.html) page.
+However, these cards are usually intended for editing and thus not optimized for latency. Mike Wellings reported interesting results about [card latencies](/HD_card_latencies). Other cards possibly supported in Linux are listed at [Linux Media Art Cinerella](http://www.lmahd.com/cinelerra.html) page.
 
 Display Devices
 ---------------
@@ -58,5 +58,5 @@ Display Devices
 -   [ecinema Systems](http://ecinemasys.com/)
     -   [EDP100](http://ecinemasys.com/products/edp100/edp100_intro.htm) with [Apple's HD Cinema Display](http://www.apple.com/displays/technology.html)
 -   [DELL](http://www1.euro.dell.com/content/default.aspx?c=cz&l=cs&s=bsd)
-    -   [UltraSharp 2405FPW](/UltraSharp_2405FPW "wikilink")
+    -   [UltraSharp 2405FPW](/UltraSharp_2405FPW)
 -   Useful [information on Dual-Link DVI](http://www20.graphics.tomshardware.com/graphic/20041129/tft_connection-06.html)

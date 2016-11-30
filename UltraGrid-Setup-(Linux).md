@@ -40,22 +40,22 @@ Drivers
 
 After setting your OS, install card driver for your card (if any):
 
-[Centaurus](/Centaurus_Setup_(Linux) "wikilink")
+[Centaurus](/Centaurus_Setup_(Linux))
 
-[Quad](/Quad_Setup_(Linux) "wikilink")
+[Quad](/Quad_Setup_(Linux))
 
-[DeckLink](/DeckLink_Setup_(Linux) "wikilink")
+[DeckLink](/DeckLink_Setup_(Linux))
 
 Additional modules
 ------------------
 
 If you are willing to use some of the extensions, you must get them ready prior to compiling UltraGrid:
 
-[Portaudio](/Portaudio_Setup_(Linux) "wikilink")
+[Portaudio](/Portaudio_Setup_(Linux))
 
-[DXT compression](/FastDXT_Setup_(Linux) "wikilink")
+[DXT compression](/FastDXT_Setup_(Linux))
 
-[GPU accelerated DXT compression](/RTGPU_Setup_(Linux) "wikilink")
+[GPU accelerated DXT compression](/RTGPU_Setup_(Linux))
 
 Compiling UltraGrid
 -------------------
@@ -65,7 +65,7 @@ Once all above is done, based on your preferences, run the configuration script:
 ` cd ultragrid`
 ` ./autogen.sh`
 
-Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command - ./autogen.sh --with-dvs=<path_to_DVS_SDK>, where the path is where you extracted the tarball (in step [installing Centaurus drivers](/Centaurus_Setup_(Linux) "wikilink")).
+Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command - ./autogen.sh --with-dvs=<path_to_DVS_SDK>, where the path is where you extracted the tarball (in step [installing Centaurus drivers](/Centaurus_Setup_(Linux))).
 
 Here you can check whether all the features you have selected were detected and are going to be included. If so, compile UltraGrid:
 
@@ -80,4 +80,4 @@ If no error has occured, the compilation is complete and ultragrid is ready to r
 Run
 ---
 
-Now you are ready to [run UltraGrid](/Running_UltraGrid_(Linux) "wikilink"),
+Now you are ready to [run UltraGrid](/Running_UltraGrid_(Linux)),

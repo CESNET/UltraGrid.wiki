@@ -1,1 +1,1 @@
-1.  REDIRECT [OS Setup UltraGrid](/OS_Setup_UltraGrid "wikilink")
+1.  REDIRECT [OS Setup UltraGrid](/OS_Setup_UltraGrid)

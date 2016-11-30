@@ -1,4 +1,4 @@
-[Category:Data Distribution](/Category:Data_Distribution "wikilink")
+[Category:Data Distribution](/Category:Data_Distribution)
 
 Video Multiplication Overview
 -----------------------------
@@ -14,20 +14,20 @@ Theoretically, there are other possibilites available, that are not *currently* 
 -   port monitoring on some 10GE switch
 -   traffic multiplication using multicast or broadcast on some switch
 
-Multiplication infrastructure planned for StarLight is shown in [StarLight section of Networking](/Networking#Setup_in_StarLight "wikilink") page.
+Multiplication infrastructure planned for StarLight is shown in [StarLight section of Networking](/Networking#Setup_in_StarLight) page.
 
 Reflector
 ---------
 
 ### Performance evaluation using 1GE
 
-Preliminary *forwarding performance* evaluation results of the reflector are available as [PDF](/Media:Perf-1rum-1GE.pdf "wikilink"). It shows behavior of various implementations with respect to stream bandwidth and packet size. According to experiences with reflector as measured in Eva Hladka's dissertation, the forwarding performance is lower bound on total traffic when replicating, i.e. reflector performs better when replicating (when comparing total bandwidth utilized!).
+Preliminary *forwarding performance* evaluation results of the reflector are available as [PDF](wiki/Media/Perf-1rum-1GE.pdf). It shows behavior of various implementations with respect to stream bandwidth and packet size. According to experiences with reflector as measured in Eva Hladka's dissertation, the forwarding performance is lower bound on total traffic when replicating, i.e. reflector performs better when replicating (when comparing total bandwidth utilized!).
 
 ### Performance evaluation using 10GE
 
-We've made several tests of reflector on both AMD64 (dual Opteron) and IA32 (dual Xeon) at 1000 Mbps through 2300 Mbps with 100 Mbps step using packets with size of 6000 B, 7000 B, 8000 B, 9000 B, and 9400 B. In all cases, MTU of the link was 9500 B. Each test was running for 180 seconds. Results are show in graphs for [AMD64](/Media:opteron.pdf "wikilink") and [IA32](/Media:xeon.pdf "wikilink").
+We've made several tests of reflector on both AMD64 (dual Opteron) and IA32 (dual Xeon) at 1000 Mbps through 2300 Mbps with 100 Mbps step using packets with size of 6000 B, 7000 B, 8000 B, 9000 B, and 9400 B. In all cases, MTU of the link was 9500 B. Each test was running for 180 seconds. Results are show in graphs for [AMD64](wiki/Media/opteron.pdf) and [IA32](wiki/Media/xeon.pdf).
 
-Network setup for testing is described in [Networking\#NICs](/Networking#NICs "wikilink").
+Network setup for testing is described in [Networking\#NICs](/Networking#NICs).
 
 Testbed configurations were as follows:
 
@@ -109,7 +109,7 @@ Tests over a network with standard ethernet MTU (i.e. 1500 B) show that fragment
 
 #### Performance evaluation at EVL UIC
 
-Complete graphical results can be found in [pdf](/Media:evl.pdf "wikilink").
+Complete graphical results can be found in [pdf](wiki/Media/evl.pdf).
 
 Testbed configuration at EVL:
 
@@ -151,11 +151,11 @@ Distributed Reflector / Active Element
 
 ### Performance evaluation using 1GE
 
-Preliminary *forwarding performance* evaluation results of the distributed active element without explicit sending sychronization are available as [PDF](/Media:Perf-nrum-1GE.pdf "wikilink"). Because of parallelism, we have measured packet reordering too - the results are again available as [PDF (5.7MB)](http://sitola.fi.muni.cz/~hopet/rum/reorder-nrum-1GE.pdf).
+Preliminary *forwarding performance* evaluation results of the distributed active element without explicit sending sychronization are available as [PDF](wiki/Media/Perf-nrum-1GE.pdf). Because of parallelism, we have measured packet reordering too - the results are again available as [PDF (5.7MB)](http://sitola.fi.muni.cz/~hopet/rum/reorder-nrum-1GE.pdf).
 
 ### Performance evaluation using 10GE
 
-Network setup for testing is described in [Networking\#NICs](/Networking#NICs "wikilink").
+Network setup for testing is described in [Networking\#NICs](/Networking#NICs).
 
 Optical Splitter
 ----------------
@@ -169,8 +169,8 @@ The optical splitter should serve in place of the reflector. It should provide f
 
 Furthermore, we might face problems with splitting L2 signalling.
 
--   [Preliminary splitter experiment](/Preliminary_splitter_experiment "wikilink")
--   [Second splitter experiment](/Second_splitter_experiment "wikilink"): We have sucessfully tested splitter for duplicating the streams with Cisco 6505 a 2x Chelsio T110!
+-   [Preliminary splitter experiment](/Preliminary_splitter_experiment)
+-   [Second splitter experiment](/Second_splitter_experiment): We have sucessfully tested splitter for duplicating the streams with Cisco 6505 a 2x Chelsio T110!
 
 Use of Routers/Switches for Data Multiplication
 -----------------------------------------------

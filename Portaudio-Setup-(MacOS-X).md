@@ -1,1 +1,1 @@
-1.  REDIRECT [Portaudio Setup](/Portaudio_Setup "wikilink")
+1.  REDIRECT [Portaudio Setup](/Portaudio_Setup)

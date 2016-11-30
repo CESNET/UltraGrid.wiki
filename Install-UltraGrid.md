@@ -1,4 +1,4 @@
-Here you can download the [UltraGrid](/UltraGrid "wikilink") for your computer. You can use either source release or binary packages suitable for your system.
+Here you can download the [UltraGrid](/UltraGrid) for your computer. You can use either source release or binary packages suitable for your system.
 
 Binaries
 --------
@@ -34,7 +34,7 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
 
 `yum install ultragrid`
 
-Consider updating your system configuration (follow [OS Setup](/OS_Setup_UltraGrid "wikilink")). If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
+Consider updating your system configuration (follow [OS Setup](/OS_Setup_UltraGrid)). If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
 
 `yum install ultragrid-full`
 
@@ -74,7 +74,7 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems.
 
 `sudo apt-get install ultragrid`
 
-Consider updating your system configuration (follow [OS Setup](/OS_Setup_UltraGrid "wikilink")). If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
+Consider updating your system configuration (follow [OS Setup](/OS_Setup_UltraGrid)). If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
 
 `sudo apt-get install ultragrid-full`
 

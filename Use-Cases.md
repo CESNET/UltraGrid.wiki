@@ -3,13 +3,13 @@ This page describes some useful uses of UltraGrid that are a bit complex and go 
 Live Streaming
 ==============
 
--   [Streaming to Wowza media server](/Streaming_to_Wowza_media_server "wikilink")
+-   [Streaming to Wowza media server](/Streaming_to_Wowza_media_server)
 
 <!-- -->
 
--   [Live web streaming with Nginx](/Live_web_streaming_with_Nginx "wikilink")
+-   [Live web streaming with Nginx](/Live_web_streaming_with_Nginx)
 
 Other
 =====
 
--   [NAT traversal](/NAT_traversal "wikilink")
+-   [NAT traversal](/NAT_traversal)

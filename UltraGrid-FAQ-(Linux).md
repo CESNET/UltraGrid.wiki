@@ -1,1 +1,1 @@
-1.  REDIRECT [UltraGrid FAQ](/UltraGrid_FAQ "wikilink")
+1.  REDIRECT [UltraGrid FAQ](/UltraGrid_FAQ)

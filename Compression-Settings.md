@@ -4,7 +4,7 @@ Video compression settings
 Uncompressed video
 ------------------
 
-Whenever running UltraGrid with uncompressed video, it is desirable to use Jumbo frames if possible (see [here](/UltraGrid_FAQ#Determining_max_MTU_size "wikilink")):
+Whenever running UltraGrid with uncompressed video, it is desirable to use Jumbo frames if possible (see [here](/UltraGrid_FAQ#Determining_max_MTU_size)):
 
 `uv `**`-m`` ``8500`**` `<other_parameters>` receiver`
 
@@ -37,7 +37,7 @@ The resulting command
 
 Decompression is done automatically, but the reciever is required to use the OpenGL display.
 
-**Note:** To see preliminaries for RTDXT please see the [preliminaries](/UltraGrid_Preliminaries "wikilink") page.
+**Note:** To see preliminaries for RTDXT please see the [preliminaries](/UltraGrid_Preliminaries) page.
 
 **Note 2:** With Intel graphics card on Linux you need to explicitly enable DXT support which is disabled in the open-source driver for patenting issues. This can be done eg. by installing **libtxc-dxtn-s2tc0** package on Ubuntu.
 
@@ -66,7 +66,7 @@ You do not need any special settings on receiver. Of course, also receiver needs
 
 ### Note on transmit errors
 
-Please note that JPEG compression is quite sensitible to transmission errors (eg. lost packets), so if you use lossy network, you may want to use some of [FEC schemes](/Running_UltraGrid#Forward_Error_Checking "wikilink").
+Please note that JPEG compression is quite sensitible to transmission errors (eg. lost packets), so if you use lossy network, you may want to use some of [FEC schemes](/Running_UltraGrid#Forward_Error_Checking).
 
 H.264 compression (and others)
 ------------------------------

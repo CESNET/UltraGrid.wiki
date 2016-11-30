@@ -66,7 +66,7 @@ If applicable, requirements are in pkg-config compatible format.
 | screen            | none (OSX) x11 (Linux)                             | libx11-dev                                                                                              |
 | RTDXT             | gl                                                 | libgl1-mesa-dev                                                                                         |
 | UYVY              | CUDA                                               | nvidia-cuda-toolkit                                                                                     |
-| JPEG              | libgpujpeg                                         | (submodule of UltraGrid, [see below](/Compile_UltraGrid_(Source)#Compiling_GPUJPEG_library "wikilink")) |
+| JPEG              | libgpujpeg                                         | (submodule of UltraGrid, [see below](/Compile_UltraGrid_(Source)#Compiling_GPUJPEG_library)) |
 | CUDA DXT          | CUDA                                               | nvidia-cuda-toolkit                                                                                     |
 | JPEG to DXT       | CUDA libgpujpeg                                    | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories)                                   |
 | SAGE              | SAGE libraries                                     |
@@ -233,7 +233,7 @@ You should verify if JPEG is going to be compiled from the script output. Look f
 ` JPEG ........................ yes`
 ` <--- output omitted -->`
 
-If you have supported NVidia Toolkit and have passed its output to the script (if needed) and you still don't see JPEG support enabled, consider [reporting a bug](/Reporting_bugs "wikilink").
+If you have supported NVidia Toolkit and have passed its output to the script (if needed) and you still don't see JPEG support enabled, consider [reporting a bug](/Reporting_bugs).
 
 Libavcodec
 ----------
@@ -454,7 +454,7 @@ Once all above is done, based on your preferences, run the configuration script:
 ` cd ultragrid`
 ` ./autogen.sh`
 
-Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command - ./autogen.sh --with-dvs=<path_to_DVS_SDK>, where the path is where you extracted the tarball (in step [installing Centaurus drivers](/Centaurus_Setup_(Linux) "wikilink")).
+Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command - ./autogen.sh --with-dvs=<path_to_DVS_SDK>, where the path is where you extracted the tarball (in step [installing Centaurus drivers](/Centaurus_Setup_(Linux))).
 
 Here you can check whether all the features you have selected were detected and are going to be included. If so, compile UltraGrid:
 
