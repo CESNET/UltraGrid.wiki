@@ -44,7 +44,7 @@ To meet UltraGrid recommended, well-performing and best supported setup, we reco
 
 Recommended packages for clean install of ubuntu
 
-`apt-get install gcc binutils make ntp openvpn nmap iperf nuttcp slurm wireshark tcpdump byobu gkermit xinit xterm openbox build-essential autoconf automake git libtool freeglut3-dev libgl1-mesa-dev libglew-dev libasound2-dev libv4l-dev libavcodec-dev liabav-tool libavcodec-extra-53 openssh-server openssh-client mc vim vlc alsa-utils zip rar firefox`
+    apt-get install gcc     binutils make ntp openvpn nmap iperf nuttcp slurm wireshark tcpdump byobu gkermit xinit xterm openbox build-    essential autoconf automake git libtool freeglut3-dev libgl1-mesa-dev libglew-dev libasound2-dev libv4l-    dev libavcodec-dev liabav-tool libavcodec-extra-53 openssh-server openssh-client mc vim vlc alsa-utils     zip rar firefox
 
 OS X
 ----
