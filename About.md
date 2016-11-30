@@ -1,6 +1,6 @@
-[600px|thumb|right](/File:MainPage.jpg "wikilink")
+![Title Image](Media/MainPage.jpg)
 
-**UltraGrid from Laboratory of [Advanced Networking Technologies (SITOLA, also known as ANTLab)](http://www.sitola.cz/)** is a software implementation of high-quality low-latency video and audio transmissions using commodity PC and Mac hardware. UltraGrid uses uncompressed or very low compression-ratio streams to achieve up to 8K resolution with as low as 100ms end-to-end latency. UltraGrid is used, among others in areas like collaborative environments, medical cinematography, broadcasting application and various educational activities.
+**UltraGrid from Laboratory of [Advanced Networking Technologies (SITOLA)](http://www.sitola.cz/)** is a software implementation of high-quality low-latency video and audio transmissions using commodity PC and Mac hardware. UltraGrid uses uncompressed or very low compression-ratio streams to achieve up to 8K resolution with as low as 100ms end-to-end latency. UltraGrid is used, among others in areas like collaborative environments, medical cinematography, broadcasting application and various educational activities.
 
 SITOLA's UltraGrid is based on [original UltraGrid](http://csperkins.org/research/ultragrid/index.html) developed by Colin Perkins, Ladan Gharai, *et al.*, a research project used to demonstrate the possibilities of 10Gbps networks and to study multi-point data distribution in such environments. Due to recent advances in the field of GPU-accelerated low-latency codecs, we have been able to extend its usability also to Gigabit networks.
 
