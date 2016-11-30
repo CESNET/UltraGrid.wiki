@@ -54,7 +54,7 @@ OS X
 -   Intel-based iMac, MacBook or MacPro, preferably with NVidia graphics card
 -   optionally 10GbE network interface card for 1.5Gbps streams (either sending or receiving)
     -   we test with PCIe Myrinet 10GbE
--   For sending capabilities, card supported with AV Foundation (like AJA) or [[other card supported natively by UltraGrid|Tested_cards]].
+-   For sending capabilities, card supported with AV Foundation (like AJA) or [[other card supported natively by UltraGrid|Tested-cards]].
 
 ### Software
 
