@@ -8,11 +8,11 @@ Here's an overview of setup at capture - send - receive - display parts. Details
 -   Hardware conversion of analog HD source to HD-SDI
 -   Hardware capture of HD-SDI
 -   [Software](/#Software) encapsulation into IP
--   Sending using [10GE cards](/Networking#NICs) (discussed in section [Networking](/Networking))
+-   Sending using [10GE cards](/Networking#NICs) (discussed in section [Networking](Networking))
 
 **Receiving and display part:**
 
--   Reception using [10GE cards](/Networking#NICs) (discussed in section [Networking](/Networking))
+-   Reception using [10GE cards](/Networking#NICs) (discussed in section [Networking](Networking))
 -   [Software](/#Software) decapsulation from IP
 -   One of display methods described [below](/#Display).
 
