@@ -81,3 +81,22 @@ Advanced Settings
 -----------------
 
 You should now be able to establish a basic non-HD connection. For Audio, HD, 4K, Stereoscopic 3D ... and other features, please consult the corresponding sections:
+- [[4K Video Settings]]
+- [[Audio Settings]]
+- [[Capture filters]]
+- [[Compression Settings]]
+- [[FEC Settings]]
+- [[Encryption]]
+- [[iHDTV Settings]]
+- [[Dealing with Interlaced Input]]
+- [[IPv6]]
+- [[Recording and Playback]]
+- [[Reflector settings]]
+- [[SAGE Settings]]
+- [[Screen Capture]]
+- [[Stereoscopic 3D Settings]]
+- [[SW Video Mix]]
+- [[Syphon]]
+- [[Traffic shaping]]
+- [[Video Postprocessors]]
+- [[Video Switcher]]
