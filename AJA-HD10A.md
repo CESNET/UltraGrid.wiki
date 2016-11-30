@@ -1,6 +1,6 @@
 Homepage: <http://www.aja.com/hd10a.htm> [AJA HD10A](wiki/Media/PicofHD10A.jpeg)
 
-[AJA HD10A connector scheme](wiki/Media/HD10A-Drawing-small.png) The [[AJA|AJA]] HD10A is a miniature, high-quality, 10-bit analog to digital converter for HDTV. A companion to the popular HD10C D/A converter, the HD10A can add an HD-SDI output to cameras, computers with HD RGB graphics, VTRs, or other analog-only HD equipment. The HD10A accepts HD YPbPr or RGB analog and outputs three duplicate HD-SDI signals. Works in 1080i, 1035i, 1080psf and 720p with internal or external sync (tri-level).
+![AJA HD10A connector scheme](wiki/Media/HD10A-Drawing-small.png) The [[AJA|AJA]] HD10A is a miniature, high-quality, 10-bit analog to digital converter for HDTV. A companion to the popular HD10C D/A converter, the HD10A can add an HD-SDI output to cameras, computers with HD RGB graphics, VTRs, or other analog-only HD equipment. The HD10A accepts HD YPbPr or RGB analog and outputs three duplicate HD-SDI signals. Works in 1080i, 1035i, 1080psf and 720p with internal or external sync (tri-level).
 
 **Features**
 
