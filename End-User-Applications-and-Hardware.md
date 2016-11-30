@@ -1,5 +1,3 @@
-[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware) __TOC__
-
 End-User Applications and Hardware Overview
 -------------------------------------------
 
