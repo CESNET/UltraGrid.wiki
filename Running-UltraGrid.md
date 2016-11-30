@@ -72,10 +72,9 @@ If you want to use **gl**, run this command
 
 `./uv -d gl `<sourceIP>
 
-### Advanced sender/reciever settings
-
-Duplex
-------
+Advanced sender/reciever settings
+-------------------------------------
+### Duplex
 
 It is also possible to use one machine for both sending and receiving via UltraGrid. This is viable either for synchronous communication (Videoconferencing...) or testing purposes (Later).
 
@@ -96,8 +95,7 @@ This is done simply by inserting the testing machine IP in place of the remote I
 `./uv -d gl -t somecard:0:4:RGB `<this_machine_IP>
 
 
-Bidirectional simplex 
----------------------
+### Bidirectional simplex 
 
 In this setup, you will use two Ultragrid instances, one for transmission, second for receiving. You can start UltraGrid simply by entering devices' individual configurations. The thing that needs to be kept in mind is that you have to specify explicitly ports at least for one instance. By default, UltraGrid uses RTP port 5004 for audio and 5006 for video. Thus, the pair of _source_ ports of the transmitter need to be changed (otherwise, you will need to change TX ports also on the remote machine), eg. to:
 
