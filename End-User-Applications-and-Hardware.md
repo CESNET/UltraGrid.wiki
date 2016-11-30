@@ -1,7 +1,7 @@
 End-User Applications and Hardware Overview
 -------------------------------------------
 
-Here's an overview of setup at capture - send - receive - display parts. Details can be found in respective sections below. ![HD processing schme](wiki/Media/HD-scheme-v2.png). It is also available as [PDF](wiki/Media/HD-scheme-v2.pdf).]
+Here's an overview of setup at capture - send - receive - display parts. Details can be found in respective sections below. ![HD processing scheme](./wiki/Media/HD-scheme-v2.png). It is also available as [PDF](wiki/Media/HD-scheme-v2.pdf).]
 **Sending part:**
 
 -   HD camera with analog output as a source
