@@ -1,1 +1,1 @@
-1.  REDIRECT [Portaudio Setup (MacOS X)](/Portaudio_Setup_(MacOS_X))
+1.  REDIRECT [[Portaudio Setup (MacOS X)|Portaudio-Setup-(MacOS-X)]]

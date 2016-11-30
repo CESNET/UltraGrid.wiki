@@ -1,1 +1,1 @@
-1.  REDIRECT [Portaudio Setup](/Portaudio_Setup)
+1.  REDIRECT [[Portaudio Setup|Portaudio-Setup]]

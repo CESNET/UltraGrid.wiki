@@ -1,1 +1,1 @@
-1.  REDIRECT [FastDXT Setup](/FastDXT_Setup)
+1.  REDIRECT [[FastDXT Setup|FastDXT-Setup]]

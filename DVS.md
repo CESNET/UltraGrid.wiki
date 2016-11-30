@@ -1,4 +1,4 @@
-DVS provides [Centaurus|DVS_Centaurus]] HD capture card for [[End-User Applications and Hardware]].
+DVS provides [[Centaurus|DVS-Centaurus]] HD capture card for [[End-User Applications and Hardware]].
 
 Digitale Videosysteme - DVS
 ---------------------------
@@ -48,5 +48,5 @@ Digitale Videosysteme - DVS
 DVS Products
 ------------
 
--   [Centaurus](/DVS_Centaurus)
--   [HDStationOEM](/HDStationOEM)
+-   [[Centaurus|DVS-Centaurus]]
+-   [[HDStationOEM|HDStationOEM]]

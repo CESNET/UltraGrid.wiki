@@ -1,1 +1,1 @@
-1.  REDIRECT [UltraGrid FAQ](/UltraGrid_FAQ)
+1.  REDIRECT [[UltraGrid FAQ|UltraGrid-FAQ]]

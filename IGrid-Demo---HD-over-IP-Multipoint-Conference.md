@@ -1,1 +1,1 @@
-1.  REDIRECT [Demos](/Demos)
+1.  REDIRECT [[Demos|Demos]]

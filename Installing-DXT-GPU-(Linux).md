@@ -1,1 +1,1 @@
-1.  REDIRECT [RTGPU Setup (Linux)](/RTGPU_Setup_(Linux))
+1.  REDIRECT [[RTGPU Setup (Linux)|RTGPU-Setup-(Linux)]]

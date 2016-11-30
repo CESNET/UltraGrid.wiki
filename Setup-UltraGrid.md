@@ -1,1 +1,1 @@
-1.  REDIRECT [OS Setup UltraGrid](/OS_Setup_UltraGrid)
+1.  REDIRECT [[OS Setup UltraGrid|OS-Setup-UltraGrid]]

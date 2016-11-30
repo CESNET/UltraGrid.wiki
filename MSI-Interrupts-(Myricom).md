@@ -5,4 +5,5 @@ Check the MSI interrupts:
 Look for the output
 
 ` Subsystem: MYRICOM Inc. 10G-PCIE-8A (MSI-X firmware)`
+
 ` Capabilities: [44] MSI: Enable+ Count=1/1 Maskable- 64bit+`

@@ -8,17 +8,17 @@ Please note that the source installation requires you to compile UltraGrid manua
 <tr>
 <td style="width:25% ; text-align:center; padding:10px;">
 ![200px|link=Install_UltraGrid\#fedora| Fedora Binary](Media/Fedora.jpeg)
-[Fedora - Binary](/Install_UltraGrid#fedora)
+[[Fedora - Binary|Install-UltraGrid#fedora]]
 
 </td>
 <td style="width:25% ; text-align:center; padding:10px;">
 ![200px|link=Install_UltraGrid\#ubuntu| Ubuntu Binary](Media/Ubuntu.jpeg)
-[Ubuntu - Binary](/Install_UltraGrid#ubuntu)
+[[Ubuntu - Binary|Install-UltraGrid#ubuntu]]
 
 </td>
 <td style="width:25% ; text-align:center; padding:10px;">
 ![165px|link=Install_UltraGrid\#debian| Debian Binary](Media/Debian.jpeg)
-[Debian - Binary](/Install_UltraGrid#debian)
+[[Debian - Binary|Install-UltraGrid#debian]]
 
 </td>
 </tr>

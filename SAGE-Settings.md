@@ -10,24 +10,24 @@ Make sure you have properly adjusted sage application configuration file named "
 
 ### Sample ultragrid.conf
 
-`bridgeOn false`
-`fsIP 192.0.43.10`
-`fsPort 20002`
-`masterIP 127.0.0.1`
-`nwID 1`
-`msgPort 23010`
-`syncPort 13010`
-`nodeNum 1`
-`appID 0`
-`pixelBlockSize 64 64`
-`blockThreshold 0`
-`winX 0`
-`winY 0`
-`winWidth 1920`
-`winHeight 1080`
-`streamType SAGE_BLOCK_NO_SYNC`
-`nwProtocol UDP`
-`asyncUpdate false`
+    bridgeOn false
+    fsIP 192.0.43.10
+    fsPort 20002
+    masterIP 127.0.0.1
+    nwID 1
+    msgPort 23010
+    syncPort 13010
+    nodeNum 1
+    appID 0
+    pixelBlockSize 64 64
+    blockThreshold 0
+    winX 0
+    winY 0
+    winWidth 1920
+    winHeight 1080
+    streamType SAGE_BLOCK_NO_SYNC
+    nwProtocol UDP
+    asyncUpdate false
 
 where:
 

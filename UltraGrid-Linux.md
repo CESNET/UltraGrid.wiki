@@ -1,1 +1,1 @@
-1.  REDIRECT [Installing UltraGrid (Linux)](/Installing_UltraGrid_(Linux))
+1.  REDIRECT [[Installing UltraGrid (Linux)|Installing-UltraGrid-(Linux)]]

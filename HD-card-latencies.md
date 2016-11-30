@@ -4,4 +4,4 @@
 -   AJA XENA HD\* about 8 frames delay on board
 -   Declink HD - only 1/2 frame of memory
 
-Based on measurements by DVS itself, the [[DVS Centaurus|DVS_Centaurus) card (depending on mode to some extent]]has about 6us on average. They also claim to be the lowest latency card on the market.
+Based on measurements by DVS itself, the [[DVS Centaurus]] card (depending on mode to some extent) has about 6us on average. They also claim to be the lowest latency card on the market.

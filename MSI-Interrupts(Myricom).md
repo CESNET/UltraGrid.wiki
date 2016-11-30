@@ -1,1 +1,1 @@
-1.  REDIRECT [MSI Interrupts (Myricom)](/MSI_Interrupts_(Myricom))
+1.  REDIRECT [[MSI Interrupts (Myricom)|MSI-Interrupts-(Myricom)]]

@@ -1,1 +1,1 @@
-1.  REDIRECT [System Requirements](/System_Requirements)
+1.  REDIRECT [[System Requirements|System-Requirements]]

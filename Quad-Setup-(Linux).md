@@ -5,7 +5,9 @@ Although we tested only Linsys Quad, other boards can also work (load appropriat
 -   Compile quad driver
 
 ` cd quad/`
+
 ` make`
+
 ` make install # as root`
 
 -   Set privileges for all uses for the installed devices (You may skip this step if you are going to use UltraGrid only as root user)
@@ -13,14 +15,19 @@ Although we tested only Linsys Quad, other boards can also work (load appropriat
     -   add rules for the devices
 
 ` KERNEL=="sdivideo[rt]x[0-9]*",NAME="%k",MODE="0666",OPTIONS="last_rule"`
+
 ` KERNEL=="sdiaudio[rt]x[0-9]*",NAME="%k",MODE="0666",OPTIONS="last_rule"`
 
 -   Load the required kernel modules
 
 ` modprobe dvbm`
+
 ` modprobe sdim`
+
 ` modprobe sdiqie`
+
 ` modprobe sdivideo`
+
 ` modprobe sdiaudio`
 
 -   You may check whether the modules are loaded using `lsmod` and `dmesg`
@@ -40,5 +47,7 @@ Although we tested only Linsys Quad, other boards can also work (load appropriat
     -   Change buffersize to 1920\*1080\*2=4147200 (corresponds to the uyvy 8-bit mode; for other modes and formats run ultragrid without setting buffer and you will be prompted to do so with the appropriate buffer size)
 
 `   # run after every reboot`
+
 `   sdivideocfg -m 0 /dev/sdivideorx0 # as root`
+
 `   sdivideocfg -s 4147200 /dev/sdivideorx0 # as root; buffer size depends on the used format and pixel mode`

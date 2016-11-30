@@ -10,13 +10,17 @@ For JPEG compression you will need to have CUDA-capable NVidia card (a reasonabl
 Enter the libgpujpeg directory and compile the library:
 
 `cd libgpujpeg`
+
 `make`
 
 If you use gcc &gt; 4.4 (most major Linux distributions) you will need to use an older gcc version. It can be achieved in Ubuntu with this commands (as root, eg. with sudo):
 
 `apt-get install gcc-4.4 g++-4.4`
+
 `rm /usr/bin/gcc /usr/bin/g++ # these are symlinks in Ubuntu`
+
 `update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-`<current_gcc_version>` 40 --slave /usr/bin/g++ g++ /usr/bin/g++-`<current_gcc_version>
+
 `update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.4 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.4`
 
 Than, you can switch between different versions easily with following command:
@@ -34,9 +38,13 @@ UltraGrid configuration script expects that CUDA Toolkit installation is located
 
 You should verify if JPEG is going to be compiled from the script output. Look for line like this:
 
+
 `Configuration summary:`
-` <--- output omitted -->`
-` JPEG ........................ yes`
+
 ` <--- output omitted -->`
 
-If you have supported NVidia Toolkit and have passed its output to the script (if needed) and you still don't see JPEG support enabled, consider [reporting a bug](/Reporting_bugs).
+` JPEG ........................ yes`
+
+` <--- output omitted -->`
+
+If you have supported NVidia Toolkit and have passed its output to the script (if needed) and you still don't see JPEG support enabled, consider reporting a bug to us. 

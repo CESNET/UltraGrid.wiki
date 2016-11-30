@@ -1,5 +1,3 @@
-[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware)
-
 HD-SDI (SMTPE 292M) bandwidth
 -----------------------------
 
@@ -28,4 +26,4 @@ Related Information
 -------------------
 
 -   Very useful for understanding different HD formats is a [XILINX Application Note 680](http://www.xilinx.com/bvdocs/appnotes/xapp680.pdf).
--   Different HD and above [resolutions](/resolutions)
+-   Different HD and above [[resolutions|resolutions]]

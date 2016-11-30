@@ -9,7 +9,7 @@ Documents
 Internals
 ---------
 
--   [Adding new modules](/Adding_new_modules)
+-   [[Adding new modules|Adding-new-modules]]
 
 API changes
 -----------
@@ -32,7 +32,7 @@ C structure audio_frame2 (replacing older audio_frame) is entirely rewritten to 
 Other
 -----
 
--   [Control port API](/Control_port_API)
--   [Transcoding reflector](/Transcoding_reflector)
--   [H.264 testing](/H.264_testing)
--   [Capabilities output format](/Capabilities_output_format)
+-   [[Control port API|Control-port-API]]
+-   [[Transcoding reflector|Transcoding-reflector]]
+-   [[H.264 testing|H.264-testing]]
+-   [[Capabilities output format|Capabilities-output-format]]

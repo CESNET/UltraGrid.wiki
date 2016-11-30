@@ -3,7 +3,7 @@ Hardware
 
 ### What are the minimal HW recommendations to run UltraGrid
 
-Answer to this question heavily depends on target usage - mainly if you intend to use compression and which. Generally, for uncompressed video, you will need 10Ge connectivity and properly set network (buffers, etc.) but the overall system needn't be so powerful. For GPU-based compressions, you will need an [appropriate graphic card](/UltraGrid_Preliminaries). However, compression rather reduces HW requirements to other part of computer, because the BW is lower, so for eg. displaying DXT compressed video it will suffice a rather low end machine.
+Answer to this question heavily depends on target usage - mainly if you intend to use compression and which. Generally, for uncompressed video, you will need 10Ge connectivity and properly set network (buffers, etc.) but the overall system needn't be so powerful. For GPU-based compressions, you will need an [[appropriate graphic card|UltraGrid-Preliminaries]]. However, compression rather reduces HW requirements to other part of computer, because the BW is lower, so for eg. displaying DXT compressed video it will suffice a rather low end machine.
 
 Another parameter that needs to be taken into account is if we need to operate as a sender/receiver only, or in a duplex mode. Moreover, if you want to have videos in both direction compressed you need to keep in mind that you will need a good PCIe bandwidth (each video goes twice through PCIe). Otherwise, you may loose packets, because network adapter has only limited FIFO buffers and it may not be able to access the bus for a while.
 
@@ -60,7 +60,7 @@ Checks whether 8500B packets can be transmitted from sender to receiver.
 
 ### How can I ensure the network works correctly?
 
-The directions to check your network can be found at [this page](/UltraGrid_Network_Check).
+The directions to check your network can be found at [[this page|UltraGrid_Network-Check]].
 
 ### Which is the most suitable option for HD over Gigabit Ethernet links?
 
@@ -117,7 +117,7 @@ It is most likely due the fact you interpred interlaced video as progressive. To
 
 ### Video is "tearing" - top part is a frame ahead of the bottom
 
-Please check [this page](/VSync_(SDL/GL)).
+Please check [[this page|VSync-(SDL-GL)]].
 
 ### Video is not smooth when panning with a camera
 

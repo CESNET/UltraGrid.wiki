@@ -1,1 +1,1 @@
-1.  REDIRECT [Quad Setup (Linux)](/Quad_Setup_(Linux))
+1.  REDIRECT [[Quad Setup (Linux)|Quad-Setup-(Linux)]]

@@ -1,1 +1,1 @@
-1.  REDIRECT [FastDXT Setup (MacOS X)](/FastDXT_Setup_(MacOS_X))
+1.  REDIRECT [[FastDXT Setup (MacOS X)|FastDXT-Setup-(MacOS-X)]]

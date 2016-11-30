@@ -57,7 +57,7 @@ Ultragrid configuration script (autogen.sh) expects that VideoMasterHD is locate
 
 `./configure --with-deltacast=`
 
-<dir>
+<ir>
 where
 
 <dir>

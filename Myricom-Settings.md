@@ -6,7 +6,9 @@ Throughput of your DMA must be at least 1.3GBps (note that the output is in Byte
 ` ethtool -S eth2 | fgrep dma`
 
 ` read_dma_bw_MBs: 1757`
+
 ` write_dma_bw_MBs: 1736`
+
 ` read_write_dma_bw_MBs: 3436`
 
 MSI Interrupts
@@ -19,6 +21,7 @@ Check the MSI interrupts:
 Look for the output
 
 ` Subsystem: MYRICOM Inc. 10G-PCIE-8A (MSI-X firmware)`
+
 ` Capabilities: [44] MSI: Enable+ Count=1/1 Maskable- 64bit+`
 
 PCIE Utilization
@@ -31,6 +34,7 @@ The Myrinet card uses 8 lanes in PCIe. To check, whether the port it is connecte
 The output should look like this:
 
 ` LnkCap: Port #0, Speed 2.5GT/s, Width x8, ASPM L0s, Latency L0 unlimited, L1 unlimited`
+
 ` LnkSta: Speed 2.5GT/s, Width x8, TrErr- Train- SlotClk- DLActive + BWMgmt- ABWMgmt-`
 
 Write-Combining

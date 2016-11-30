@@ -1,1 +1,1 @@
-1.  REDIRECT [Using Ultragrid DVD ISO](/Using_Ultragrid_DVD_ISO)
+1.  REDIRECT [[Using Ultragrid DVD ISO|Using-Ultragrid-DVD-ISO]]

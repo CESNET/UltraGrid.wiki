@@ -1,4 +1,4 @@
-This page lists recommended and minimal hardware and software requirements for [UltraGrid](/UltraGrid).
+This page lists recommended and minimal hardware and software requirements for UltraGrid. 
 
 Linux
 -----

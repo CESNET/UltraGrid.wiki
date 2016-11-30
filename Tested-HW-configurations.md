@@ -8,6 +8,7 @@ Motherboards
 -   issues with booting with Ubuntu, can be solved by disabling mei module, add following lines to /etc/modprobe.d/blacklist.conf
 
 `# IPMI`
+
 `blacklist mei`
 
 ### Gigabyte X79-UP4

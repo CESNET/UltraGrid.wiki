@@ -1,1 +1,1 @@
-1.  REDIRECT [UltraGrid Preliminaries (MacOS X)](/UltraGrid_Preliminaries_(MacOS_X))
+1.  REDIRECT [[UltraGrid Preliminaries (MacOS X)|UltraGrid-Preliminaries-(MacOS-X)]]

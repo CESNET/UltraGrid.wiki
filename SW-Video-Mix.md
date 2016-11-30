@@ -19,7 +19,9 @@ UltraGrid is run with following command:
 You will need to have configuration file ~/.ug-swmix.rc similar to this:
 
 `1920:1080:30:UYVY`
+
 `dev1_config   0   0 960 540`
+
 `dev2_config 960 540 960 540`
 
 First line specifies output video format of the swmix. Following lines specify position of individual inputs in format "<device_config> <x> <y> <width> <height>.

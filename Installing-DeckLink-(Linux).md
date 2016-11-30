@@ -1,1 +1,1 @@
-1.  REDIRECT [DeckLink Setup (Linux)](/DeckLink_Setup_(Linux))
+1.  REDIRECT [[DeckLink Setup (Linux)|DeckLink-Setup-(Linux)]]
