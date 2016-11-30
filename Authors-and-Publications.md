@@ -40,7 +40,7 @@ Papers
 **Invited talks:**
 
 -   LIŠKA, Miloš. Updates on UltraGrid Platform, San Antonio, TX, USA : Internet2, 2009, I2 Fall 2009 Member Meeting. [link](http://events.internet2.edu/2009/fall-mm/agenda.cfm?go=session&id=10000844&event=980)
--   HOLUB, Petr. Updates on UltraGrid Platform. Arlington, VA, USA : Internet2, 2008. I2 Spring 2008 Member Meeting. [PDF](wiki/Media/Presentation.pdf)
+-   HOLUB, Petr. Updates on UltraGrid Platform. Arlington, VA, USA : Internet2, 2008. I2 Spring 2008 Member Meeting. [PDF](Media/Presentation.pdf)
 -   EILAND, Daniel - STERLING, Thomas - APON, Amy - LEANGSUKSUN, Box - HOLUB, Petr. Community Building in Distance Learning Environments: Using uncompressed high-definition videos as a medium for classroom interactivity. Chicago, USA : AccessGrid Retreat, 2007. AccessGrid Retreat 2007. March 30, 2007.
 -   HOLUB, Petr - PARUCHURI, Ravi - SIMMONS, Stacey - REBOK, Tomáš - HUTANU, Andrei - EILAND, Daniel - LIŠKA, Miloš. Enabling Technologies for Teaching an HPC Class as a Distributed Course. Atlanta, Internet2, USA : SURA/ViDe, 2007. SPR2007 - The 9th Annual SURA/ViDe Conference. March 30, 2007. [link](http://vide.net/conferences/spr2007/program/Tuesday_March27Abstracts.shtml#Holub)
 -   HOLUB, Petr - LIŠKA, Miloš. Uncompressed HD Technology. Phoenix, AZ, USA : Internet 2, 2006. IMT2006. September 6, 2006.

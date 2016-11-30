@@ -16,4 +16,4 @@ Document Library
 ----------------
 
 -   [AJA Converter Line-Up](http://www.aja.com/pdfs/AJA_05CatalogWeb.pdf)
--   [Delay in AJA boxes](http://www.aja.com/pdfs/AJA_pathDelays.pdf) [(local PDF)](wiki/Media/AJA_pathDelays.pdf)
+-   [Delay in AJA boxes](http://www.aja.com/pdfs/AJA_pathDelays.pdf) [(local PDF)](Media/AJA_pathDelays.pdf)

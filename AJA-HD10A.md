@@ -37,7 +37,7 @@ Homepage: <http://www.aja.com/hd10a.htm> [AJA HD10A](Media/PicofHD10A.jpeg)
 Document Library
 ----------------
 
--   [AJA HD10A Manual](http://www.aja.com/pdfs/AJA_manual_HD10A_2ndSeries.pdf) [(local PDF)](wiki/Media/AJA_manual_HD10A_2ndSeries.pdf)
+-   [AJA HD10A Manual](http://www.aja.com/pdfs/AJA_manual_HD10A_2ndSeries.pdf) [(local PDF)](Media/AJA_manual_HD10A_2ndSeries.pdf)
 
 Experiences
 -----------

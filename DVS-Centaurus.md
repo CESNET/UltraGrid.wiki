@@ -13,8 +13,8 @@ Finally, they have measured [[latency of the processing|HD-card-latencies]], whi
 Documentation
 -------------
 
--   [Centaurus - Installation Guide](wiki/Media/Centaurus_ig_v1_0.pdf)
--   [Accessory Breakout Box II - Installation Guide](wiki/Media/Bob_ii_ig_v1_0.pdf)
+-   [Centaurus - Installation Guide](Media/Centaurus_ig_v1_0.pdf)
+-   [Accessory Breakout Box II - Installation Guide](Media/Bob_ii_ig_v1_0.pdf)
 
 Our experiences
 ---------------
