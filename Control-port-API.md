@@ -114,7 +114,7 @@ to toggle output audio off and on.
 
 ### Video Switcher
 
-UltraGrid can be started in a mode when multiple inputs are connected and UltraGrid is run with a switcher metacapture as described [[here|Video_Switcher]]. Then, control command is this:
+UltraGrid can be started in a mode when multiple inputs are connected and UltraGrid is run with a switcher metacapture as described [[here|Video Switcher]]. Then, control command is this:
 
 `capture.data 0`
 
