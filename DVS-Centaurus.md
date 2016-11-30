@@ -1,8 +1,6 @@
-[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware "wikilink") __TOC__
-
 Centaurus is the new video I/O single board solution from [DVS](/DVS "wikilink"). Combining the proven technologies from the popular SDStationOEM and [HDStationOEM](/HDStationOEM "wikilink") boards, Centaurus offers developers even more flexibility, power and reliability. Based on [PCI-X](/Wikipedia:PCI-X "wikilink") bus architecture, Centaurus supports all video formats from standard definition, PAL and NTSC, through high definition to full 2K film resolution. Developers will appreciate the flexibility of the tried and tested [DVS API](/DVS_API "wikilink"). In addition Centaurus supports [OpenMLTM](/OpenMLTM "wikilink") and is, of course, shipped with a DVS software developer kit.
 
-[thumb|left|Centaurus board](/Image:Centaurus15x10_300.jpg "wikilink") [thumb|left|Centaurus board (uncovered)](/Image:DVS_Centaurus300.jpg "wikilink")
+[Centaurus board](Media/Centaurus15x10_300.jpg) [thumb|left|Centaurus board (uncovered)](/Image:DVS_Centaurus300.jpg "wikilink")
 
 More information can be found [manufacturers website](http://www.dvs.de/english/products/oem/centaurus.html). Estimated retail price is around 7.000 EUR.
 

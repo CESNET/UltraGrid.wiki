@@ -1,4 +1,4 @@
-[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware "wikilink") __TOC__ Homepage: <http://www.aja.com/hdp.htm> [center|thumb|200px|AJA HDP](/Image:HDP-web.jpeg "wikilink")
+[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware "wikilink") Homepage: <http://www.aja.com/hdp.htm> [center|thumb|200px|AJA HDP](/Image:HDP-web.jpeg "wikilink")
 
 **Hardware scaling** The [AJA](/AJA "wikilink") HDP is a miniature HD-SDI/SDI to DVI-D converter for LCD or Plasma monitors. Using a very high quality scaling engine, the HDP will automatically size 4:3 or 16:9 inputs to many DVI-D monitors. For appropriate monitor configurations, scaling is automatically 1 to 1—for example, displaying 1920x1080 video on a WUXGA (1920x1200) monitor. The HDP will also automatically adapt the input frame rate for monitor compatibility. In addition, the HDP provides 2 channel RCA style audio monitoring and 2 looping outputs of the SDI inputs. [thumb|AJA HDP hardware scaling](/Image:Hdp_scaling.png "wikilink")
 
