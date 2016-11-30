@@ -45,7 +45,7 @@ Other HD capture cards available and possibly useful:
 -   [bluefish444](http://www.bluefish444.com/)
     -   [HD|Fury *et al.* cards](http://www.bluefish444.com/support/oem/)
 
-However, these cards are usually intended for editing and thus not optimized for latency. Mike Wellings reported interesting results about [card latencies](/HD_card_latencies). Other cards possibly supported in Linux are listed at [Linux Media Art Cinerella](http://www.lmahd.com/cinelerra.html) page.
+However, these cards are usually intended for editing and thus not optimized for latency. Mike Wellings reported interesting results about [[card latencies|HD_card_latencies). Other cards possibly supported in Linux are listed at [Linux Media Art Cinerella](http://www.lmahd.com/cinelerra.html]]page.
 
 Display Devices
 ---------------

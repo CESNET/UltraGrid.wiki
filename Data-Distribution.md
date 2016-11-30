@@ -14,7 +14,7 @@ Theoretically, there are other possibilites available, that are not *currently* 
 -   port monitoring on some 10GE switch
 -   traffic multiplication using multicast or broadcast on some switch
 
-Multiplication infrastructure planned for StarLight is shown in [StarLight section of Networking](/Networking#Setup_in_StarLight) page.
+Multiplication infrastructure planned for StarLight is shown in [[StarLight section of Networking|Networking#Setup_in_StarLight]]page.
 
 Reflector
 ---------

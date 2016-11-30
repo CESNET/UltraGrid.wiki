@@ -66,7 +66,7 @@ If applicable, requirements are in pkg-config compatible format.
 | screen            | none (OSX) x11 (Linux)                             | libx11-dev                                                                                              |
 | RTDXT             | gl                                                 | libgl1-mesa-dev                                                                                         |
 | UYVY              | CUDA                                               | nvidia-cuda-toolkit                                                                                     |
-| JPEG              | libgpujpeg                                         | (submodule of UltraGrid, [see below](/Compile_UltraGrid_(Source)#Compiling_GPUJPEG_library)) |
+| JPEG              | libgpujpeg                                         | (submodule of UltraGrid, [[see below|Compile_UltraGrid_(Source)#Compiling_GPUJPEG_library)]]|
 | CUDA DXT          | CUDA                                               | nvidia-cuda-toolkit                                                                                     |
 | JPEG to DXT       | CUDA libgpujpeg                                    | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories)                                   |
 | SAGE              | SAGE libraries                                     |

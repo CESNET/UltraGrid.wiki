@@ -1,4 +1,4 @@
-**More PR links can be found on [PR links](/PR_links) page!**
+**More PR links can be found on [[PR links|PR_links]]page!**
 
 HD over IP in General
 ---------------------
@@ -8,7 +8,7 @@ HD over IP in General
 -   [ResearchChannel HD over IP](http://www.researchchannel.org/projects/interactivehd/Uncompressed_Interactive292M.asp)
 -   another [HD over IP by ResearchChannel](http://www.researchchannel.org/demo/hdip.html)
 -   [McGill Ultra-Videoconferencing System](http://ultravideo.mcgill.edu/)
--   [Alternative hardware description](/End-User_Applications_and_Hardware#Additional_Information) available in this iGrid wiki
+-   [[Alternative hardware description|End-User_Applications_and_Hardware#Additional_Information]]available in this iGrid wiki
 
 HD Hardware
 -----------

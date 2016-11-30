@@ -78,4 +78,4 @@ Intensity Pro
 SVGs
 ----
 
-SVG files of these pictures in case of future changes. Download here: [<File:Cards.zip>](/File:Cards.zip)
+SVG files of these pictures in case of future changes. Download here: [Cards.zip](Media/Cards.zip)

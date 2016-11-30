@@ -7,16 +7,16 @@ Here's an overview of setup at capture - send - receive - display parts. Details
 -   HD camera with analog output as a source
 -   Hardware conversion of analog HD source to HD-SDI
 -   Hardware capture of HD-SDI
--   [Software](/#Software) encapsulation into IP
--   Sending using [10GE cards](/Networking#NICs) (discussed in section [Networking](Networking))
+-   [[Software|#Software]]encapsulation into IP
+-   Sending using [[10GE cards|Networking#NICs]](discussed in section [Networking](Networking))
 
 **Receiving and display part:**
 
--   Reception using [10GE cards](/Networking#NICs) (discussed in section [Networking](Networking))
--   [Software](/#Software) decapsulation from IP
+-   Reception using [[10GE cards|Networking#NICs]](discussed in section [Networking](Networking))
+-   [[Software|#Software]]decapsulation from IP
 -   One of display methods described [below](/#Display).
 
-Multiplication infrastructure planned for StarLight is shown in [StarLight section of Networking](/Networking#Setup_in_StarLight) page.
+Multiplication infrastructure planned for StarLight is shown in [[StarLight section of Networking|Networking#Setup_in_StarLight]]page.
 
 Hardware
 --------
@@ -26,8 +26,8 @@ Hardware
 The goal of the source side is to provide uncompressed HD video to PCI bus with as low latency as possible.
 
 -   SONY [HVR-Z1E](http://www.visual.cz/index.php?site=detail&table=produkty&id=118) or \[<http://www.visual.cz/index.php?site=detail&table=produkty&id=111&menu>= HDR-FX1\] outputting analog component HD video ([HVR-Z1E Manual](http://www.docs.sony.com/release/HDRFX1.pdf))
--   [AJA HD10A](/AJA_HD10A) converting analog HD input to HD SDI output
--   [DVS Centaurus](/DVS_Centaurus) card uncompressing HD from SDI to PCI bus
+-   [[AJA HD10A|AJA_HD10A]]converting analog HD input to HD SDI output
+-   [[DVS Centaurus|DVS_Centaurus]]card uncompressing HD from SDI to PCI bus
 
 ### Display
 
@@ -35,23 +35,23 @@ For display part, there are several possibilities that will be tested and compar
 
 *Alternative 1:*
 
--   [DVS Centaurus](/DVS_Centaurus) card taking the raw HD video outputting HD SDI video
--   [AJA HDP](/AJA_HDP) converting from SDI to DVI
--   Sony 23" model [SDM-P234](/SDM-P234) which is supposed to work with AJA HDP in frame-locked mode
+-   [[DVS Centaurus|DVS_Centaurus]]card taking the raw HD video outputting HD SDI video
+-   [[AJA HDP|AJA_HDP]]converting from SDI to DVI
+-   Sony 23" model [[SDM-P234|SDM-P234]]which is supposed to work with AJA HDP in frame-locked mode
 
-The alternative 1 is the most expensive alternative (because of involving expensive [DVS Centaurus](/DVS_Centaurus) and not so expensive [AJA HDP](/AJA_HDP)), but it should pose least load on the computer running [UltraGrid](/UltraGrid). Also with the Sony monitor, it should provide frame-locked pixel-precise HD display, i.e. the best display quality.
+The alternative 1 is the most expensive alternative (because of involving expensive [[DVS Centaurus|DVS_Centaurus]]and not so expensive [AJA HDP](/AJA_HDP)), but it should pose least load on the computer running [UltraGrid](/UltraGrid). Also with the Sony monitor, it should provide frame-locked pixel-precise HD display, i.e. the best display quality.
 
 *Alternative 2:*
 
--   [DVS Centaurus](/DVS_Centaurus) card taking the raw HD video outputting it on DVI output
+-   [[DVS Centaurus|DVS_Centaurus]]card taking the raw HD video outputting it on DVI output
 
-This should provide the same load on the computer running [UltraGrid](/UltraGrid) as alternative 1. However, there are two possible problems: (1) DVI output on the [DVS Centaurus](/DVS_Centaurus) cards is shown in photographs but it is not documented in specifications so we don't know if it works and how, (2) it won't probably provide the same precision as [AJA HDP](/AJA_HDP), at least it's highly probable it won't be frame-locked.
+This should provide the same load on the computer running [[UltraGrid](/UltraGrid) as alternative 1. However, there are two possible problems: (1) DVI output on the [DVS Centaurus|DVS_Centaurus) cards is shown in photographs but it is not documented in specifications so we don't know if it works and how, (2]]it won't probably provide the same precision as [AJA HDP](/AJA_HDP), at least it's highly probable it won't be frame-locked.
 
 *Alternative 3:*
 
 -   Software display only
 
-This is the least expensive alternative, as [AJA HDP](/AJA_HDP) and especially [DVS Centaurus](/DVS_Centaurus) is not needed. However, it might pose inacceptable load on the machine running [UltraGrid](/UltraGrid) and performance evaluation is needed.
+This is the least expensive alternative, as [[AJA HDP](/AJA_HDP) and especially [DVS Centaurus](/DVS_Centaurus) is not needed. However, it might pose inacceptable load on the machine running [UltraGrid|UltraGrid]]and performance evaluation is needed.
 
 ### Convertors
 
@@ -73,7 +73,7 @@ Software
 
 The software takes uncompressed HD video from PCI, encapsulates it into RTP according to [draft-ietf-avt-uncomp-video-06](http://csperkins.org/ultragrid/publications/draft-ietf-avt-uncomp-video-06.txt) (and/or [RFC3497](http://www.zvon.org/tmRFC/RFC3497/Output/index.html)) and sends it to the network.
 
--   [UltraGrid](/UltraGrid) with modification that are needed to work with given HW
+-   [[UltraGrid|UltraGrid]]with modification that are needed to work with given HW
 
 ### Ultragrid bootable DVD
 
@@ -82,8 +82,8 @@ The Ultragrid bootable DVD image may be downloaded from <http://sitola.fi.muni.c
 Howto Guides
 ------------
 
--   [Howto on registering the card](/DVS_Centaurus#Our_experiences) (... in order to use [Centaurus](/DVS_Centaurus) card, it must be registered!)
--   Notes on [creating](/creating) and [using](/using) the DVD image.
+-   [[Howto on registering the card|DVS-Centaurus#Our_experiences[[ (... in order to use [[Centaurus|DVS-Centaurus]] card, it must be registered!)
+-   Notes on [[creating|creating]] and [[using|using]] the DVD image.
 
 Generic detailed step by step guides:
 

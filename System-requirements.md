@@ -15,7 +15,7 @@ Recommended Setup:
 -   JPEG compression requires a CUDA-capable NVidia GPU with compute capability &gt;= 2.0 (eg. NVidia GeForce 4xx or newer)
 -   For uncompressed 1.5Gbps streams (either sending or receiving), 10GbE network interface card is needed
     -   we test with PCIe Myricom 10GbE
--   For SDI send/recieve capabilities, [AJA, Blackmagick, Bluefish444, DELTACAST, DVS](/Tested_cards) card is required
+-   For SDI send/recieve capabilities, [[AJA, Blackmagick, Bluefish444, DELTACAST, DVS|Tested_cards]]card is required
 -   for most recommended and tested HW configurations please refer [this page](/Tested_HW_configurations)
 
 ### Software

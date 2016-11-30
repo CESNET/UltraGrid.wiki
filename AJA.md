@@ -1,6 +1,6 @@
-[Category:End-User Applications and Hardware](/Category:End-User_Applications_and_Hardware) __TOC__
+[[Category:End-User Applications and Hardware|Category:End-User_Applications_and_Hardware]]__TOC__
 
-AJA provides hardware convertors for [End-User Applications and Hardware](/End-User_Applications_and_Hardware), namely [AJA HD10A](/AJA_HD10A) and [AJA HDP](/AJA_HDP).
+AJA provides hardware convertors for [[End-User Applications and Hardware](/End-User_Applications_and_Hardware), namely [AJA HD10A|AJA_HD10A]]and [AJA HDP](/AJA_HDP).
 
 ### Contact information
 
