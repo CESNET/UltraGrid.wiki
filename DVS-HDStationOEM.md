@@ -4,6 +4,6 @@ An ultra solid, state of the art hardware base, designed with the developer in m
 
 ![HDStationBoard](Media/HDStationOEM300.jpg) 
 
-[HDStationBoard with Dual-Link SD/HD Module](Media/HDStationOEM_SHDL300.jpg)
+![HDStationBoard with Dual-Link SD/HD Module](Media/HDStationOEM_SHDL300.jpg)
 
 While perhaps more robust, it is much more expensive and has less features than the newer [[Centaurus|DVS-Centaurus]] card. Estimated retail price is around 12.000 EUR/piece.
