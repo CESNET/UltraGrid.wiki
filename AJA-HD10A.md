@@ -43,5 +43,5 @@ Experiences
 -----------
 
 -   Cinch-to-BNC converters are needed (buy them in GM, cca 10 CZK each) to connect SONY HVR-Z1E component output.
--   It works marvelously when connnected to [AJA HDP](/AJA_HDP) box.
+-   It works marvelously when connnected to [[AJA HDP|AJA_HDP]]box.
 -   It heats up considerably when running for prolonged periods of time.
