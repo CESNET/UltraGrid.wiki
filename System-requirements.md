@@ -11,12 +11,12 @@ Recommended Setup:
     -   Tested version: 2x 2-core Opteron CPUs,64-bit Ubuntu (both latest and LTS), Fedora, Debian and openSUSE
 -   OpenGL3 - compatible card
     -   Proprietary drivers strongly recommended
-    -   DXT compression on GPU requires OpenGL 3.1. DXT decompress needs GL_EXT_texture_compression_s3tc - if use Linux and Intel graphics, please read a note [[here|Compression_Settings#DXT_Compression]].
+    -   DXT compression on GPU requires OpenGL 3.1. DXT decompress needs GL_EXT_texture_compression_s3tc - if use Linux and Intel graphics, please read a note [[here|Compression-Settings#DXT-Compression]].
 -   JPEG compression requires a CUDA-capable NVidia GPU with compute capability &gt;= 2.0 (eg. NVidia GeForce 4xx or newer)
 -   For uncompressed 1.5Gbps streams (either sending or receiving), 10GbE network interface card is needed
     -   we test with PCIe Myricom 10GbE
--   For SDI send/recieve capabilities, [[AJA, Blackmagick, Bluefish444, DELTACAST, DVS|Tested-cards]]card is required
--   for most recommended and tested HW configurations please refer [[this page|Tested_HW_configurations]]
+-   For SDI send/recieve capabilities, [[AJA, Blackmagick, Bluefish444, DELTACAST, DVS|Tested-cards]] card is required
+-   for most recommended and tested HW configurations please refer [[this page|Tested-HW-configurations]]
 
 ### Software
 
@@ -44,7 +44,7 @@ To meet UltraGrid recommended, well-performing and best supported setup, we reco
 
 Recommended packages for clean install of ubuntu
 
-`apt-get install gcc binutils make ntp openvpn nmap iperf nuttcp slurm wireshark tcpdump byobu gkermit xinit xterm openbox build-essential autoconf automake git libtool freeglut3-dev libgl1-mesa-dev libglew-dev libasound2-dev libv4l-dev libavcodec-dev liabav-tool libavcodec-extra-53 openssh-server openssh-client mc vim vlc alsa-utils zip rar firefox`
+`apt-get install gcc binutils make ntp openvpn nmap iperf nuttcp slurm wireshark tcpdump byobu gkermit xinit xterm openbox build-essential autoconf automake git libtool freeglut3-dev libgl1-mesa-dev libglew-dev libasound2-dev libv4l-dev libavcodec-dev liabav-tool libavcodec-extra-53 openssh-server openssh-client mc vim vlc alsa-utils zip rar firefox`
 
 OS X
 ----
@@ -54,7 +54,7 @@ OS X
 -   Intel-based iMac, MacBook or MacPro, preferably with NVidia graphics card
 -   optionally 10GbE network interface card for 1.5Gbps streams (either sending or receiving)
     -   we test with PCIe Myrinet 10GbE
--   For sending capabilities, card supported with AV Foundation (like AJA) or [other card supported natively by UltraGrid](/Tested_cards).
+-   For sending capabilities, card supported with AV Foundation (like AJA) or [[other card supported natively by UltraGrid|Tested_cards]].
 
 ### Software
 
