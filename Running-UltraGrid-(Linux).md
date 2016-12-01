@@ -35,6 +35,7 @@ After you have selected the source, you need to set it up for the correct input 
 Choose the suitable setting (colon-separated), you may run your sender by adding the reciever's IP address
 
 `./uv -t decklink:0:6:2vuy 192.0.43.10`
+
 `./uv -t decklink:0:2:RGBA www.example.com`
 
 Reciever setting
@@ -51,6 +52,7 @@ Select the display you like and appending it to the command, adding `:help` to t
 Select the arguments (if any), add them (colon-separated) with the source's IP address:
 
 `./uv -d decklink:0 192.0.43.10`
+
 `./uv -d dvs example.com`
 
 If you want to use **gl**, you will run this command within your graphical environment
