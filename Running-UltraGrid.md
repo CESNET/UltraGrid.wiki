@@ -2,7 +2,7 @@ Ultragrid is a command line application, run either via command *uv* (if you ins
 
 `./uv`
 
-On Mac OS X, you can also run UltraGrid from the application bundle. Bundle creation is described [[here|Setup-UltraGrid-(MacOS-X-source)#Creating-application-bundle]]. If running from bundle, use whole path to the binary inside the bundle:
+On Mac OS X, you can also run UltraGrid from the application bundle. Bundle creation is described [[here|Setup-UltraGrid-(MacOS-X-source)#creating-application-bundle]]. If running from bundle, use whole path to the binary inside the bundle:
 
 *<path_to>***`/uv.app/Contents/MacOS/uv`**
 
