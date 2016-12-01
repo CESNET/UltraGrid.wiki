@@ -1,4 +1,4 @@
-You can encrypt both video and audio with 128-bit AES CTR encryption. Use is simply to pass --encryption option:
+You can encrypt both video and audio with 128-bit AES CTR encryption. Use is simply to pass `--encryption` option:
 
 `uv -t `<vidcap>` -s `<audcap>` --encryption `<key_material>` `<receiver>
 
