@@ -1,25 +1,38 @@
 
+This page contains connection schemes of currently supported SDI/DVI/HDMI capture/monitor cards in Ultragrid.
+
 Table of Contents
 =================
 
-      * [AJA Kona 3](#aja-kona-3)
-      * [AJA Kona 3G](#aja-kona-3g)
-      * [BlackMagic Design DeckLink Pro HD PCI](#blackmagic-design-decklink-pro-hd-pci)
-      * [Decklink 4K Extreme](#decklink-4k-extreme)
-      * [Decklink HD Extreme 3D ](#decklink-hd-extreme-3d)
-      * [Decklink Mini Monitor](#decklink-mini-monitor)
-      * [Decklink Mini Recorder](#decklink-mini-recorder)
-      * [Decklink Quad](#decklink-quad)
-      * [DELTACAST DELTA-3G-e 22](#deltacast-delta-3g-e-22)
-      * [DELTACAST DELTA-dvi-e 20](#deltacast-delta-dvi-e-20)
-      * [DELTACAST DELTA-hd4k-elp](#deltacast-delta-hd4k-elp)
-      * [DVS Centaurus I/II](#dvs-centaurus-iii)
-      * [Bluefish EpochSupernova](#bluefish-epochsupernova)
-      * [Intensity](#intensity)
-      * [Intensity Pro](#intensity-pro)
-      * [SVGs](#svgs)
+### AJA
+* [AJA Kona 3](#aja-kona-3)
+* [AJA Kona 3G](#aja-kona-3g)
 
-Connection schemes of currently supported SDI/DVI/HDMI capture/monitor cards in Ultragrid.
+### Decklink
+* [BlackMagic Design DeckLink Pro HD PCI](#blackmagic-design-decklink-pro-hd-pci)
+* [Decklink 4K Extreme](#decklink-4k-extreme)
+* [Decklink HD Extreme 3D ](#decklink-hd-extreme-3d)
+* [Decklink Mini Monitor](#decklink-mini-monitor)
+* [Decklink Mini Recorder](#decklink-mini-recorder)
+* [Decklink Quad](#decklink-quad)
+
+### DELTACAST
+* [DELTACAST DELTA-3G-e 22](#deltacast-delta-3g-e-22)
+* [DELTACAST DELTA-dvi-e 20](#deltacast-delta-dvi-e-20)
+* [DELTACAST DELTA-hd4k-elp](#deltacast-delta-hd4k-elp)
+
+### DVS
+* [DVS Centaurus I/II](#dvs-centaurus-iii)
+
+### BlueFish
+* [Bluefish EpochSupernova](#bluefish-epochsupernova)
+
+### Intensity
+* [Intensity](#intensity)
+* [Intensity Pro](#intensity-pro)
+
+* [Download SVGs](#svgs)
+
 
 AJA Kona 3
 ----------
