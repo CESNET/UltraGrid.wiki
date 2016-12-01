@@ -1,19 +1,17 @@
-<div style=" text-align:center; font-size:15px ">
-**Here you can download the latest versions of Ultragrid. The links either directlink to the release or to the installation manual, if the installation requires several steps.
-Please note that the source installation requires you to compile UltraGrid manually. Compile section shows you how to do this.
-**
+Here you can download the latest versions of Ultragrid. The links either directlink to the release or to the installation manual, if the installation requires several steps.
 
-</div>
-<table class="layout plainlinks" style="width:100%; margin:auto; text-align:left; background:transparent;">
+Please note that the source installation requires you to compile UltraGrid manually. Compile section shows you how to do this.
+
+<table class="layout plainlinks" style="margin:auto; text-align:left; background:transparent;">
 <tr>
-<td style="width:25% ; text-align:center; padding:10px;">
-<a href="Install-UltraGrid.md#fedora"><img src="Media/Fedora.jpeg" alt="Fedora"></a>
+<td style="width:25% ; text-align:center;">
+<a href="Install-UltraGrid#fedora"><img src="Media/Fedora.jpeg" alt="Fedora"></a>
 </td>
-<td style="width:25% ; text-align:center; padding:10px;">
-<a href="Install-UltraGrid.md#ubuntu"><img src="Media/Ubuntu.jpeg" alt="Ubuntu"></a>
+<td style="width:25% ; text-align:center;">
+<a href="Install-UltraGrid#ubuntu"><img src="Media/Ubuntu.jpeg" alt="Ubuntu"></a>
 </td>
-<td style="width:25% ; text-align:center; padding:10px;">
-<a href="Install-UltraGrid.md#debian"><img src="Media/Debian.jpeg" alt="Debian"></a>
+<td style="width:25% ; text-align:center;">
+<a href="Install-UltraGrid#debian"><img src="Media/Debian.jpeg" alt="Debian"></a>
 </td>
 </tr>
 <tr>
