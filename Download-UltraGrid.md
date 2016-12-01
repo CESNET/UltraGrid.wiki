@@ -7,9 +7,7 @@ Please note that the source installation requires you to compile UltraGrid manua
 <table class="layout plainlinks" style="width:100%; margin:auto; text-align:left; background:transparent;">
 <tr>
 <td style="width:25% ; text-align:center; padding:10px;">
-![Install_UltraGrid\#fedora| Fedora Binary](Media/Fedora.jpeg)
-[[Fedora - Binary|Install-UltraGrid#fedora]]
-
+<a href="./Install-Ultragrid.md#fedora"><img src="Media/Fedora.jpeg" alt="Fedora" width="50"></a>
 </td>
 <td style="width:25% ; text-align:center; padding:10px;">
 ![Install_UltraGrid\#ubuntu| Ubuntu Binary](Media/Ubuntu.jpeg)
