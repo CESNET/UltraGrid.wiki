@@ -222,7 +222,7 @@ the same in previous case)</p></td>
 
 ### Latency
 
-We also measured the latency added by the compression modules. For the tests 1080p@30fps was used, compressing at [[**hd7**|UltraGrid_Testbed#hd7]]running Ubuntu and decompression done by **hd2**
+We also measured the latency added by the compression modules. For the tests 1080p@30fps was used, compressing at **hd7** running Ubuntu and decompression done by **hd2**
 
 | module           | end-to-end latency                |
 |------------------|-----------------------------------|
