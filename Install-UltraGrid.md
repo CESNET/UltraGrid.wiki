@@ -105,10 +105,10 @@ Source
 
 -   version **1.2** ([ultragrid-1.2.tar.gz](http://sourceforge.net/projects/ultragrid/files/ultragrid-1.2/ultragrid-1.2.tar.gz/download))
 
-'''GIT Repository (Most recent, but unstable - we provide only limited support): '''
+### GIT Repository (Most recent, but unstable - we provide only limited support)
 
--   [Repository](https://github.com/CESNET/UltraGrid.git)
+-   <https://github.com/CESNET/UltraGrid.git>
 
 ### GIT Snapshot (Updated nightly)
 
--   [GIT Snapshot](http://sourceforge.net/projects/ultragrid/files/ultragrid-nightly.tar.gz/download)
+-   <http://sourceforge.net/projects/ultragrid/files/ultragrid-nightly.tar.gz/download>
