@@ -44,4 +44,4 @@ Although we tested only Linsys Quad, other boards can also work (load appropriat
 
 `sdivideocfg -m 0 /dev/sdivideorx0 # as root`
 
-`sdivideocfg -s 4147200 /dev/sdivideorx0 # as root; buffer size depends on the used format and pixel mode`
+`sdivideocfg -s 4147200 /dev/sdivideorx0 # as root; buffer size depends on the used format and pixel mode`
