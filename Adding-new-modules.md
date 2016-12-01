@@ -97,8 +97,8 @@ Makefile.in
 
 There is need for one simple rule in Makefile.in:
 
-    @VCAPTURE_FILTER_BLANK_LIB_TARGET@: @BLANK_OBJ@
-       $(LINKER) $(LDFLAGS) -shared -Wl,-soname,module_vcapfilter_blank.so $^ @BLANK_LIBS@ -o $@
+     @VCAPTURE_FILTER_BLANK_LIB_TARGET@: @BLANK_OBJ@
+     $(LINKER) $(LDFLAGS) -shared -Wl,-soname,module_vcapfilter_blank.so $^ @BLANK_LIBS@ -o $@
 
 From the above, SONAME is not mandatory (since nothing will be linked with it) but it is a good habit do provide one.
 
