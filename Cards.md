@@ -3,7 +3,7 @@ Connection schemes of currently supported SDI/DVI/HDMI capture/monitor cards in 
 AJA Kona 3
 ----------
 
-![AJA_Kona_3.png](Media/AJA_Kona_3.png)
+![AJA_Kona_3.png](Media/AJA_Kona_3.png | width=600)
 
 AJA Kona 3G
 -----------
