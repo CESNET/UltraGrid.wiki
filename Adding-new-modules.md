@@ -9,7 +9,7 @@ Easiest way is to add module source to OBJ variable in Makefile.in. However, thi
 
 ### Naming convention
 
-Module name is in format module_<category>_<name>.so. Names of categories can be found in file lib_common.cpp, in struct library_class_info.
+Module name is in format `module_<category>_<name>.so`. Names of categories can be found in file `lib_common.cpp`, in `struct library_class_info`.
 
 ### Creating target
 
