@@ -67,12 +67,13 @@ If didn't wanted the module to be explicitly disabled (req != no) and dependenci
     if test $blank_req != no -a $FOUND_BLANK_DEP = yes
     then
 
-     // Values from pkg-config
-       CFLAGS="$CFLAGS ${BLANK_CFLAGS}"
-       CXXFLAGS="$CXXFLAGS ${BLANK_CFLAGS}"
-       BLANK_OBJ="src/capture_filter/blank.o"
+Values from pkg-config:
 
-     // Name of the module should respect above-mentioned naming convention. Path is somehow arbitrary:
+        CFLAGS="$CFLAGS ${BLANK_CFLAGS}"
+        CXXFLAGS="$CXXFLAGS ${BLANK_CFLAGS}"
+        BLANK_OBJ="src/capture_filter/blank.o"
+
+Name of the module should respect above-mentioned naming convention. Path is somehow arbitrary:
 
        AC_SUBST(VCAPTURE_FILTER_BLANK_LIB_TARGET, "lib/ultragrid/module_vcapfilter_blank.so")
        LIB_TARGETS="$LIB_TARGETS $VCAPTURE_FILTER_BLANK_LIB_TARGET"
