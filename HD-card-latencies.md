@@ -1,4 +1,4 @@
-[[Category:End-User Applications and Hardware|Category:End-User_Applications_and_Hardware) Based on information by [Michael Wellings](mailto:wellings@washington.edu]]from University of Washington and ResearchChannel, there is an overview of processing latencies of different HD cards:
+Based on information by [Michael Wellings](mailto:wellings@washington.edu) from University of Washington and ResearchChannel, there is an overview of processing latencies of different HD cards:
 
 -   Optibase VIdeopump - 8 frames delay on board
 -   AJA XENA HD\* about 8 frames delay on board
