@@ -16,4 +16,4 @@
 <!-- -->
 
 -   **Need more help?**
-    -   ... contact the development team: <ultragrid-dev@lindir.ics.muni.cz>
+    -   ... contact the development team: <ultragrid-dev@cesnet.cz>
