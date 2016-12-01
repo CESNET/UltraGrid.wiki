@@ -55,10 +55,6 @@ First, enter the ultragrid directory.
 
 Ultragrid configuration script (autogen.sh) expects that VideoMasterHD is located in ultragrid/VideoMasterHD/ directory (where ultragrid is top-level ultragrid directory, not the nested one). If so, no further action is required. If you choosed alternative location, you will need to pass to UltraGrid's autogen.sh script its location (in [this step](https://www.sitola.cz/igrid/index.php/Setup_UltraGrid_%28Linux_source%29#Compilation)):
 
-`./configure --with-deltacast=`
+`./configure --with-deltacast=<dir>`
 
-<ir>
-where
-
-<dir>
-is the location of your VideoMasterHD.
+where `<dir>` is the location of your VideoMasterHD.
