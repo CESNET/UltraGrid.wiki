@@ -7,24 +7,18 @@ Please note that the source installation requires you to compile UltraGrid manua
 <table class="layout plainlinks" style="width:100%; margin:auto; text-align:left; background:transparent;">
 <tr>
 <td style="width:25% ; text-align:center; padding:10px;">
-<a href="./Install-Ultragrid.md#fedora"><img src="Media/Fedora.jpeg" alt="Fedora" width="50"></a>
+<a href="Install-UltraGrid.md#fedora"><img src="Media/Fedora.jpeg" alt="Fedora"></a>
 </td>
 <td style="width:25% ; text-align:center; padding:10px;">
-![Install_UltraGrid\#ubuntu| Ubuntu Binary](Media/Ubuntu.jpeg)
-[[Ubuntu - Binary|Install-UltraGrid#ubuntu]]
-
+<a href="Install-UltraGrid.md#ubuntu"><img src="Media/Ubuntu.jpeg" alt="Ubuntu"></a>
 </td>
 <td style="width:25% ; text-align:center; padding:10px;">
-![Install_UltraGrid\#debian| Debian Binary](Media/Debian.jpeg)
-[[Debian - Binary|Install-UltraGrid#debian]]
-
+<a href="Install-UltraGrid.md#debian"><img src="Media/Debian.jpeg" alt="Debian"></a>
 </td>
 </tr>
 <tr>
 <td style="width:25% ; text-align:center; padding:10px;">
-![<https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win32.zip>| Windows Binary](Media/Windows.png)
-[Windows - Binary](https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win32.zip)
-
+<a href="https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win32.zip"><img src="Media/Windows.png" alt="Windows"></a>
 </td>
 <td style="width:25% ; text-align:center; padding:10px;">
 ![<https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-macos.dmg>| MacOS Binary](Media/MacOS.jpg)
