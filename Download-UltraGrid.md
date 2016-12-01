@@ -2,7 +2,7 @@ Here you can download the latest versions of Ultragrid. The links either directl
 
 Please note that the source installation requires you to compile UltraGrid manually. Compile section shows you how to do this.
 
-<table class="layout plainlinks" style="margin:auto; text-align:left; background:transparent;">
+<table>
 <tr>
 <td>
 <a href="Install-UltraGrid"><img src="Media/Fedora.jpeg" alt="Fedora"></a>
@@ -22,7 +22,7 @@ Please note that the source installation requires you to compile UltraGrid manua
 <a href="https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-macos.dmg"><img src="Media/MacOS.jpg" alt="macOS"></a>
 </td>
 <td>
-<a href="https://github.com/CESNET/UltraGrid/archive/v1.3.tar.gz"><img src="Media/wheel.png" alt="Source code"></a>
+<a href="https://github.com/CESNET/UltraGrid/archive/v1.3.tar.gz"><img src="Media/Wheel.png" alt="Source code"></a>
 </td>
 </tr>
 <tr>
@@ -30,7 +30,7 @@ Please note that the source installation requires you to compile UltraGrid manua
 <a href="https://github.com/CESNET/UltraGrid"><img src="Media/Git.png" alt="GIT repository"></a>
 </td>
 <td>
-<a href="http://sourceforge.net/projects/ultragrid/files/ultragrid-nightly.tar.gz/download"><img src="Media/cameraa.png" alt="Nightly builds"></a>
+<a href="http://sourceforge.net/projects/ultragrid/files/ultragrid-nightly.tar.gz/download"><img src="Media/Cameraa.png" alt="Nightly builds"></a>
 </td>
 </tr>
 </table>
