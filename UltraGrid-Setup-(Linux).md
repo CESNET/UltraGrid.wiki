@@ -18,54 +18,49 @@ First extend network buffer sizes:
 
 To compile UltraGrid, you require `gcc`, `make`, `automake` and `autoconf` packages (the package names work for all OSes):
 
-` # as root:`
-` yum install gcc make automake autoconf # Fedora, CentOS`
-` apt-get install gcc make automake autoconf # Ubuntu, Debian`
-` zypper install gcc make automake autoconf # OpenSUSE`
+     # as root:
+     yum install gcc make automake autoconf # Fedora, CentOS
+     apt-get install gcc make automake autoconf # Ubuntu, Debian
+     zypper install gcc make automake autoconf # OpenSUSE
 
-***TODO: Martin - explain the following or move it to FAQ***
+**TODO: Martin - explain the following or move it to FAQ**
 
 Make sure that especially the following services are stopped, disabled or not installed at all:
 
-`avahi-daemon`
-`iptables`
-`irqbalance`
+     avahi-daemon
+     iptables
+     irqbalance
 
 Names of the services may slightly vary across different systems.
 
-***/TODO***
+**TODO**
 
 Drivers
 -------
 
 After setting your OS, install card driver for your card (if any):
 
-[[Centaurus|Centaurus-Setup-(Linux)]]
-
-[[Quad|Quad-Setup-(Linux)]]
-
-[[DeckLink|DeckLink-Setup-(Linux)]]
+- [[Centaurus|Centaurus-Setup-(Linux)]]
+- [[Quad|Quad-Setup-(Linux)]]
+- [[DeckLink|DeckLink-Setup-(Linux)]]
 
 Additional modules
 ------------------
 
 If you are willing to use some of the extensions, you must get them ready prior to compiling UltraGrid:
 
-[[Portaudio|Portaudio-Setup-(Linux)]]
-
-[[DXT compression|FastDXT-Setup-(Linux)]]
-
-[[GPU accelerated DXT compression|RTGPU-Setup-(Linux)]]
+- [[Portaudio|Portaudio-Setup-(Linux)]]
+- [DXT compression|FastDXT-Setup-(Linux)]] 
+- [[GPU accelerated DXT compression|RTDXT-Setup]]
 
 Compiling UltraGrid
 -------------------
 
 Once all above is done, based on your preferences, run the configuration script:
 
-` cd ultragrid`
-` ./autogen.sh`
+` cd ultragrid && ./autogen.sh`
 
-Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command - ./autogen.sh --with-dvs=<path_to_DVS_SDK>, where the path is where you extracted the tarball (in step [[installing Centaurus drivers|Centaurus-Setup-(Linux))]].
+Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command - ./autogen.sh --with-dvs=<path_to_DVS_SDK>, where the path is where you extracted the tarball (in step [[installing Centaurus drivers|Centaurus-Setup-(Linux)]].
 
 Here you can check whether all the features you have selected were detected and are going to be included. If so, compile UltraGrid:
 
@@ -73,11 +68,11 @@ Here you can check whether all the features you have selected were detected and 
 
 If no error has occured, the compilation is complete and ultragrid is ready to run. If you do not have `zip` installed, the following error will occur. This is because of an attempt to install an extension and has no effect on ultragrid's overall installation.
 
-` Creating AccessGrid plugin: uvRecieverService.zip`
-` make: zip: Command not found`
-` make: *** [ag_plugin/uvRecieverService.zip] Error 127`
+     Creating AccessGrid plugin: uvRecieverService.zip
+     make: zip: Command not found
+     make: *** [ag_plugin/uvRecieverService.zip] Error 127
 
 Run
 ---
 
-Now you are ready to [[run UltraGrid|Running-UltraGrid-(Linux)]],
+Now you are ready to [[run UltraGrid|Running-UltraGrid-(Linux)]]
