@@ -5,13 +5,13 @@ Please note that the source installation requires you to compile UltraGrid manua
 <table>
 <tr>
 <td>
-<a href="Install-UltraGrid"><img src="Media/Fedora.jpeg" alt="Fedora"></a>
+<a href="Install-UltraGrid"><img src="Media/Fedora.jpeg" alt="Fedora" width="60"></a>
 </td>
 <td>
-<a href="Install-UltraGrid"><img src="Media/Ubuntu.jpeg" alt="Ubuntu"></a>
+<a href="Install-UltraGrid"><img src="Media/Ubuntu.jpeg" alt="Ubuntu" width="60"></a>
 </td>
 <td>
-<a href="Install-UltraGrid"><img src="Media/Debian.jpeg" alt="Debian"></a>
+<a href="Install-UltraGrid"><img src="Media/Debian.jpeg" alt="Debian" width="60"></a>
 </td>
 </tr>
 <tr>
