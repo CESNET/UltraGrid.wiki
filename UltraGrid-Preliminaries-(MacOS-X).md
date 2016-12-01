@@ -18,4 +18,4 @@ This page lists recommended and minimal hardware requirements as well as the sof
 
 ### Download
 
-You may download UltraGrid [[[here|Download-UltraGrid#macos-binaries]] or check it's performance [[here|UltraGrid-Performance-(MacOS-X)]].
+You may download UltraGrid [[here|Install-UltraGrid#macos-binaries]] or check it's performance [[here|UltraGrid-Performance-(MacOS-X)]].
