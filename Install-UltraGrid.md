@@ -50,17 +50,17 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems.
 
 -   Install the SITOLA repository. To do this, download the latest sitola-repo package available for your distribution and install it:
 
-**Debian 8 Jessie**
+### Debian 8 Jessie
 
 `wget `[`http://obs.fi.muni.cz:82/sitola/Debian_80/all/sitola-repo_20150602_all.deb`](http://obs.fi.muni.cz:82/sitola/Debian_80/all/sitola-repo_20150602_all.deb)
 `sudo dpkg -i sitola-repo_20150602_all.deb`
 
-**Ubuntu 14.04:**
+### Ubuntu 14.04
 
 `wget `[`http://obs.fi.muni.cz:82/sitola/Ubuntu_1404/all/sitola-repo_20150602_all.deb`](http://obs.fi.muni.cz:82/sitola/Ubuntu_1404/all/sitola-repo_20150602_all.deb)
 `sudo dpkg -i sitola-repo_20150602_all.deb`
 
-**Ubuntu 16.04:**
+###Ubuntu 16.04
 
 `wget `[`http://obs.fi.muni.cz:82/sitola/Ubuntu_1604/all/sitola-repo_20160427_all.deb`](http://obs.fi.muni.cz:82/sitola/Ubuntu_1604/all/sitola-repo_20160427_all.deb)
 `sudo dpkg -i sitola-repo_20160427_all.deb`
@@ -86,13 +86,13 @@ Or you can get most fresh version of UltraGrid with
 -   version **1.3** - <http://sourceforge.net/projects/ultragrid/files/ultragrid-1.3/UltraGrid-1.3-win32.zip/download>
 -   **nightly build** - <http://sourceforge.net/projects/ultragrid/files/UltraGrid-nightly-win32.zip>
 
-## Mac OS X binaries
+## macOS binaries
 
 -   version **1.3** (23rd Dec 2014) [UltraGrid-1.3-OSX.dmg](http://sourceforge.net/projects/ultragrid/files/ultragrid-1.3/UltraGrid-1.3-OSX.dmg/download)
 
 -   **nightly build** - <http://sourceforge.net/projects/ultragrid/files/UltraGrid-nightly.dmg/download>
 
- Source
+Source
 ------
 
 ### Fedora, Ubuntu & Debian
