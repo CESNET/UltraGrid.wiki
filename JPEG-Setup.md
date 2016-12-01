@@ -5,13 +5,11 @@ For JPEG compression you will need to have CUDA-capable NVidia card (a reasonabl
 ### Compiling GPUJPEG library
 
 
-'''needed only for UltraGrid 1.1-rc2 and higher '''
+_needed only for UltraGrid 1.1-rc2 and higher_
 
 Enter the libgpujpeg directory and compile the library:
 
-`cd libgpujpeg`
-
-`make`
+`cd libgpujpeg && make`
 
 If you use gcc &gt; 4.4 (most major Linux distributions) you will need to use an older gcc version. It can be achieved in Ubuntu with this commands (as root, eg. with sudo):
 
@@ -23,28 +21,21 @@ If you use gcc &gt; 4.4 (most major Linux distributions) you will need to use an
 
 `update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.4 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.4`
 
-Than, you can switch between different versions easily with following command:
+Then, you can switch between different versions easily with the following command:
 
 `update-alternatives --config gcc`
 
 ### Configuring UltraGrid
 
-UltraGrid configuration script expects that CUDA Toolkit installation is located in /usr/local/cuda (default). If so, no other action is required. If it is located in other place, you can pass its directory to UltraGrid configuration script with '''--with-cuda=
-
-<dir>
-''' parameter (in [this step](https://www.sitola.cz/igrid/index.php/Setup_UltraGrid_%28Linux_source%29#Compilation)). Eg.:
+UltraGrid configuration script expects that CUDA Toolkit installation is located in /usr/local/cuda (default). If so, no other action is required. If it is located in other place, you can pass its directory to UltraGrid configuration script with `--with-cuda=<dir>` parameter (in [this step](Setup-UltraGrid-(Linux-source)#compilation)). E.g.:
 
 `./configure --with-cuda=/opt/cuda/`
 
 You should verify if JPEG is going to be compiled from the script output. Look for line like this:
 
+     Configuration summary:
+     <--- output omitted -->
+     JPEG ........................ yes
+     <--- output omitted -->
 
-`Configuration summary:`
-
-` <--- output omitted -->`
-
-` JPEG ........................ yes`
-
-` <--- output omitted -->`
-
-If you have supported NVidia Toolkit and have passed its output to the script (if needed) and you still don't see JPEG support enabled, consider reporting a bug to us. 
+If you have supported NVidia Toolkit and have passed its output to the script (if needed) and you still don't see JPEG support enabled, consider [reporting a bug to us](mailto:ultragrid-dev@cesnet.cz). 
