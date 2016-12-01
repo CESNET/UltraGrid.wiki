@@ -69,22 +69,22 @@ If didn't wanted the module to be explicitly disabled (req != no) and dependenci
 
 Values from pkg-config:
 
-        CFLAGS="$CFLAGS ${BLANK_CFLAGS}"
-        CXXFLAGS="$CXXFLAGS ${BLANK_CFLAGS}"
-        BLANK_OBJ="src/capture_filter/blank.o"
+`CFLAGS="$CFLAGS ${BLANK_CFLAGS}"`
+`CXXFLAGS="$CXXFLAGS ${BLANK_CFLAGS}"`
+`BLANK_OBJ="src/capture_filter/blank.o"`
 
 Name of the module should respect above-mentioned naming convention. Path is somehow arbitrary:
 
-       AC_SUBST(VCAPTURE_FILTER_BLANK_LIB_TARGET, "lib/ultragrid/module_vcapfilter_blank.so")
-       LIB_TARGETS="$LIB_TARGETS $VCAPTURE_FILTER_BLANK_LIB_TARGET"
-       LIB_OBJS="$LIB_OBJS $BLANK_OBJ"
-       LIB_MODULES="$LIB_MODULES $BLANK_LIBS"
-       blank=yes
-    fi
+        AC_SUBST(VCAPTURE_FILTER_BLANK_LIB_TARGET, "lib/ultragrid/module_vcapfilter_blank.so")
+        LIB_TARGETS="$LIB_TARGETS $VCAPTURE_FILTER_BLANK_LIB_TARGET"
+        LIB_OBJS="$LIB_OBJS $BLANK_OBJ"
+        LIB_MODULES="$LIB_MODULES $BLANK_LIBS"
+        blank=yes
+      fi
 
-    if test $blank_req = yes -a $blank = no; then
-         AC_MSG_ERROR([Blank dep not found (libswscale)]);
-    fi
+      if test $blank_req = yes -a $blank = no; then
+          AC_MSG_ERROR([Blank dep not found (libswscale)]);
+     fi
 
 We will use these values in Makefile.in furthermore
 
