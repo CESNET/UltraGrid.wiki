@@ -95,13 +95,13 @@ Or you can get most fresh version of UltraGrid with
 Source
 ------
 
-### Fedora, Ubuntu & Debian
+## Fedora, Ubuntu & Debian
 
-**Latest stable release:**
+### Latest stable release
 
 -   version **1.3** (released 23rd Dec 2014) ([ultragrid-1.3.tar.bz2](http://sourceforge.net/projects/ultragrid/files/ultragrid-1.3/ultragrid-1.3.tar.bz2/download))
 
-**Older versions:**
+### Older versions
 
 -   version **1.2** ([ultragrid-1.2.tar.gz](http://sourceforge.net/projects/ultragrid/files/ultragrid-1.2/ultragrid-1.2.tar.gz/download))
 
@@ -109,6 +109,6 @@ Source
 
 -   [Repository](https://github.com/CESNET/UltraGrid.git)
 
-'''GIT Snapshot (Updated nightly): '''
+### GIT Snapshot (Updated nightly)
 
 -   [GIT Snapshot](http://sourceforge.net/projects/ultragrid/files/ultragrid-nightly.tar.gz/download)
