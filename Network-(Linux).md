@@ -4,6 +4,7 @@ As low network buffer sizes can cause frame loss, it is advisable to increase th
 
 - Add the following lines to file `/etc/sysctl.conf`
 
+
       #Extended network buffers for UltraGrid
        net.core.wmem_max=8388608
        net.core.wmem_default=8388608
