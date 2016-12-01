@@ -50,7 +50,7 @@ Additional modules
 If you are willing to use some of the extensions, you must get them ready prior to compiling UltraGrid:
 
 - [[Portaudio|Portaudio-Setup-(Linux)]]
-- [DXT compression|FastDXT-Setup-(Linux)]] 
+- [[DXT compression|FastDXT-Setup-(Linux)]] 
 - [[GPU accelerated DXT compression|RTDXT-Setup]]
 
 Compiling UltraGrid
@@ -60,7 +60,7 @@ Once all above is done, based on your preferences, run the configuration script:
 
 ` cd ultragrid && ./autogen.sh`
 
-Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command - ./autogen.sh --with-dvs=<path_to_DVS_SDK>, where the path is where you extracted the tarball (in step [[installing Centaurus drivers|Centaurus-Setup-(Linux)]].
+Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command `./autogen.sh --with-dvs=<path_to_DVS_SDK>`, where the path is where you extracted the tarball (in step [[installing Centaurus drivers|Centaurus-Setup-(Linux)]].
 
 Here you can check whether all the features you have selected were detected and are going to be included. If so, compile UltraGrid:
 
