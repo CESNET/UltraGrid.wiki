@@ -27,7 +27,7 @@ Then, you can switch between different versions easily with the following comman
 
 ### Configuring UltraGrid
 
-UltraGrid configuration script expects that CUDA Toolkit installation is located in /usr/local/cuda (default). If so, no other action is required. If it is located in other place, you can pass its directory to UltraGrid configuration script with `--with-cuda=<dir>` parameter (in [this step](Setup-UltraGrid-(Linux-source)#compilation)). E.g.:
+UltraGrid configuration script expects that CUDA Toolkit installation is located in /usr/local/cuda (default). If so, no other action is required. If it is located in other place, you can pass its directory to UltraGrid configuration script with `--with-cuda=<dir>` parameter. E.g.:
 
 `./configure --with-cuda=/opt/cuda/`
 
