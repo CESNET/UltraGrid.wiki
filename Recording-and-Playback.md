@@ -21,6 +21,7 @@ Also, you can process saved images, depending on its compression.
 You can process uncompressed **YUV** frames like that:
 
 `ls | grep '\.yuv$' | sed 's/\.yuv$//' | parallel mv {}.yuv {}.Y  # files need to have .Y extension `
+
 `avconv -pix_fmt uyvy422 -s 1920x1080 -i %08d.Y -codec:v huffyuv out.avi`
 
 #### H.264
@@ -32,6 +33,7 @@ You can process uncompressed **YUV** frames like that:
 or if there are more files (than maximal argument list size), you can use:
 
 `:>| out.h264`
+
 `ls [0123456789]*.h264 | xargs -n 1 sh -c 'cat "$0" >> out.h264'`
 
 Then you may convert video to more convenient file format, eg:
@@ -57,6 +59,7 @@ or (transcoding to H.264, single pass)
 or (transcoding to H.264, two pass, very high quality)
 
 `mencoder mf://*jpg -ovc x264 -x264encopts pass=1:preset=veryslow:bitrate=20000:tff -o /dev/null`
+
 `mencoder mf://*jpg -audiofile sound.wav -oac copy -ovc x264 -x264encopts pass=2:preset=veryslow:bitrate=20000:tff -o out.avi`
 
 ### Converting video for UltraGrid
@@ -75,13 +78,13 @@ Drop PNM headers:
 
 Finally, create **video.info** (in same folder) with following content (change size,fps and count):
 
-`version 1`
-`width 320`
-`height 240`
-`fourcc RGB2`
-`fps 24.00`
-`interlacing 0`
-`count 1000`
+     version 1
+     width 320
+     height 240
+     fourcc RGB2
+     fps 24.00
+     interlacing 0
+     count 1000
 
 #### MJPEG
 
@@ -91,13 +94,13 @@ You can also create JPEG files instead to RGB to reduce required disk space. The
 
 And, subsequently, add correct metadata file (called video.info in same directory):
 
-`version 1`
-`width 320`
-`height 240`
-`fourcc MJPG`
-`fps 24.00`
-`interlacing 0`
-`count 1000`
+     version 1
+     width 320
+     height 240
+     fourcc MJPG
+     fps 24.00
+     interlacing 0
+     count 1000
 
 Now you should be able to play image sequence by executing:
 
