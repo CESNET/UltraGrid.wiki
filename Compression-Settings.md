@@ -4,7 +4,7 @@ Video compression settings
 Uncompressed video
 ------------------
 
-Whenever running UltraGrid with uncompressed video, it is desirable to use Jumbo frames if possible (see [[here|UltraGrid_FAQ#Determining-max-MTU-size]]:
+Whenever running UltraGrid with uncompressed video, it is desirable to use Jumbo frames if possible (see [[here|UltraGrid-FAQ#Determining-max-MTU-size]]:
 
 `uv -m 8500 <other_parameters> receiver`
 
