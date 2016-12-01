@@ -1,5 +1,27 @@
 Here you can download the **UltraGrid** for your computer. You can use either source release or binary packages suitable for your system.
 
+Table of Contents
+=================
+
+* [Binaries](#binaries)
+ * [Linux binaries](#linux-binaries)
+  * [Fedora](#fedora)
+   * [Ubuntu](#ubuntu)
+    * [Debian 8 Jessie](#debian-8-jessie)
+    * [Ubuntu 14.04](#ubuntu-1404)
+    * [Ubuntu 16.04](#ubuntu-1604)
+ * [Windows binaries](#windows-binaries)
+ * [macOS binaries](#macos-binaries)
+* [Source](#source)
+  * [Fedora, Ubuntu &amp; Debian](#fedora-ubuntu--debian)
+  * [Latest stable release](#latest-stable-release)
+* [Older versions](#older-versions)
+ * [GIT Repository (Most recent, but unstable - we provide only limited support)](#git-repository-most-recent-but-unstable---we-provide-only-limited-support)
+ * [GIT Snapshot (Updated nightly)](#git-snapshot-updated-nightly)
+
+
+***
+
 
 Binaries
 --------
