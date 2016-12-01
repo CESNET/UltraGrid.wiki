@@ -5,21 +5,21 @@ Please note that the source installation requires you to compile UltraGrid manua
 <table>
 <tr>
 <td>
-<a href="Install-UltraGrid#Fedora"><img src="Media/Fedora.jpeg" alt="Fedora" width="160"></a>
+<a href="Install-UltraGrid#fedora"><img src="Media/Fedora.jpeg" alt="Fedora" width="160"></a>
 </td>
 <td>
 <a href="Install-UltraGrid#ubuntu"><img src="Media/Ubuntu.jpeg" alt="Ubuntu" width="160"></a>
 </td>
 <td>
-<a href="Install-UltraGrid"><img src="Media/Debian.jpeg" alt="Debian" width="160"></a>
+<a href="Install-UltraGrid#debian-8-jessie"><img src="Media/Debian.jpeg" alt="Debian" width="160"></a>
 </td>
 </tr>
 <tr>
 <td>
-<a href="https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win32.zip"><img src="Media/Windows.png" alt="Windows" width="160"></a>
+<a href="Install-UltraGrid#windows-binaries"><img src="Media/Windows.png" alt="Windows" width="160"></a>
 </td>
 <td>
-<a href="https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-macos.dmg"><img src="Media/MacOS.jpg" alt="macOS" width="160"></a>
+<a href="Install-UltraGrid#macos-binaries"><img src="Media/MacOS.jpg" alt="macOS" width="160"></a>
 </td>
 <td>
 <a href="https://github.com/CESNET/UltraGrid/archive/v1.3.tar.gz"><img src="Media/Wheel.png" alt="Source code" width="160"></a>
