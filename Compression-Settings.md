@@ -4,11 +4,11 @@ Video compression settings
 Uncompressed video
 ------------------
 
-Whenever running UltraGrid with uncompressed video, it is desirable to use Jumbo frames if possible (see [here](/UltraGrid_FAQ#Determining_max_MTU_size)):
+Whenever running UltraGrid with uncompressed video, it is desirable to use Jumbo frames if possible (see [[here|UltraGrid_FAQ#Determining-max-MTU-size]]:
 
-`uv `**`-m`` ``8500`**` `<other_parameters>` receiver`
+`uv -m 8500 <other_parameters> receiver`
 
-This tells UltraGrid to use Jumbo Frames (You have to have Jumbo frames enabled along whole path, see Setup how to set it up on endpoints).
+This tells UltraGrid to use Jumbo Frames (You have to have Jumbo frames enabled along the whole path, see Setup how to set it up on endpoints).
 
 DXT Compression
 ---------------
@@ -48,25 +48,25 @@ JPEG compression
 
 If you have compiled JPEG support, you can use JPEG compression, eg:
 
-`uv -t decklink -c JPEG `<receiverIP>` # if DeckLink supports format detection, it can be omitted`
+`uv -t decklink -c JPEG <receiverIP> # if DeckLink supports format detection, it can be omitted`
 
 You can also set quality and reset-interval of compression:
 
-`uv -t decklink -c JPEG:80      # `<quality>`, 80 is default`
+`uv -t decklink -c JPEG:80      # <quality>, 80 is default`
 
 Lastly, you can also set CUDA device, eg:
 
-`uv -t decklink -c JPEG:80 --cuda-device `<device>
+`uv -t decklink -c JPEG:80 --cuda-device <device>`
 
 where available devices can be listed with **--cuda-device help**
 
 ### Receiving
 
-You do not need any special settings on receiver. Of course, also receiver needs to be CUDA-capable and has to have compiled JPEG support.
+You do not need any special settings on the receiver. Of course, also receiver needs to be CUDA-capable and has to have compiled JPEG support.
 
 ### Note on transmit errors
 
-Please note that JPEG compression is quite sensitible to transmission errors (eg. lost packets), so if you use lossy network, you may want to use some of [FEC schemes](/Running_UltraGrid#Forward_Error_Checking).
+Please note that JPEG compression is quite sensitive to transmission errors (eg. lost packets), so if you use a lossy network, you may want to use some of [[FEC schemes|Running-UltraGrid#Forward-Error-Checking]].
 
 H.264 compression (and others)
 ------------------------------
@@ -75,30 +75,15 @@ H.264 compression is provided via **libavcodec** (both Libav or FFPEG supported)
 
 Usage:
 
-`uv -t deltacast `**`-c`` ``libavcodec:codec=H.264`**`                 `
+`uv -t deltacast -c libavcodec:codec=H.264 <address> # use H.264`
 
-<address>
-\# use H.264
+`uv -t deltacast -c libavcodec:codec=MJPEG <address> # use MJPEG codec instead`
 
-`uv -t deltacast -c libavcodec:codec=`**`MJPEG`**`                 `
+`uv -t deltacast -c libavcodec:codec=H.264:bitrate=20M <address> # specifies requested bitrate`
 
-<address>
-\# use MJPEG codec instead
+`uv -t deltacast -c libavcodec:codec=H.264:subsampling=420 <address> # use subsampling 420 (default: 422 for interlaced, 420 for progressive)`
 
-`uv -t deltacast -c libavcodec:codec=H.264`**`:bitrate=20M`**`     `
-
-<address>
-\# specifies requested bitrate
-
-`uv -t deltacast -c libavcodec:codec=H.264`**`:subsampling=420`**` `
-
-<address>
-\# use subsampling 420 (default: 422 for interlaced, 420 for progressive)
-
-`uv -t deltacast `**`-c`` ``libavcodec`**`                             `
-
-<address>
-\# use default libavcodec codec (currently MJPEG)
+`uv -t deltacast -c libavcodec <address> # use default libavcodec codec (currently MJPEG)`
 
 Audio compression settings
 ==========================
@@ -115,7 +100,7 @@ Audio compression scheme is selected by *--audio-codec* option. Currently, libav
 -   speex
 -   u-law
 
-Preferred codec is OPUS which provides decent quality at low bitrates. You can use speex as well.
+The preferred codec is OPUS which provides decent quality at low bitrates. You can use SPEEX as well.
 
 There are two options that can be passed with the codec:
 
@@ -124,7 +109,10 @@ There are two options that can be passed with the codec:
 
 Some examples:
 
-`uv --audio-codec A-law:sample_rate=8000 # standard 8 kHz A-law compression used in European digital communication (similarly u-law for North America and Japan). Results in 64 kbps dataflow suitable to transmit speech`
+`uv --audio-codec A-law:sample_rate=8000  # standard 8 kHz A-law compression  used in European digital communication (similarly u-law for North America and Japan). Results in 64 kbps dataflow suitable to transmit speech`
+
 `uv --audio-codec OPUS # high-quality audio codec`
+
 `uv --audio-codec OPUS:bitrate=64000 # similar as previous, use 64 kbps`
+
 `uv --audio-codec speex:sample_rate=32000`
