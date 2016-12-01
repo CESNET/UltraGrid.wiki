@@ -3,12 +3,12 @@ Command-line arguments
 
 ### Common
 
---control-port
+`--control-port`
 Defines control port socket to be opened, if you append **:1** parameter (eg. --control-port 8000:1), it connects to previously opened socket as a client.
 
 ### UltraGrid
 
---start-paused
+`--start-paused`
 Starts UltraGrid sender paused.
 
 ### Reflector
@@ -24,7 +24,7 @@ Control socket usage howto
 
 #### Receiver change
 
-<hostA> and <hostB> have indices 0 and 1. Therefore, if you want to change target from <hostA> to X, you would use following message:
+`<hostA>` and `<hostB>` have indices 0 and 1. Therefore, if you want to change target from `<hostA>` to X, you would use following message:
 
 `port 0  receiver X`
 
@@ -88,9 +88,9 @@ First command resets SSRC both for audio and video stream of the producent (this
 
 FEC can be changed by following command:
 
-`fec video `<new_fec_config_string>
+`fec video <new_fec_config_string>`
 
-Format of <new_fec_config_string> is exactly the same as passed to **-f** commandline argument.
+Format of `<new_fec_config_string>` is exactly the same as passed to **-f** commandline argument.
 
 **Note:** To disable FEC, simply use FEC **none**.
 
@@ -142,18 +142,17 @@ When you do not want to use any video postprocessor, use following command
 
 Following commands will work on sender only and should not be send to receiver or combined sender/receiver:
 
-    sender-port <TXport> | <videoRXport>:<videoTXport>|<videoRXport>:<videoTXport>:<audioRXport>:<audioTXport>
+`sender-port <TXport> | <videoRXport>:<videoTXport>|<videoRXport>:<videoTXport>:<audioRXport>:<audioTXport>`
 
 Sets requested destination port (optionally specifying source port and ports for audio).
 
-`receiver `
+`receiver <address>`
 
-<address>
 Sets requested receiver address.
 
 #### Receiver only
 
-    receiver-port <RXport>|<videoRXport>:<audioRXport>
+`receiver-port <RXport>|<videoRXport>:<audioRXport>`
 
 Sets source port for received video (audio).
 
@@ -177,7 +176,7 @@ to disable it.
 Statistics are reported per frame and cumulatively.
 
 Format (sender):
-     stats SEND <port_id> bufferId <num> droppedFrames <num> nanoPerFrameActual <num> nanoPerFrameExpected <num> sendBytesTotal <num> timestamp <millis_since_unix_epoch> compressMillis <num>
+     `stats SEND <port_id> bufferId <num> droppedFrames <num> nanoPerFrameActual <num> nanoPerFrameExpected <num> sendBytesTotal <num> timestamp <millis_since_unix_epoch> compressMillis <num>`
 
 where <port_id> is identifier of output port - *default* for UltraGrid, *<host>:<port>* for every output port of transcoding reflector.
 
@@ -193,4 +192,4 @@ Format
 
 `stats FWD receivedBytes <num> receivedPackets <num> timestamp <millis_since_unix_epoch>[portList <port_list>]`
 
-where *<port_list>* is a comma separated list of output ports in format *<host>:<port>*, eg. *h1.example.org:5004,h2.example.com:8000*. If *<port_list>* is empty (no active output ports), the keyword *portList* is omitted from the line.
+where `<port_list>` is a comma separated list of output ports in format `<host>:<port>`. E.g., *h1.example.org:5004,h2.example.com:8000*. If `<port_list>` is empty (no active output ports), the keyword *portList* is omitted from the line.
