@@ -34,6 +34,8 @@ Table of Contents
 * [Download SVGs](#svgs)
 
 
+***
+
 AJA Kona 3
 ----------
 
