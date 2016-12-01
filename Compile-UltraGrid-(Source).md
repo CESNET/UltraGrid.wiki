@@ -19,7 +19,9 @@ For compilation under Windows, you will need to use **MinGW**. For more flawless
 If you do not have pregenerated "configure" script in you sources (eg. in a release), you will need to have **autoconf** and **automake**. Configure, compile and install them as usual, but do not forgot to append --prefix=/mingw:
 
 `./configure --prefix=/mingw `
+
 `make`
+
 `make install`
 
 #### Pkg-config
@@ -30,9 +32,9 @@ You generally do not need **pkg-config** for Windows. But if you want to regener
 
 In following sections, we assume that you install libraries into */mingw* or */mingw/i686-w64-mingw32*. This is fine because the preprocessor/compiler/linker can find it easily there. On the other hand, you slightly contaminate your MinGW installation. There is one alternative - to install custom packages into */usr/local* as it is on Unix-based systems. MSys maps this somewhere to its directory tree and takes care of translation to native path when invoking a non-MSys command (eg. compiler). Then you can use **--prefix=/usr/local** when building packages. You may also need some (or all) of these environment variables adjusted:
 
-`` export PATH=/usr/local/bin`[ -n "$PATH" ] && echo :$PATH` ``
-`` export CPATH=/usr/local/include`[ -n "$CPATH" ] && echo :$CPATH` ``
-`` export LIBRARY_PATH=/usr/local/lib`[ -n "$LIBRARY_PATH" ] && echo :$LIBRARY_PATH` ``
+     export PATH=/usr/local/bin`[ -n "$PATH" ] && echo :$PATH` 
+     export CPATH=/usr/local/include`[ -n "$CPATH" ] && echo :$CPATH` 
+     export LIBRARY_PATH=/usr/local/lib`[ -n "$LIBRARY_PATH" ] && echo :$LIBRARY_PATH` 
 
 ### CUDA
 
@@ -44,6 +46,7 @@ Builds from GIT
 Sources in our GIT tree do not have the **configure** script, therefore it must be generated first. For doing this, you will need to run autogen.sh script, which generates and runs one for you. For successful script run, you will need autoconf, automake, libtool and pkg-config. Feel free to install it from your platform-specific distribution channel, eg. distro repository (Linux), MacPorts (OS X, preferable source) or Windows (described above):
 
 `sudo port install autoconf automake pkgconfig libtool # OS X`
+
 `sudo apt-get install autoconf automake pkg-config libtool # Ubuntu, Debian`
 
 Module requirements
@@ -93,13 +96,17 @@ AJA
 In order to use AJA cards with native API, you have to have obtained SDK from AJA called NTV2. More specific, files **libaja.a** and **libajastuff.a** needs to be compiled. First of them compiles make in subdirectory ntv2projects/classes. Second on is assembled with make in ajaapi/ajastuff. Also, set environment variable NTV2_ROOT to path to SDK location (ends with *ntv2projects*):
 
 `cd ntv2projects/classes`
+
 `make`
+
 `cd ../../ajaapi/ajastuff`
+
 `make`
 
 You may want to also build a driver
 
 `cd ../../ntv2projects/driver/linuxdriver`
+
 `make`
 
 Kernel object is not installed into the kernel tree by default, so you may want to load the driver prior its use:
@@ -122,8 +129,11 @@ You will need [Bluefish 444 SDK](http://bluefish444.com/support/downloads.html) 
 Extract the archive and then execute following command in extracted directory:
 
 `cd apis/BlueVelvet`
+
 `make install`
+
 `cd ../BlueHancUtils `
+
 `make install`
 
 Then export path to the the SDK directory, eg.:
@@ -142,19 +152,20 @@ DELTACAST
 -   install libraries:
 
 `make -C $HOME/VideoMasterHD/Library/VideoMasterHD/x64 install`
+
 `make -C $HOME/VideoMasterHD/Library/VideoMasterHD_Audio/x64 install`
 
 -   install drivers:
 
-`# for HDMI devices and newer SDI devices`
-`make -C $HOME/VideoMasterHD/Drivers/X300/x64`
-`make -C $HOME/VideoMasterHD/Drivers/X300/x64 install`
-`# for older SDI devices`
-`make -C $HOME/VideoMasterHD/Drivers/HD/x64`
-`make -C $HOME/VideoMasterHD/Drivers/HD/x64 install`
-`# for DVI`
-`make -C $HOME/VideoMasterHD/Drivers/DVI/x64`
-`make -C $HOME/VideoMasterHD/Drivers/DVI/x64 install`
+     # for HDMI devices and newer SDI devices
+     make -C $HOME/VideoMasterHD/Drivers/X300/x64
+     make -C $HOME/VideoMasterHD/Drivers/X300/x64 install
+     # for older SDI devices
+     make -C $HOME/VideoMasterHD/Drivers/HD/x64
+     make -C $HOME/VideoMasterHD/Drivers/HD/x64 install
+     # for DVI
+     make -C $HOME/VideoMasterHD/Drivers/DVI/x64
+     make -C $HOME/VideoMasterHD/Drivers/DVI/x64 install
 
 -   finally, let UltraGrid know where is the SDK, you can do it this way:
 
@@ -178,6 +189,7 @@ You will need GLUT (preferably freeglut) and GLEW packages including headers ins
 Download [freeglut](http://freeglut.sourceforge.net/index.php#download) and [GLEW](http://glew.sourceforge.net/) sources and compile and install it as usual. With GLEW, you will need to specify install location for GLEW:
 
 `export GLEW_DEST=/mingw/`
+
 `make install`
 
 JPEG
@@ -202,8 +214,11 @@ Official repository of GPUJPEG can be found here [here](http://sourceforge.net/p
 Enter the GPUJPEG directory and compile the library.
 
 `cd gpujpeg`
+
 `./autogen.sh`
+
 `make`
+
 `make install`
 
 You may wish to also run 'ldconfig'. Then you can configure UltraGrid as usual.
@@ -211,6 +226,7 @@ You may wish to also run 'ldconfig'. Then you can configure UltraGrid as usual.
 **Note:** On OS X there is sometimes needed to provide manually PKG_CONFIG/PKG_CONFIG_PATH, so you can add following to your .profile file:
 
 `export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig`
+
 `export PKG_CONFIG=/opt/local/bin/pkg-config #assuming you have pkg-config from MacPots`
 
 #### Windows
@@ -222,16 +238,16 @@ Open a gpujpeg project (inside UltraGrid source tree) in Visual Studio and build
 UltraGrid configuration script expects that CUDA Toolkit installation is located in /usr/local/cuda (default). If so, no other action is required. If it is located in other place, you can pass its directory to UltraGrid configuration script with '''--with-cuda=
 
 <dir>
-''' parameter (in [this step](https://www.sitola.cz/igrid/index.php/Setup_UltraGrid_%28Linux_source%29#Compilation)). Eg.:
+''' parameter (in [[Setup UltraGrid (Linux source)]]. Eg.:
 
 `./autogen.sh --with-cuda=/opt/cuda/`
 
 You should verify if JPEG is going to be compiled from the script output. Look for line like this:
 
-`Configuration summary:`
-` <--- output omitted -->`
-` JPEG ........................ yes`
-` <--- output omitted -->`
+     Configuration summary:
+      <--- output omitted -->
+      JPEG ........................ yes
+      <--- output omitted -->
 
 If you have supported NVidia Toolkit and have passed its output to the script (if needed) and you still don't see JPEG support enabled, consider [reporting a bug](/Reporting_bugs).
 
@@ -251,6 +267,7 @@ Recommended way is to obtain libavcodec from [MacPorts](http://www.macports.org/
 -   adjust PKG_CONFIG_PATH and PKG_CONFIG environment variables, eg. by adding following line to ~/.profile (assuming default MacPorts location):
 
 `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/local/lib/pkgconfig`
+
 `export PKG_CONFIG=/opt/local/bin/pkg-config`
 
 -   after these steps, UltraGrid configure script should detect libavcodec and compile support for it.
@@ -269,11 +286,11 @@ Download buids from [this page](http://ffmpeg.zeranoe.com/builds/), select LGPL 
 
 You can use latest version of libav/FFMPEG to configure custom codecs or utilize most recent features of libavcodec. In this case:
 
-`git clone `[`git://source.ffmpeg.org/ffmpeg.git`](git://source.ffmpeg.org/ffmpeg.git)
+`git clone git://source.ffmpeg.org/ffmpeg.git`
 
 or
 
-`git clone `[`git://git.libav.org/libav.git`](git://git.libav.org/libav.git)
+`git clone git://git.libav.org/libav.git`
 
 Recommended configuration options include these (all platforms, leads to GPL build):
 
@@ -297,7 +314,6 @@ Additionally, you may want to add support for HEVC:
 
 -   Extract the archive and put contents `nvidia_video_sdk_x.y.z/Samples/common/inc/[Nn][Vv]*` into system visible include directory (eg. /usr/local/include or directory in $CPATH env variable).
 
-<!-- -->
 
 -   Then enable support for NVENC in FFMPEG:
 
@@ -312,20 +328,21 @@ Additionally, you may want to add support for HEVC:
 -   run:
 
 `sudo ln -s /opt/intel/mediasdk/lib/lin_x64/libmfx.a /usr/local/lib`
+
 `sudo ln -s /opt/intel/mediasdk/include /usr/local/include/mfx`
 
 -   create file /usr/local/lib/pkgconfig/libmfx.pc with following contents
 
-`prefix=/opt/intel/mediasdk`
-`exec_prefix=${prefix}`
-`libdir=${exec_prefix}/lib`
-`includedir=${prefix}/include`
-`Name: libmfx`
-`Description: Intel Media SDK`
-`Version: 2015R6`
-`Libs: -L${libdir} -lmfx -lstdc++ -lva-drm -lva  -lva-x11 -lva `
-`Libs.private:`
-`Cflags: -I${includedir}`
+     prefix=/opt/intel/mediasdk
+     exec_prefix=${prefix}
+     libdir=${exec_prefix}/lib
+     includedir=${prefix}/include
+     Name: libmfx
+     Description: Intel Media SDK
+     Version: 2015R6
+     Libs: -L${libdir} -lmfx -lstdc++ -lva-drm -lva  -lva-x11 -lva 
+     Libs.private:
+     Cflags: -I${includedir}
 
 Configure FFMPEG with following flag:
 
@@ -335,8 +352,7 @@ Configure FFMPEG with following flag:
 
 Then build and install it as usual:
 
-`make`
-`sudo make install`
+`make && sudo make install`
 
 PortAudio
 ---------
@@ -351,10 +367,10 @@ Please note that PortAudio v19 is needed, some Linux distributions still stick w
 
 Download PortAudio, configure it and install:
 
-`cd portaudio`
-`./configure --prefix=/usr/local --enable-shared --disable-static --with-winapi=wmme # you may also use wasapi, which is, however, much less tested`
-`make`
-`make install`
+     cd portaudio
+      # you may also use wasapi, which is, however, much less tested
+     ./configure --prefix=/usr/local --enable-shared --disable-static --with-winapi=wmme 
+     make && make install
 
 Then you can configure and compile UltraGrid as usual. Finally, copy PortAudio dll into location where resides UG binary:
 
@@ -371,11 +387,11 @@ QuickTime
 
 QuickTime capture/display module is disabled in 64-bit UltraGrid builds (default in UltraGrid 1.3 and further). To enable it use following commands:
 
-`export CFLAGS='-m32'`
-`export CXXFLAGS='-m32'`
-`export NVCCFLAGS='-m32'`
-`export LDFLAGS='-m32'`
-`./configure --enable-quicktime`
+     export CFLAGS='-m32'
+     export CXXFLAGS='-m32'
+     export NVCCFLAGS='-m32'
+     export LDFLAGS='-m32'
+     ./configure --enable-quicktime
 
 **Note:** Some features may be unavailable in 32-bit UltraGrid builds, eg. CUDA Toolkit is available only in 64-bit flavor (you can disable explicitly UltraGrid CUDA code with --disable-cuda configure option).
 
@@ -407,15 +423,11 @@ You can configure UltraGrid to use SAGE client library by adding the parameter `
 
 To compile a SAGE client, download it from [here](http://www.sagecommons.org/resources/for-developers/) and save it to the UltraGrid root directory (i.r. the one containing folders `ultragrid`, `FastDXT`, `portaudio` and so on).
 
-**Note:** Since UltraGrid has the name pre-set statcially, make sure the directory you created is named "`sage3.0`". Other option is to use --with-sage=
-
-<DIR>
-parameter, as in above example.
+**Note:** Since UltraGrid has the name pre-set statically, make sure the directory you created is named "sage3.0". The other option is to use `--with-sage=<DIR>` parameter, as in above example.
 
 Enter the directory and compile SAGE library.
 
-`cd sage3.0`
-`make`
+`cd sage3.0 && make`
 
 ### Running
 
@@ -428,10 +440,10 @@ SDL Display
 
 Download SDL, configure it and install:
 
-`cd SDL-1.2.X`
-`./configure --prefix=/mingw/i686-w64-mingw32`
-`make`
-`make install`
+     cd SDL-1.2.X
+     ./configure --prefix=/mingw/i686-w64-mingw32
+     make
+     make install
 
 Then copy SDL.dll to UltraGrid dir (optional):
 
@@ -452,6 +464,7 @@ Compiling UltraGrid
 Once all above is done, based on your preferences, run the configuration script:
 
 ` cd ultragrid`
+
 ` ./autogen.sh`
 
 Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command - ./autogen.sh --with-dvs=<path_to_DVS_SDK>, where the path is where you extracted the tarball (in step [installing Centaurus drivers](/Centaurus_Setup_(Linux))).
@@ -462,9 +475,9 @@ Here you can check whether all the features you have selected were detected and 
 
 If no error has occured, the compilation is complete and ultragrid is ready to run. If you do not have `zip` installed, the following error will occur. This is because of an attempt to install an extension and has no effect on ultragrid's overall installation.
 
-` Creating AccessGrid plugin: uvRecieverService.zip`
-` make: zip: Command not found`
-` make: *** [ag_plugin/uvRecieverService.zip] Error 127`
+     Creating AccessGrid plugin: uvRecieverService.zip
+     make: zip: Command not found
+     make: *** [ag_plugin/uvRecieverService.zip] Error 127
 
 Application bundle (MacOS X)
 ============================
@@ -475,7 +488,7 @@ On Mac systems, we recommend to create UltraGrid application bundle. UltraGrid i
 
 This creates bundle uv.app. To run UltraGrid from bundle via command-line, use this command:
 
-*<path_to>***`/uv.app/Contents/MacOS/uv`**` --params`
+`<path_to> /uv.app/Contents/MacOS/uv --params`
 
 GUI
 ===
@@ -486,4 +499,5 @@ QT
 Sources for QT GUI are stored in directory **gui/QT**. To build it, simply use following commands:
 
 `gui/QT$ qmake-qt4`
+
 `gui/QT$ mmake`
