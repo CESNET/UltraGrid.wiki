@@ -2,7 +2,7 @@ You can use some predefined capture filters to modify captured video frames. Bas
 
 `uv --capture-filter <filter>[:<params>] -t <vidcap> <receiver>`
 
-**Note:** Please keep in mind that --capture-filter option needs to precede -t option. This is because there can be multiple -t options on the command line (eg. for [[Video Switcher]].
+**Note:** Please keep in mind that --capture-filter option needs to precede -t option. This is because there can be multiple -t options on the command line (eg. for [[Video Switcher]]).
 
 blank
 -----
