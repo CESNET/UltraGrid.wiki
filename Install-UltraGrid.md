@@ -1,6 +1,5 @@
 Here you can download the **UltraGrid** for your computer. You can use either source release or binary packages suitable for your system.
 
-[__TOC__]
 
 Binaries
 --------
