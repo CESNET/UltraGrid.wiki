@@ -109,7 +109,7 @@ There are two options that can be passed with the codec:
 
 Some examples:
 
-`uv --audio-codec A-law:sample_rate=8000  # standard 8 kHz A-law compression  used in European digital communication (similarly u-law for North America and Japan). Results in 64 kbps dataflow suitable to transmit speech`
+`uv --audio-codec A-law:sample_rate=8000  # standard 8 kHz A-law compression  used in European digital communication (similarly u-law for North America and Japan). Results in 64 kbps dataflow suitable to transmit speech`
 
 `uv --audio-codec OPUS # high-quality audio codec`
 
