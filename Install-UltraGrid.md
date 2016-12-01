@@ -3,13 +3,11 @@ Here you can download the **UltraGrid** for your computer. You can use either so
 Binaries
 --------
 
-### Linux binaries
+# Linux binaries
 
 The Linux binaries are hosted in the repository of [Laboratory of Advanced Network Technologies](https://www.sitola.cz/wordpress/repository/en/). This repository holds certain 3rd party dependencies, namely RPM-fusion & CUDA repositories. If you encounter a problem with unmet dependencies, please reffer to repository installation instruction on repository homepage.
 
-<span id="fedora"></span>
-
-#### Fedora - ultragrid 1.3 (updated) release
+## Fedora 
 
 UltraGrid is packaged using the SITOLA repository and default packaging systems, in order to install it you need to:
 
@@ -45,7 +43,7 @@ If you want to use CUDA accelerated parts (eg. GPUJPEG), install CUDA:
 
 <span id="ubuntu"></span><span id="debian"></span>
 
-#### Ubuntu & Debian - ultragrid 1.3 (updated) release
+## Ubuntu
 
 UltraGrid is packaged using the SITOLA repository and default packaging systems. The latest release is usually packaged within a month following official release. In order to install it you need to:
 
@@ -82,20 +80,18 @@ Or you can get most fresh version of UltraGrid with
 
 `sudo apt-get install ultragrid-nightly`
 
-### Windows binaries
+## Windows binaries
 
 -   version **1.3** - <http://sourceforge.net/projects/ultragrid/files/ultragrid-1.3/UltraGrid-1.3-win32.zip/download>
 -   **nightly build** - <http://sourceforge.net/projects/ultragrid/files/UltraGrid-nightly-win32.zip>
 
-### Mac OS X binaries
+## Mac OS X binaries
 
 -   version **1.3** (23rd Dec 2014) [UltraGrid-1.3-OSX.dmg](http://sourceforge.net/projects/ultragrid/files/ultragrid-1.3/UltraGrid-1.3-OSX.dmg/download)
 
-<!-- -->
-
 -   **nightly build** - <http://sourceforge.net/projects/ultragrid/files/UltraGrid-nightly.dmg/download>
 
-Source
+ Source
 ------
 
 ### Fedora, Ubuntu & Debian
