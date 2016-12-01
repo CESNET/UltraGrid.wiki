@@ -33,10 +33,10 @@ Finally, when module is written, it should be registered with REGISTER_MODULE ma
 
 Parameters are following:
 
-`* name of the module (should be the same as `<name>` of the module), not in quotation marks!`
-`* pointer to structure defining API functions`
-`* library class`
-`* library specific ABI version`
+- name of the module (should be the same as `<name>` of the module), not in quotation marks!
+- pointer to structure defining API functions
+- library class
+- library specific ABI version
 
 Example
 -------
@@ -45,18 +45,18 @@ This example shows capture filter blank.
 
 ### configure.ac
 
-Clasic parameter check:
+Classic parameter check:
 
-`BLANK_LIBS=`
-`BLANK_OBJ=`
-`blank=no`
-`define(blank_dep, libswscale)`
-` AC_ARG_ENABLE(blank,`
-`[  --disable-blank        disable blank capture filter (default is auto)]`
-`[                          Requires: blank_dep],`
-`    [blank_req=$enableval],`
-`    [blank_req=auto]`
-`    ) `
+    BLANK_LIBS=
+    BLANK_OBJ=
+    blank=no
+    define(blank_dep, libswscale)
+     AC_ARG_ENABLE(blank,
+    [  --disable-blank        disable blank capture filter (default is auto)]
+    [                          Requires: blank_dep],
+       [blank_req=$enableval],
+        [blank_req=auto]
+    ) 
 
 Pkg-config check of requirements:
 
@@ -64,41 +64,39 @@ Pkg-config check of requirements:
 
 If didn't wanted the module to be explicitly disabled (req != no) and dependencies were found:
 
-`if test $blank_req != no -a $FOUND_BLANK_DEP = yes`
-`then`
+    if test $blank_req != no -a $FOUND_BLANK_DEP = yes
+    then
 
-Values from pkg-config
+     // Values from pkg-config
+       CFLAGS="$CFLAGS ${BLANK_CFLAGS}"
+       CXXFLAGS="$CXXFLAGS ${BLANK_CFLAGS}"
+       BLANK_OBJ="src/capture_filter/blank.o"
 
-`       CFLAGS="$CFLAGS ${BLANK_CFLAGS}"`
-`       CXXFLAGS="$CXXFLAGS ${BLANK_CFLAGS}"`
+     // Name of the module should respect above-mentioned naming convention. Path is somehow arbitrary:
 
-`       BLANK_OBJ="src/capture_filter/blank.o"`
+       AC_SUBST(VCAPTURE_FILTER_BLANK_LIB_TARGET, "lib/ultragrid/module_vcapfilter_blank.so")
+       LIB_TARGETS="$LIB_TARGETS $VCAPTURE_FILTER_BLANK_LIB_TARGET"
+       LIB_OBJS="$LIB_OBJS $BLANK_OBJ"
+       LIB_MODULES="$LIB_MODULES $BLANK_LIBS"
+       blank=yes
+    fi
 
-Name of the module should respect above-mentioned naming convention. Path is somehow arbitrary:
-
-`       AC_SUBST(VCAPTURE_FILTER_BLANK_LIB_TARGET, "lib/ultragrid/module_vcapfilter_blank.so")`
-`       LIB_TARGETS="$LIB_TARGETS $VCAPTURE_FILTER_BLANK_LIB_TARGET"`
-`       LIB_OBJS="$LIB_OBJS $BLANK_OBJ"`
-`       LIB_MODULES="$LIB_MODULES $BLANK_LIBS"`
-`       blank=yes`
-`fi`
-
-`if test $blank_req = yes -a $blank = no; then`
-`       AC_MSG_ERROR([Blank dep not found (libswscale)]);`
-`fi`
+    if test $blank_req = yes -a $blank = no; then
+         AC_MSG_ERROR([Blank dep not found (libswscale)]);
+    fi
 
 We will use these values in Makefile.in furthermore
 
-`AC_SUBST(BLANK_LIBS)`
-`AC_SUBST(BLANK_OBJ)`
+    AC_SUBST(BLANK_LIBS)
+    AC_SUBST(BLANK_OBJ)
 
 Makefile.in
 -----------
 
 There is need for one simple rule in Makefile.in:
 
-`@VCAPTURE_FILTER_BLANK_LIB_TARGET@: @BLANK_OBJ@`
-`       $(LINKER) $(LDFLAGS) -shared -Wl,-soname,module_vcapfilter_blank.so $^ @BLANK_LIBS@ -o $@`
+    @VCAPTURE_FILTER_BLANK_LIB_TARGET@: @BLANK_OBJ@
+       $(LINKER) $(LDFLAGS) -shared -Wl,-soname,module_vcapfilter_blank.so $^ @BLANK_LIBS@ -o $@
 
 From the above, SONAME is not mandatory (since nothing will be linked with it) but it is a good habit do provide one.
 
@@ -107,11 +105,11 @@ capture_filter/blank.cpp
 
 Only relevant parts of capture filter API registration.
 
-`static const struct capture_filter_info capture_filter_blank = {`
-`        .name = "blank",`
-`        .init = init,`
-`        .done = done,`
-`        .filter = filter,`
-`};`
+    static const struct capture_filter_info capture_filter_blank = {
+            .name = "blank",
+            .init = init,
+            .done = done,
+            .filter = filter,
+    };
 
-`REGISTER_MODULE(blank, &capture_filter_blank, LIBRARY_CLASS_CAPTURE_FILTER, CAPTURE_FILTER_ABI_VERSION);`
+    REGISTER_MODULE(blank, &capture_filter_blank, LIBRARY_CLASS_CAPTURE_FILTER, CAPTURE_FILTER_ABI_VERSION);
