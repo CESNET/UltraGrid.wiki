@@ -21,7 +21,7 @@ We have successfully tested and used following I/O devices:
 
 <!-- -->
 
--   DELTACAST DELTA-3G-e 22
+-   DELTACAST DELTA-3G-e 22<sup>\[2\]</sup>
 -   DELTACAST DELTA-dvi-e 20
 -   DELTACAST DELTA-hd4k-elp
 
@@ -44,3 +44,4 @@ We have successfully tested and used following I/O devices:
 -   Logitech C920 (V4L2, AV Foundation, DirectShow)
 
 \[1\] For Windows support please contact us
+\[2\] DELTA-3G-e 22 is supported only in VideoMasterHD SDK 5.20 and earlier
