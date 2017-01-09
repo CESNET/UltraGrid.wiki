@@ -3,6 +3,7 @@ We have successfully tested and used following I/O devices:
 ### SDI/DVI/HDMI capture/monitor cards
 
 -   AJA Kona 3/3G/4 (Linux and Mac<sup>\[1\]</sup>, currently capture only)
+-   AJA Corvid 88 (Linux and Mac<sup>\[1\]</sup>, currently capture only)
 
 <!-- -->
 
@@ -11,7 +12,7 @@ We have successfully tested and used following I/O devices:
 -   BlackMagic Design DeckLink Mini Monitor/Recorder
 -   BlackMagic Design DeckLink Pro HD PCIe
 -   BlackMagic Design DeckLink Quad
--   BlackMagic Design Intensity/Intensity Pro/Intensity Shuffle
+-   BlackMagic Design Intensity/Intensity Pro/Intensity Shuttle
 -   BlackMagic Design MultiBridge PCIe
 -   BlackMagic UltraStudio Pro/Thunderbolt
 
@@ -21,7 +22,7 @@ We have successfully tested and used following I/O devices:
 
 <!-- -->
 
--   DELTACAST DELTA-3G-e 22<sup>\[2\]</sup>
+-   DELTACAST DELTA-3G-elp-d 04, DELTA-3G-e 22<sup>\[2\]</sup>
 -   DELTACAST DELTA-dvi-e 20
 -   DELTACAST DELTA-hd4k-elp
 
@@ -34,6 +35,7 @@ We have successfully tested and used following I/O devices:
 
 -   Magewell Pro Capture AIO 4K Plus
 -   Magewell Pro Capture AIO
+-   Magewell Capture USB HDMI/SDI
 
 ### Videoconferencing systems
 
