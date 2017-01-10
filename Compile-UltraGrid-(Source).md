@@ -1,10 +1,6 @@
-For source distribution, you have to compile UltraGrid yourself. Prior to compiling UltraGrid, you also have to compile all modules you want to use with it. Current list of modules is:
+For source distribution, you have to compile UltraGrid by yourself. Prior to compiling UltraGrid, you need to satisfy dependencies for individual modules you want to compile with UltraGrid.
 
--   Portaudio (all architectures)
--   JPEG Compression (MacOS and Linux)
--   SAGE (Linux only)
-
-Instructions for the compilation of all aforementioned modules and UltraGrid itself are listed below.
+Instructions for the setting of optional modules and UltraGrid itself are listed below.
 
 Prerequisites
 =============
@@ -69,7 +65,7 @@ If applicable, requirements are in pkg-config compatible format.
 | screen            | none (OSX) x11 (Linux)                             | libx11-dev                                                                                              |
 | RTDXT             | gl                                                 | libgl1-mesa-dev                                                                                         |
 | UYVY              | CUDA                                               | nvidia-cuda-toolkit                                                                                     |
-| JPEG              | libgpujpeg                                         | (submodule of UltraGrid, [[see below|Compile_UltraGrid_(Source)#Compiling_GPUJPEG_library)]]|
+| JPEG              | libgpujpeg                                         | (submodule of UltraGrid, see below)|
 | CUDA DXT          | CUDA                                               | nvidia-cuda-toolkit                                                                                     |
 | JPEG to DXT       | CUDA libgpujpeg                                    | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories)                                   |
 | SAGE              | SAGE libraries                                     |
@@ -157,15 +153,23 @@ DELTACAST
 
 -   install drivers:
 
-     # for HDMI devices and newer SDI devices
-     make -C $HOME/VideoMasterHD/Drivers/X300/x64
-     make -C $HOME/VideoMasterHD/Drivers/X300/x64 install
-     # for older SDI devices
-     make -C $HOME/VideoMasterHD/Drivers/HD/x64
-     make -C $HOME/VideoMasterHD/Drivers/HD/x64 install
-     # for DVI
-     make -C $HOME/VideoMasterHD/Drivers/DVI/x64
-     make -C $HOME/VideoMasterHD/Drivers/DVI/x64 install
+`# for HDMI devices and newer SDI devices`
+
+`make -C $HOME/VideoMasterHD/Drivers/X300/x64`
+
+`make -C $HOME/VideoMasterHD/Drivers/X300/x64 install`
+
+`# for older SDI devices`
+
+`make -C $HOME/VideoMasterHD/Drivers/HD/x64`
+
+`make -C $HOME/VideoMasterHD/Drivers/HD/x64 install`
+
+`# for DVI`
+
+`make -C $HOME/VideoMasterHD/Drivers/DVI/x64`
+
+`make -C $HOME/VideoMasterHD/Drivers/DVI/x64 install`
 
 -   finally, let UltraGrid know where is the SDK, you can do it this way:
 
@@ -501,4 +505,4 @@ Sources for QT GUI are stored in directory **gui/QT**. To build it, simply use f
 
 `gui/QT$ qmake-qt4`
 
-`gui/QT$ mmake`
+`gui/QT$ make`
