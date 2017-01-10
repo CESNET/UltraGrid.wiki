@@ -256,13 +256,15 @@ Libavcodec
 
 ### Linux
 
-On new enough distros, you can use binary distribution, provided the version of libavcodec is 54 or higher. E.g., on Ubuntu 14.04 LTS, you can use packages libavcodec-dev and either libavcodec54 or libavcodec-extra-54 (the latter one supports OPUS audio codec and H.264).
+For standard featured FFMPEG, you can use package from your distribution (including headers, eg. _libavcodec-dev_ in Debian/Ubuntu). If you want to enable NVENC or another optional feature, you will need to build FFMPEG from source (see below).
 
 ### OS X
 
 Recommended way is to obtain libavcodec from [MacPorts](http://www.macports.org/):
 
 `sudo port install ffmpeg-devel`
+Or, to have most complete installation, you can better use
+ sudo port install ffmpeg-devel +universal +gpl2 +gpl3 +nonfree
 
 -   adjust PKG_CONFIG_PATH and PKG_CONFIG environment variables, eg. by adding following line to ~/.profile (assuming default MacPorts location):
 
@@ -274,13 +276,13 @@ Recommended way is to obtain libavcodec from [MacPorts](http://www.macports.org/
 
 ### Windows
 
-#### Libav
-
-Download libav from [this page](http://libav.org/download.html#builds), version "32-bit Windows Builds". Decompress the archive and contents of "usr" subdirectory copy somewhere where you compilator can see it (to /usr/local or directly to MinGW directory). Alternatively, you can locate it anywhere and use CPATH and LIBRARY_PATH environment variables. You can compile UltraGrid now. Finally, you will need to copy shared libraries (usr/bin/\*dll) to c:\\windows\\system32 or to a directory where is UltraGrid executable.
-
 #### FFMPEG
 
 Download buids from [this page](http://ffmpeg.zeranoe.com/builds/), select LGPL Dev and Shared version for 32-bit Windows. Copy files from Dev in include, lib to appropriate /usr/local directories. From Shared, copy from bin DLL files to path visible to uv.exe binary (that is c:\\windows\\system32 or to a directory where is UltraGrid executable)
+
+#### Libav
+
+Download libav from [this page](http://libav.org/download.html#builds), version "32-bit Windows Builds". Decompress the archive and contents of "usr" subdirectory copy somewhere where you compilator can see it (to /usr/local or directly to MinGW directory). Alternatively, you can locate it anywhere and use CPATH and LIBRARY_PATH environment variables. You can compile UltraGrid now. Finally, you will need to copy shared libraries (usr/bin/\*dll) to c:\\windows\\system32 or to a directory where is UltraGrid executable.
 
 ### From Source
 
