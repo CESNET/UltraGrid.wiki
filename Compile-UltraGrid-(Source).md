@@ -235,10 +235,7 @@ Open a gpujpeg project (inside UltraGrid source tree) in Visual Studio and build
 
 ### Configuring UltraGrid
 
-UltraGrid configuration script expects that CUDA Toolkit installation is located in /usr/local/cuda (default). If so, no other action is required. If it is located in other place, you can pass its directory to UltraGrid configuration script with '''--with-cuda=
-
-<dir>
-''' parameter (in [[Setup UltraGrid (Linux source)]]. Eg.:
+UltraGrid configuration script expects that CUDA Toolkit installation is located in /usr/local/cuda (default). If so, no other action is required. If it is located in other place, you can pass its directory to UltraGrid configuration script with _--with-cuda=<dir>_ parameter Eg.:
 
 `./autogen.sh --with-cuda=/opt/cuda/`
 
