@@ -263,8 +263,10 @@ For standard featured FFMPEG, you can use package from your distribution (includ
 Recommended way is to obtain libavcodec from [MacPorts](http://www.macports.org/):
 
 `sudo port install ffmpeg-devel`
+
 Or, to have most complete installation, you can better use
- sudo port install ffmpeg-devel +universal +gpl2 +gpl3 +nonfree
+
+ `sudo port install ffmpeg-devel +universal +gpl2 +gpl3 +nonfree`
 
 -   adjust PKG_CONFIG_PATH and PKG_CONFIG environment variables, eg. by adding following line to ~/.profile (assuming default MacPorts location):
 
