@@ -24,9 +24,9 @@ You can process uncompressed **YUV** frames like that:
 
 `avconv -pix_fmt uyvy422 -s 1920x1080 -i %08d.Y -codec:v huffyuv out.avi`
 
-#### H.264
+#### H.264/HEVC
 
-**H.264** pictures can be simply concatenated by running:
+**H.264** or **HEVC** pictures can be simply concatenated by running:
 
 `cat *.h264 > out.h264`
 
