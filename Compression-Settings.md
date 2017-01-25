@@ -68,8 +68,7 @@ You do not need any special settings on the receiver. Of course, also receiver n
 
 Please note that JPEG compression is quite sensitive to transmission errors (eg. lost packets), so if you use a lossy network, you may want to use some of [[FEC schemes|Running-UltraGrid#Forward-Error-Checking]].
 
-H.264 compression (and others)
-------------------------------
+## H.264 compression (and others)
 
 H.264 compression is provided via **libavcodec** (both Libav or FFPEG supported). Some other lavc codecs are supported as well.
 
@@ -84,6 +83,16 @@ Usage:
 `uv -t deltacast -c libavcodec:codec=H.264:subsampling=420 <address> # use subsampling 420 (default: 422 for interlaced, 420 for progressive)`
 
 `uv -t deltacast -c libavcodec <address> # use default libavcodec codec (currently MJPEG)`
+
+### 10-bit H.264 compression (experimental)
+In following setup, sender must capture v210 codec, display must be able to display directly v210 (most of SDI cards are).
+* sender (Ubuntu/Debian only, for other Linux distribution use actual path to 10-bit x264)
+
+ `LD_PRELOAD=/usr/lib/x86_64-linux-gnu/x264-10bit/libx264.so.148 uv -t testcard:1920:1080:25:v210 -c libavcodec:encoder=libx264 --param lavc-use-codec=yuv422p10le <receiver_addr>`
+
+* receiver
+
+ `uv -d decklink --param lavd-use-10bit-h264`
 
 Audio compression settings
 ==========================
