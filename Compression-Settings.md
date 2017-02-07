@@ -94,7 +94,7 @@ In following setup, sender must capture v210 codec, display must be able to disp
 
 * receiver
 
- `uv -d decklink --param lavd-use-10bit-h264`
+ `uv -d decklink --param lavd-use-10bit`
 
 ### HEVC
 Since HEVC is relatively new and still a bit demanding compression providing a great compression ratio, you may need to tweak things a bit to achieve optimal performance.
@@ -118,6 +118,17 @@ You can use also software encoder, which can be a bit slowish, however decoder p
 Once you have both hardware encoder and decoder, you can turn on spatial AQ to improve the image quality (of course it can be used also along with SW decoder, however decoding is then a bit more computationally demanding).
 
 `uv -t deltacast -c libavcodec:encoder=hevc_nvenc:spatial_aq=1 <address>`
+
+
+#### 10-bit HEVC compression (experimental)
+In following setup, sender must capture v210 codec, display must be able to display directly v210 (most of SDI cards are).
+* sender
+
+ uv -t testcard:1920:1080:25:v210 -c libavcodec:encoder=libx265 --param lavc-use-codec=yuv422p10le <receiver_addr>`
+
+* receiver
+
+ `uv -d decklink --param lavd-use-10bit`
 
 ### Other compressions
 
