@@ -15,31 +15,27 @@ DXT Compression
 
 To compress the video, use the option `-c` with one of the following parameters
 
--   `FastDXT` - DXT1 compression on CPU
 -   `RTDXT:DXT1` - GPU DXT1 compression - decreases bandwidth to 1/4 for YUV 4:2:2 or to 1/8 for RGBA
 -   `RTDXT:DXT5` - GPU DXT5 YCoCg,a bit more exacting version of DXT, with lower compression ratio, but higher quality.
+-   `cuda_dxt`   - DXT1/DXT5 using CUDA, superior performance than GLSL based RTDXT but requires a NVIDIA GPU
 
-The resulting command
+The resulting command can be
 
-`./uv -t decklink:0:6:2vuy -c RTDXT:DXT1 192.0.43.10`
-
--   CPU DXT1 compression, QuickTime
-
-`./uv -t quicktime:1:12:13 -c FastDXT 192.0.43.10`
+`uv -t decklink:mode=Hi50:codec=UYVY -c RTDXT:DXT1 192.0.43.10`
 
 -   Sender - Centaurus, 8bit, compressed via RTDXT using DXT5 YCoCg compression (*Linux only*)
 
-`./uv -t dvs:37:UYVY -c RTDXT:DXT5 192.0.43.20`
+`uv -t dvs -c RTDXT:DXT5 192.0.43.20`
+
+-   cuda_dxt, AV Foundation (macOS)
+
+`uv -t AV Foundation -c cuda_dxt 192.0.43.10`
 
 -   receiver (any platform/GPU)
 
-`./uv -d gl`
-
-Decompression is done automatically, but the reciever is required to use the OpenGL display.
+`uv -d gl`
 
 **Note:** To see preliminaries for RTDXT please see the [[preliminaries|System-Requirements]] page.
-
-**Note 2:** With Intel graphics card on Linux you need to explicitly enable DXT support which is disabled in the open-source driver for patenting issues. This can be done eg. by installing **libtxc-dxtn-s2tc0** package on Ubuntu.
 
 JPEG compression
 ----------------
