@@ -10,7 +10,7 @@ To start the video mixer run:
 
 Sample usage is:
 
-`hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264 receiver1 receiver2 -c JPEG receiver3`
+`hd-rum-transcode -conference 1920:1080:30 8M 5004  -c libavcodec:codec=H.264 receiver1 receiver2 -c JPEG receiver3`
 
 ### Audio Mixer
 
