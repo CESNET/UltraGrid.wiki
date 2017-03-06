@@ -37,6 +37,6 @@ Notes:
 2.	Uses default port for receiving, therefore if you want to use it
 	on machine that is a part of the conference, you should use something like:
 
-		`bin/uv -s <your_capture> -P 5004:5004:5010:5006`
+	`bin/uv -s <your_capture> -P 5004:5004:5010:5006`
 
 	for the UltraGrid instance that is part of the conference (not the mixer!)
