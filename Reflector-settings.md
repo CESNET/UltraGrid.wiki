@@ -14,7 +14,7 @@ where 8M is buffer size and 5004 port (default UltraGrid video port). For audio 
 
 The other reflector, called **hd-rum-transcode**, is more powerful. It is capable of transcoding the received video as well as simply retransmitting packets (in a similar way as hd-rum does):
 
-`hd-rum-transcode `<global_opts> 8M 5004 <host1_opts> <host1> <host2_opts> <host2> ... <hostn_opts> <hostn>`
+`hd-rum-transcode <global_opts> 8M 5004 <host1_opts> <host1> <host2_opts> <host2> ... <hostn_opts> <hostn>`
 
 Sample usage is:
 
