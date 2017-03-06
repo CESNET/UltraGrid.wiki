@@ -36,5 +36,7 @@ Notes:
 1. You do not need to specify audio participants explicitly, UltraGrid simply sends the the stream back to the host that is sending to mixer. Therefore it is necessary that the participant uses single UltraGrid for both sending and receiving audio.
 2.	Uses default port for receiving, therefore if you want to use it
 	on machine that is a part of the conference, you should use something like:
+
 		`bin/uv -s <your_capture> -P 5004:5004:5010:5006`
+
 	for the UltraGrid instance that is part of the conference (not the mixer!)
