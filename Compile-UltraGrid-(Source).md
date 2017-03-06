@@ -151,6 +151,8 @@ DELTACAST
 
 `make -C $HOME/VideoMasterHD/Library/VideoMasterHD_Audio/x64 install`
 
+`make -C $HOME/VideoMasterHD/Library/VideoMasterHD_SP/x64 install # if present`
+
 -   install drivers:
 
 `# for HDMI devices and newer SDI devices`
