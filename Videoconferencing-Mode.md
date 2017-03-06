@@ -21,7 +21,7 @@ To start the audio mixer run:
 The general usage of the audio mixer is as follows:
 
 
-    bin/uv -r mixer[:codec=<codec>][:algo={linear|logarithmic}]
+    uv -r mixer[:codec=<codec>][:algo={linear|logarithmic}]
     
     <codec>
     	audio codec to use
