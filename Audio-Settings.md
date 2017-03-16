@@ -19,67 +19,67 @@ Sending
 
 -   send video and analog audio (XLR-connected) from Decklink
 
-`./uv -t decklink:0:6:UYVY `**`-s`` ``analog`**` `<destIP>` `
+`./uv -t decklink:0:6:UYVY -s analog <destIP>`
 
 -   send audio and video from Quicktime
 
-`./uv -t quicktime:0:1:12:`**`0:0`**` `**`-s`` ``embedded`**` `<destIP>` # not that to config string was appended also configuration for audio`
+`./uv -t quicktime:0:1:12:0:0 -s embedded<destIP>` 
 
 -   Send system's default audio, without any video stream
 
-`./uv `**`-s`` ``portaudio`**` 192.0.43.20 # sender`
+`./uv -s portaudio 192.0.43.20 # sender`
 
 -   the same, but with ALSA, Coreaudio or jack
 
-`./uv `**`-s`` ``alsa`**` 192.0.43.20 # use default ALSA device`
-`./uv `**`-s`` ``coreaudio`**` 192.0.43.20 # use default Coreaudio device`
-`./uv `**`-s`` ``jack:system:capture`**` 192.0.43.20 # send sound captured with JACK`
+`./uv -s alsa 192.0.43.20 # use default ALSA device`
+`./uv -s coreaudio 192.0.43.20 # use default Coreaudio device`
+`./uv -s jack:system:capture 192.0.43.20 # send sound captured with JACK`
 
 -   send selected audio source (CoreAudio)
 
-`./uv -t dvs:37:UYVY `**`-s`` ``coreaudio:1`**
+`./uv -t dvs:37:UYVY -s coreaudio:1`
 
 to get list of available audio devices, issue:
 
-**`./uv`` ``-s`` ``help`**
+**`./uv -s help`**
 
 You can specify number of captured (and sent) audio channels:
 
-`./uv -s alsa `**`--audio-capture-channels`` ``1`**` # send only mono`
+`./uv -s alsa --audio-capture-channels 1 # send only mono`
 
 Receiving
 ---------
 
 -   receive sound and embed it into SDI (DVS and Quicktime)
 
-`./uv -d dvs `**`-r`` ``embedded`**` `<srcIP>
-`./uv -d quicktime:65534 `**`-r`` ``embedded`**` `<srcIP>
+`./uv -d dvs -r embedded
+`./uv -d quicktime:65534 -r embedded`
 
 -   playback video and play audio through AES/EBU (note that, however, Decklinks always play audio through all available outputs - analog, AES/EBU and embedded into SDI)
 
-`./uv -d decklink `**`-r`` ``AESEBU`**` `<srcIP>` `
+`./uv -d decklink -r AESEBU`
 
 -   receive only audio with PortAudio (Windows/OS X/Linux)
 
-`./uv `**`-r`` ``portaudio`**` 192.0.43.10 # use default system sound device`
+`./uv -r portaudio # use default system sound device`
 
 -   the same with CoreAudio/ALSA/JACK
 
-`./uv `**`-r`` ``coreaudio`**` 192.0.43.10 # use default CoreAudio device (OS X)`
-`./uv `**`-r`` ``alsa`**` 192.0.43.10 # use ALSA (Linux)`
-`./uv `**`-r`` ``jack:system:playback`**` 192.0.43.10 # playback received audio with JACK Audio Connection Kit`
+`./uv -r coreaudio # use default CoreAudio device (OS X)`
+`./uv -r alsa # use ALSA (Linux)`
+`./uv -r jack:system:playback # playback received audio with JACK Audio Connection Kit`
 
 -   receive video with deltacast card, audio with ALSA PulseAudio plugin
 
-`./uv -d deltacast `**`-r`` ``alsa:pulse`**
+`./uv -d deltacast -r alsa:pulse`
 
 -   you can also use Decklink as a playback driver. The difference compared to "-r embedded" is that here is DeckLink used solely for audio playback (useful when you want to use Decklink's XLR outputs). Please note that in this setup you cannot use the same decklink device for video playback. If you want so, use "-d decklink -r embedded" option.
 
-`./uv `**`-r`` ``decklink:0`**
+`./uv -r decklink:0`
 
 to get list of available playback devices issue
 
-**`./uv`` ``-r`` ``help`**
+**`./uv -r help`**
 
 Other options used when playing received audio are:
 
@@ -91,20 +91,20 @@ Other examples
 
 -   send and receive only audio, use Portaudio sound device nr. 3 for both input and output (you can list available devices with `-r/-s help` paramaters);
 
-`./uv `**`-r`` ``portaudio:3`` ``-s`` ``portaudio:3`**` `<destIP>
+`./uv -r portaudio:3 -s portaudio:3 <destIP>`
 
 Using echo-cancelling microphones (Chat 150)
 --------------------------------------------
 
 The echo-cancelling must be used as both sender and receiver and this must be passed to ultragrid via the -s/-r parameters.
 
-`uv `**`-s`` ``alsa:plughw:CARD=C150`` ``-r`` ``alsa:plughw:CARD=C150`**` `<remoteIP>
+`uv -s alsa:plughw:CARD=C150 -r alsa:plughw:CARD=C150 <remoteIP>`
 
 This should be sufficient for most setups. Echo cancelling microphones are always one channel, therefore is here specified a **plughw** device, which enables all SW conversions (eg. from 2 channels to 1).
 
 Alternatively, you may want to use one channel directly, by specifying this explicitly:
 
-`uv -s alsa:hw:CARD=C150 -r alsa:hw:CARD=C150 `**`--audio-capture-channels`` ``1`` ``--audio-channel-map`` ``0:0`` ``--audio-scale`` ``none`**` `<remoteIP>
+`uv -s alsa:hw:CARD=C150 -r alsa:hw:CARD=C150 --audio-capture-channels 1 --audio-channel-map 0:0 --audio-scale none <remoteIP>`
 
 **--audio-capture-channels** tells that we want to capture and send only one channel (default is 1).
 
@@ -144,25 +144,25 @@ Usage:
 
 -   sender (DVS, JACK source) -- this commands take sound from SDI/portaudio and send it via JACK server and specified port
 
-`./bin/uv `**`-t`` ``dvs:37:UYVY`` ``-s`` ``embedded`` ``-j`` ``po=system:playback`**
-`./bin/uv -t dvs:37:UYVY `**`-s`` ``portaudio`` ``-j`` ``po`**` # if port name ommited, UG chooses from what is offered by JACK server`
+`./bin/uv -t dvs:37:UYVY -s embedded -j po=system:playback`
+`./bin/uv -t dvs:37:UYVY -s portaudio -j po` # if port name ommited, UG chooses from what is offered by JACK server`
 
 -   receiver (Quicktime, JACK sink) - this command takes sound capture via JACK (eg. netjack) and passes it to quicktime driver
 
-`./bin/uv `**`-d`` ``quicktime:65561`` ``-r`` ``embedded`` ``-j`` ``pi[=system:caputre]`**
+`./bin/uv -d quicktime:65561 -r embedded -j pi[=system:caputre]`
 
 Echo cancellation
 -----------------
 
 **Important:** Echo cancellation is currently broken therefore following examples won't work! Basic usage:
 
-`uv `**`--echo-cancellation`**` ...`
+`uv --echo-cancellation ...`
 
 Toggles on acoustic echo cancellation. You need to have only one channel in both sides to use this. To set egress audio channels you can use **--audio-capture-channels** option.
 
 If you are receiving more than one channel, you can mix them with **--audio-channel-map**. Typical usage is the following - receiving stereo audio, sending one channel echo-cancelled audio:
 
-`uv --echo-cancellation `**`--audio-capture-channels`` ``1`` ``--audio-channel-map`` ``0:0,1:0`**` -r alsa -s alsa`
+`uv --echo-cancellation --audio-capture-channels 1 --audio-channel-map 0:0,1:0 -r alsa -s alsa`
 
 Notes
 -----
