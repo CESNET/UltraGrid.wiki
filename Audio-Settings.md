@@ -154,7 +154,7 @@ Usage:
 Echo cancellation
 -----------------
 
-**Important:** Echo cancellation is currently broken therefore following examples won't work! Basic usage:
+**Important:** Echo cancellation is currently broken in directly in UltraGrid therefore following examples won't work! Basic usage:
 
 `uv --echo-cancellation ...`
 
@@ -163,6 +163,23 @@ Toggles on acoustic echo cancellation. You need to have only one channel in both
 If you are receiving more than one channel, you can mix them with **--audio-channel-map**. Typical usage is the following - receiving stereo audio, sending one channel echo-cancelled audio:
 
 `uv --echo-cancellation --audio-capture-channels 1 --audio-channel-map 0:0,1:0 -r alsa -s alsa`
+
+### Echo cancellation through Pulseaudio
+
+Echo cancellation works through Pulseaduio on Linux. To enable it in Pulseaudio use:
+
+`pacmd load-module module-echo-cancel`
+
+You can test if the module is present with `pacmd` and entering `list-modules`. Echo cancelling can be enabled by default editing `/etc/pulse/default.pa` and adding
+
+    ### Enable Echo/Noise-Cancelation
+    load-module module-echo-cancel
+
+Once the echo cancellation is enabled you can run UltraGrid as:
+
+`./uv -r alsa:pulse -s alsa:pulse ...`
+
+and select the appropriate echo cancelled input and output devices for recording and playback using `pavucontrol`.
 
 Notes
 -----
