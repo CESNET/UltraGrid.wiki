@@ -88,7 +88,7 @@ First command resets SSRC both for audio and video stream of the producent (this
 
 FEC can be changed by following command:
 
-`fec video <new_fec_config_string>`
+`fec-video <new_fec_config_string>`
 
 Format of `<new_fec_config_string>` is exactly the same as passed to **-f** commandline argument.
 
