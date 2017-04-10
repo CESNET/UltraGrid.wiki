@@ -10,6 +10,8 @@ Table of Contents
   * [[Install UltraGrid]]
   * [[Compile UltraGrid (Source)]]
 * [[Running UltraGrid]]
+<!---
 * [[Use Cases]]
+-->
 * [[UltraGrid FAQ]]
 * [[Authors and Publications| Authors-and-Publications]]
