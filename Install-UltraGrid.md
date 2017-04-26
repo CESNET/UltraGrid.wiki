@@ -150,4 +150,4 @@ Source
 
 ### GIT Snapshot (Updated nightly)
 
--   <https://github.com/CESNET/UltraGrid/archive/v1.3.tar.gz>
+-   <https://github.com/CESNET/UltraGrid/archive/nightly.tar.gz>
