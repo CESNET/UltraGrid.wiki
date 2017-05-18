@@ -405,13 +405,16 @@ QuickTime capture/display module is disabled in 64-bit UltraGrid builds (default
 RTSP client/server
 ------------------
 
-### Linux - RTSP server
+### RTSP client (Linux)
 
 On Ubuntu, you need to install libcurl4-dev (or equivalent on other distros).
 
-### Linux - RTSP server
+### RTSP server
 
-On Ubuntu, you need to install liblivemedia-dev (or equivalent on other distros).
+You will need older version of live555, eg. from  https://github.com/xanview/live555/, you will need commit 35c375 (Bump to 2015.08.07). If you install it, you can reconfigure ultragrid with:
+
+` --enable-rtsp-server --with-live555=/usr/local`
+
 
 SAGE
 ----
