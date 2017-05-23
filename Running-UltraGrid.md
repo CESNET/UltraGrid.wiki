@@ -4,7 +4,7 @@ Ultragrid is a command line application, run either via command *uv* (if you ins
 
 On Mac OS X, you can also run UltraGrid from the application bundle. Bundle creation is described [[here|Setup-UltraGrid-(MacOS-X-source)#creating-application-bundle]]. If running from bundle, use whole path to the binary inside the bundle:
 
-*<path_to>***`/uv.app/Contents/MacOS/uv`**
+`<path_to>/uv.app/Contents/MacOS/uv`
 
 where *<path_to>* may be '.' (a dot) only or any absolute/relative path to the bundle.
 
@@ -17,7 +17,7 @@ Basics
 
 Help for print help dialogue
 
-`./uv --help `
+`./uv --help`
 
 Help for video capture and then e.g., *uv -t testcard:help* for particular parameters
 
@@ -33,7 +33,11 @@ Help for compression and then e.g., *uv -c libavcodec:help*
 
 Help for audio capture and playback
 
-`./uv -s help (capture) or ./uv -r help (playback)`
+`./uv -s help (capture)`
+
+or
+
+`./uv -r help (playback)`
 
 You may also care about:
 
@@ -56,7 +60,7 @@ To determine your sender card setting, first use:
 
 To get a list of devices. After choosing a device, you can obtain further device options by:
 
-`./uv -t `<yourdevice>`:help`
+`./uv -t <yourdevice>:help`
 
 You can now fill the rest of the information according to the list recieved. Note that different cards require different numbers of parameters.
 
@@ -92,7 +96,7 @@ If you need just to test UltraGrid locally - you can use it as a self-loop - one
 
 This is done simply by inserting the testing machine IP in place of the remote IP:
 
-`./uv -d gl -t somecard:0:4:RGB `<this_machine_IP>
+`./uv -d gl -t somecard:0:4:RGB <this_machine_IP>`
 
 
 ### Bidirectional simplex 
