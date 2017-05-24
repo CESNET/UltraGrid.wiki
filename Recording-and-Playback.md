@@ -24,6 +24,8 @@ You can process uncompressed **YUV** frames like that:
 
 `avconv -pix_fmt uyvy422 -s 1920x1080 -i %08d.Y -codec:v huffyuv out.avi`
 
+(you can use also "for n in *yuv; do mv $n ${n/yuv/Y}; done" instead of parallel, however you are limited by maximal lenght of command-line arguments, which will however limit the amount of files that can be processed, then)
+
 #### H.264/HEVC
 
 **H.264** or **HEVC** pictures can be simply concatenated by running:
