@@ -12,7 +12,9 @@ If you are running Snow Leopard or later, you must also extend the mbuf pool siz
 
 `sudo nvram boot-args="ncl=262144" # for OS X 10.7 and newer`
 
-If you are running Sierra, it is necessary to boot into the macOS Recovery to extend the mbuf pool size. To do so, please follow [About macOS Recovery](https://support.apple.com/en-us/HT201314).
+If you are running Sierra, it is necessary to boot into the macOS Recovery to extend the mbuf pool size. To do so, please follow [About macOS Recovery](https://support.apple.com/en-us/HT201314). In the Recovery mode launch Terminal from the Utilities menu in the menu bar and execute the following command:
+
+`nvram boot-args="ncl=262144"
 
 You must restart your computer for the changes to take effect:
 
