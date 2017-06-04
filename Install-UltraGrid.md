@@ -81,7 +81,7 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems.
 
 `sudo dpkg -i sitola-repo_20170401_all.deb`
 
-### Debian 8 Stretch
+### Debian 9 Stretch
 
 `wget http://obs.fi.muni.cz:82/sitola/Debian_90/all/sitola-repo_20170401_all.deb`
 
