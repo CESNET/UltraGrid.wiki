@@ -89,7 +89,7 @@ AJA
 
 *Note:* Applies currently only to Linux!
 
-In order to use AJA cards with native API, you have to have obtained SDK from AJA called NTV2. More specific, files **libaja.a** and **libajastuff.a** needs to be compiled. First of them compiles make in subdirectory ntv2projects/classes. Second on is assembled with make in ajaapi/ajastuff. Also, set environment variable NTV2_ROOT to path to SDK location (ends with *ntv2projects*):
+In order to use AJA cards with native API, you have to have obtained SDK from AJA called NTV2. More specific, files **libaja.a** and **libajastuff.a** needs to be compiled. First of them compiles make in subdirectory ntv2projects/classes. Second on is assembled with make in ajaapi/ajastuff. Also, set environment variable AJA_DIRECTORY to path to SDK location:
 
 `cd ntv2projects/classes`
 
