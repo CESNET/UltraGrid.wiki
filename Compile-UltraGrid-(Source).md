@@ -84,12 +84,9 @@ If applicable, requirements are in pkg-config compatible format.
 Modules
 =======
 
-AJA
----
-
-*Note:* Applies currently only to Linux!
-
-In order to use AJA cards with native API, you have to have obtained SDK from AJA called NTV2. More specific, files **libaja.a** and **libajastuff.a** needs to be compiled. First of them compiles make in subdirectory ntv2projects/classes. Second on is assembled with make in ajaapi/ajastuff. Also, set environment variable AJA_DIRECTORY to path to SDK location:
+### AJA
+#### Linux
+In order to use AJA cards with native API, you have to have obtained SDK from AJA called NTV2. More specific, files **libaja.a** and **libajastuff.a** need to be compiled. First of them compiles make in subdirectory ntv2projects/classes. Second on is assembled with make in ajaapi/ajastuff. Also, set environment variable AJA_DIRECTORY to path to SDK location:
 
 `cd ntv2projects/classes`
 
@@ -114,6 +111,22 @@ Kernel object is not installed into the kernel tree by default, so you may want 
 Then, define AJA_DIRECTORY environment variable pointing to path to the SDK to tell UltraGrid configure, where to find the SDK, eg.:
 
 `export AJA_DIRECTORY=/home/ultragrid/ntv2sdklinux`
+
+#### macOS
+
+Go to <ntv2_dir>/ajalibraries/ajantv2/build. In ajantv2.xcodeproj/project.pbxproj replace (all occurences)
+
+ `CLANG_CXX_LIBRARY = "libstdc++";`
+
+for
+
+ `CLANG_CXX_LIBRARY = "libc++";`
+
+Then
+
+ `xcodebuild -project ajantv2.xcodeproj`
+
+ `sudo cp ../../../bin/ajantv2.dylib /usr/local/lib/libajantv2.dylib`
 
 Bluefish 444
 ------------
