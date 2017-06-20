@@ -128,6 +128,8 @@ Then
 
  `sudo cp ../../../bin/ajantv2.dylib /usr/local/lib/libajantv2.dylib`
 
+ `sudo ln -s /usr/local/lib/libajantv2.dylib /usr/local/lib/ajantv2.dylib`
+
 And set AJA_DIRECTORY to your NTV2SDK, eg.:
  `export AJA_DIRECTORY=/Users/toor/ntv2sdkmac_13.0.0.79b79`
 
