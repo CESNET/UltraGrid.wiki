@@ -98,9 +98,16 @@ In order to use AJA cards with native API, you have to have obtained SDK from AJ
 
 You may want to also build a driver
 
-`cd ../../ntv2projects/driver/linuxdriver`
+`cd ../../ntv2projects/driver/linuxdriver`
 
 `make`
+
+Or for 13.x:
+
+ `cd ajalibraries/ajantv2 && make`
+
+ `cd ../../ajadriver/linux && make install # for driver`
+
 
 Kernel object is not installed into the kernel tree by default, so you may want to load the driver prior its use:
 
