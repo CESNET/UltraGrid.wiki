@@ -129,7 +129,7 @@ You should now be able to establish a basic non-HD connection. For Audio, HD, 4K
 - [[Screen Capture]]
 - [[Stereoscopic 3D Video Settings]]
 - [[SW Video Mix]]
-- [[Syphon]]
+- [[Syphon and Spout]]
 - [[Traffic shaping]]
 - [[Video Postprocessors]]
 - [[Video Switcher]]
