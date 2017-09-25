@@ -58,7 +58,7 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
 
 `yum install ultragrid`
 
-Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid)]]. If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
+Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid]]. If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
 
 `yum install ultragrid-full`
 
@@ -107,7 +107,7 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems.
 
 `sudo apt-get install ultragrid`
 
-Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid)]]. If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
+Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid]]. If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
 
 `sudo apt-get install ultragrid-full`
 
