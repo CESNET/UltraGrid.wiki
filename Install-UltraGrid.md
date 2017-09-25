@@ -6,11 +6,10 @@ Table of Contents
 * [Binaries](#binaries)
  * [Linux binaries](#linux-binaries)
   * [Fedora](#fedora)
-   * [Ubuntu](#ubuntu)
-    * [Debian 8 Jessie](#debian-8-jessie)
-    * [Debian 9 Stretch](#debian-9-stretch)
-    * [Ubuntu 14.04](#ubuntu-1404)
-    * [Ubuntu 16.04](#ubuntu-1604)
+  * [Debian 8 Jessie](#debian-8-jessie)
+  * [Debian 9 Stretch](#debian-9-stretch)
+  * [Ubuntu 14.04](#ubuntu-1404)
+  * [Ubuntu 16.04](#ubuntu-1604)
  * [Windows binaries](#windows-binaries)
  * [macOS binaries](#macos-binaries)
 * [Source](#source)
@@ -58,9 +57,7 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
 
 `yum install ultragrid`
 
-Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid]]. If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
-
-`yum install ultragrid-full`
+Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid]].
 
 If you want to use CUDA accelerated parts (eg. GPUJPEG), install CUDA.
 <!--
@@ -69,7 +66,7 @@ If you want to use CUDA accelerated parts (eg. GPUJPEG), install CUDA.
 -->
 <span id="ubuntu"></span><span id="debian"></span>
 
-## Ubuntu
+## Debian and Ubuntu
 
 UltraGrid is packaged using the SITOLA repository and default packaging systems. The latest release is usually packaged within a month following official release. In order to install it you need to:
 
@@ -107,11 +104,9 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems.
 
 `sudo apt-get install ultragrid`
 
-Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid]]. If you wish to install Ultragrid including support for the 3rd party unpackaged software that is not available through normal repositories, consider installing the ultragrid-full package.
+Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid]].
 
-`sudo apt-get install ultragrid-full`
-
-Or you can get most fresh version of UltraGrid with
+If you want to get the most fresh version of UltraGrid you can install it with
 
 `sudo apt-get install ultragrid-nightly`
 
