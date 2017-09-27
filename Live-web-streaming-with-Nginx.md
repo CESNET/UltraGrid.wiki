@@ -42,10 +42,10 @@ This example of nginx configuration file shows how to enable HTTP, RTMP and HLS 
                 index  index.html index.htm;
             }
             # path to HLS application service
-                location /media_server {
-               types {
-                    application/vnd.apple.mpegurl m3u8;
-                    video/mp2t ts;
+               location /media_server {
+                types {
+                    application/vnd.apple.mpegurl m3u8;
+                    video/mp2t ts;
                 }
                 root /home/user/tmp;
                 add_header Cache-Control no-cache;
@@ -53,9 +53,9 @@ This example of nginx configuration file shows how to enable HTTP, RTMP and HLS 
             # redirect server error pages to the static page /50x.html
             error_page   500 502 503 504  /50x.html;
             location = /50x.html {
-                root   html;
-            }
-        }
+                root   html;
+            }
+        }
      }
      # RTMP media server
      rtmp {
