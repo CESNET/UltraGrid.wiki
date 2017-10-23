@@ -9,6 +9,7 @@ Table of Contents
 * [[Download UltraGrid]]
   * [[Install UltraGrid]]
   * [[Compile UltraGrid (Source)]]
-* [[Running UltraGrid]]<!--- * [[Use Cases]] -->
+* [[Running UltraGrid]]
+  * [[Use Cases]]
 * [[UltraGrid FAQ]]
 * [[Authors and Publications| Authors-and-Publications]]
