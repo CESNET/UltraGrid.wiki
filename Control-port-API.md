@@ -1,23 +1,21 @@
-Command-line arguments
-----------------------
-
+## Command-line arguments
 ### Common
-
-`--control-port`
-Defines control port socket to be opened, if you append **:1** parameter (eg. --control-port 8000:1), it connects to previously opened socket as a client.
+<dl>
+<dt>--control-port</dt>
+<dd>Defines control port socket to be opened, if you append **:1** parameter (eg. --control-port 8000:1), it connects to previously opened socket as a client.</dd>
+</dl>
 
 ### UltraGrid
-
-`--start-paused`
-Starts UltraGrid sender paused.
+<dl>
+<dt>--start-paused</dt>
+<dd>Starts UltraGrid sender paused.</dd>
+</dl>
 
 ### Reflector
 
 For reflector usage, please see [[here|Reflector-settings]].
 
-Control socket usage howto
---------------------------
-
+## Control socket usage howto
 ### Reflector
 
 **Note:** In new UltraGrid there can be also identifier in format <host>:<port> instead of numerical IDs.
@@ -173,16 +171,31 @@ to disable it.
 
 #### UltraGrid and transcoding reflector
 
-Statistics are reported per frame and cumulatively.
+Statistics are reported per frame and **cumulatively**.
 
-Format (sender):
-     `stats SEND <port_id> bufferId <num> droppedFrames <num> nanoPerFrameActual <num> nanoPerFrameExpected <num> sendBytesTotal <num> timestamp <millis_since_unix_epoch> compressMillis <num>`
+Format (sender):    `stats SEND <port_id> bufferId <num> droppedFrames <num> nanoPerFrameActual <num> nanoPerFrameExpected <num> sendBytesTotal <num> timestamp <millis_since_unix_epoch> compressMillis <num>`
 
-where <port_id> is identifier of output port - *default* for UltraGrid, *<host>:<port>* for every output port of transcoding reflector.
+where
+<dl>
+<dt>&lt;port_id&gt;</dt>
+<dd>is identifier of output port - *default* for UltraGrid, *<host>:<port>* for every output port of transcoding reflector.</dd>
+<dt>timestamp</dt>
+<dd>timestamp when the statistic was generated (therefore usually the latest timestamp in processing workflow)</dd>
+<dt>TODO</dt>
+<dd>rest of the keywords</dd>
+</dl>
 
 Format (receiver):
 
-`stats RECV bufferId <num> expectedPackets <num> receivedPackets <num> expectedBytes <num> receivedBytes <num> isCorrupted <num> isDisplayed <num> timestamp <millis_since_unix_epoch> nanoPerFrameDecompress <num> nanoPerFrameExpected <num> reportedFrames <num>`
+`stats RECV bufferId <num> expectedPackets <num> receivedPackets <num> expectedBytes <num> receivedBytes <num> isCorrupted <num> isDisplayed <num> timestamp <millis_since_unix_epoch> nanoPerFrameDecompress <num> nanoPerFrameErrorCorrection <num> nanoPerFrameExpected <num> reportedFrames <num>`
+
+where (excluding keywords explained above):
+<dl>
+<dt>nanoPerFrameErrorCorrection</dt>
+<dd>deFECation time (cumulative)</dd>
+<dt>TODO</dt>
+<dd>the rest of the keywords</dd>
+</dl>
 
 #### Packet reflector
 
@@ -190,6 +203,6 @@ Statistics are reported in 5 second interval.
 
 Format
 
-`stats FWD receivedBytes <num> receivedPackets <num> timestamp <millis_since_unix_epoch>[portList <port_list>]`
+`stats FWD receivedBytes <num> receivedPackets <num> timestamp <millis_since_unix_epoch>[ portList <port_list>]`
 
 where `<port_list>` is a comma separated list of output ports in format `<host>:<port>`. E.g., *h1.example.org:5004,h2.example.com:8000*. If `<port_list>` is empty (no active output ports), the keyword *portList* is omitted from the line.
