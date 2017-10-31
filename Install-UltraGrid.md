@@ -51,6 +51,7 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
 -   After the installation run `yum clean all`. The repository becomes available with first yum operation that requires metadata download (eg. yum list ultragrid\*). For example:
 
 `sudo yum clean all`
+
 `sudo yum list ultragrid*`
 
 -   Install ultragrid
