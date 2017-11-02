@@ -38,9 +38,9 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
 
 **Fedora 24:**
 
-`wget http://obs.fi.muni.cz:82/sitola/Fedora_24/noarch/sitola-repo-2-64.1.noarch.rpm`
+`wget http://obs.fi.muni.cz:82/sitola/Fedora_24/noarch/sitola-repo-2-66.1.noarch.rpm`
 
-`sudo yum localinstall sitola-repo-2-64.1.noarch.rpm`
+`sudo yum localinstall sitola-repo-2-66.1.noarch.rpm`
 
 **Fedora 25:**
 
