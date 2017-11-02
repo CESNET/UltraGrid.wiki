@@ -34,6 +34,8 @@ The Linux binaries are hosted in the repository of [Laboratory of Advanced Netwo
 
 UltraGrid is packaged using the SITOLA repository and default packaging systems, in order to install it you need to:
 
+-   Install the RPMFusion repository for the dependencies. To do so, follow the documentation at https://rpmfusion.org/Configuration.
+
 -   Install the SITOLA repository. To do this, download the latest sitola-repo package available for your distribution and install it (can be found in the <your-distro-name>/noarch subdir):
 
 **Fedora 24:**
@@ -58,7 +60,7 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
 
 `yum install ultragrid`
 
-Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid]].
+Consider updating your system configuration (follow [[OS Setup|OS-Setup-UltraGrid]]).
 
 If you want to use CUDA accelerated parts (eg. GPUJPEG), install CUDA.
 <!--
