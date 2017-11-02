@@ -44,9 +44,9 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
 
 **Fedora 25:**
 
-`wget http://obs.fi.muni.cz:82/sitola/Fedora_25/noarch/sitola-repo-2-64.1.noarch.rpm`
+`wget http://obs.fi.muni.cz:82/sitola/Fedora_25/noarch/sitola-repo-2-66.1.noarch.rpm`
 
-`sudo yum localinstall sitola-repo-2-64.1.noarch.rpm`
+`sudo yum localinstall sitola-repo-2-66.1.noarch.rpm`
 
 -   After the installation run `yum clean all`. The repository becomes available with first yum operation that requires metadata download (eg. yum list ultragrid\*). For example:
 
@@ -75,27 +75,27 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems.
 
 ### Debian 8 Jessie
 
-`wget http://obs.fi.muni.cz:82/sitola/Debian_80/all/sitola-repo_20170401_all.deb`
+`wget http://obs.fi.muni.cz:82/sitola/Debian_80/all/sitola-repo_20171101_all.deb`
 
-`sudo dpkg -i sitola-repo_20170401_all.deb`
+`sudo dpkg -i sitola-repo_20171101_all.deb`
 
 ### Debian 9 Stretch
 
-`wget http://obs.fi.muni.cz:82/sitola/Debian_90/all/sitola-repo_20170401_all.deb`
+`wget http://obs.fi.muni.cz:82/sitola/Debian_90/all/sitola-repo_20171101_all.deb`
 
-`sudo dpkg -i sitola-repo_20170401_all.deb`
+`sudo dpkg -i sitola-repo_20171101_all.deb`
 
 ### Ubuntu 14.04
 
-`wget http://obs.fi.muni.cz:82/sitola/Ubuntu_1404/all/sitola-repo_20170401_all.deb`
+`wget http://obs.fi.muni.cz:82/sitola/Ubuntu_1404/all/sitola-repo_20171101_all.deb`
 
-`sudo dpkg -i sitola-repo_20170401_all.deb`
+`sudo dpkg -i sitola-repo_20171101_all.deb`
 
 ### Ubuntu 16.04
 
-`wget http://obs.fi.muni.cz:82/sitola/Ubuntu_1604/all/sitola-repo_20170401_all.deb`
+`wget http://obs.fi.muni.cz:82/sitola/Ubuntu_1604/all/sitola-repo_20171101_all.deb`
 
-`sudo dpkg -i sitola-repo_20170401_all.deb`
+`sudo dpkg -i sitola-repo_2017101_all.deb`
 
 -   After the installation run *apt-get update* to update the package cache.
 
