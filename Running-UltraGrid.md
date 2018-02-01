@@ -1,3 +1,5 @@
+💡 **Tip:** There is a nice [[tutorial | https://community.jisc.ac.uk/system/files/15551/Ultragrid%20%E2%80%93%20How%20to%20use.pdf]] for UltraGrid by Janet that can be used as a good starting point.
+
 Ultragrid is a command line application, run either via command *uv* (if you installed it) or manually from the folder <Your-Ultragrid-Folder>/ultragrid/ultragrid/bin.
 
 `./uv`
@@ -11,10 +13,9 @@ where *<path_to>* may be '.' (a dot) only or any absolute/relative path to the b
 Any specific sender-receiver connection can be established by appending parameters to the ./uv command.
 
 To establish a connection between two remote machines you need to run a 'Sender' and a 'Receiver' Ultragrid on the respective machines.
-
+ 	 
 Basics
 ------
-
 Help for print help dialogue
 
 `./uv --help`
