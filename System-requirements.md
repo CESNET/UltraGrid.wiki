@@ -65,5 +65,5 @@ For building UltraGrid from sources you will also need the following:
 - at least Windows 7
 - drivers for your capture/display card (Blackmagic/DELTACAST etc.)
 
-For building instructions from source code please refer [[here | Compile UltraGrid (Source)]].
+For Windows build instructions from source code please refer [[here | Compile UltraGrid (Source)]].
 
