@@ -97,7 +97,7 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems.
 
 `wget http://obs.fi.muni.cz:82/sitola/Ubuntu_1604/all/sitola-repo_20171101_all.deb`
 
-`sudo dpkg -i sitola-repo_2017101_all.deb`
+`sudo dpkg -i sitola-repo_20171101_all.deb`
 
 -   After the installation run *apt-get update* to update the package cache.
 
