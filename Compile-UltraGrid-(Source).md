@@ -53,7 +53,8 @@ If applicable, requirements are in pkg-config compatible format.
 | Module            | Required libraries                                 | Ubuntu packages                                                                                         | Fedora packages | Notes                                                                                |
 |-------------------|----------------------------------------------------|---------------------------------------------------------------------------------------------------------|-----------------|--------------------------------------------------------------------------------------|
 | DVS               | DVS SDK                                            |
-| Decklink          | DesktopVideo                                       |
+| DeckLink          | DesktopVideo                                       | | | not needed for UltraGrid compilation
+| BitFlow           | BitFlow SDK                                        |
 | Bluefish444       | bluefish444 SDK                                    |
 | DELTACAST         | VideoMasterHD SDK                                  |
 | SDL               | sdl &gt;= 1.2.14                                   | libsdl1.2-dev                                                                                           | SDL-devel       |
@@ -142,22 +143,23 @@ And set AJA_DIRECTORY to your NTV2SDK, eg.:
 
 Then you should be able to configure and compile UltraGrid with AJA support.
 
-Bitflow
+BitFlow
 ------------
-Following applies for Linux only.
+Following instructions applies currently to **Linux** only.
 
-You need to have BitFlow SDK. Assuming you installed the SDK into /bitflow, you need also camera file (bfml XML file) for you camera copied to /bitflow/camf. The generate file contains couple of regimes. You need also to set the camera file to your grabber file /bitflow/config/<name>. Information about present framegrabbers can be obtained with: "/bitflow/src/CIexample -i". 
+You need to have *BitFlow SDK*. Assuming you installed the SDK into `/bitflow`, you need also camera file (bfml XML file) for you camera copied to `/bitflow/camf`. The camera file contains couple of regimes. You need also to set appropriate camera file in configuration file to your grabber file `/bitflow/config/<name>`. Information about present framegrabbers can be obtained with: `/bitflow/src/CIexample -i`.
 
-Driver can be compiled from /bitflow/drv. You may also want to copy the compiled bitflow.ko to module tree 
-(/lib/modules/$(uname -r)) and run depmod in order the dependencies to be satisfied automatically. There may be needed to run modprobe manually.
+Driver can be compiled from `/bitflow/drv`. You may also want to copy the compiled bitflow.ko to module tree 
+(directory `/lib/modules/$(uname -r)`) and run depmod in order the dependencies to be satisfied automatically. You may also needed to run `modprobe bitflow` manually.
 
-In order to bitflow work properly, you need to set paths to (assuming instalatin in /bitflow):
+In order to bitflow work properly, you need to set paths to (assuming instalation in `/bitflow`):
 
 `export BITFLOW_INSTALL_DIRS=/bitflow\;/bitflow/flash\;/bitlow/camf`
 
 UltraGrid needs header files to be present in source directory as bitflow, so you just need to copy them. Libraries should be located somewhere UltraGrid can find them (eg. /usr/local/lib):
 
 `cp -r /bitflow/inc <path_with_ug_sources>/bitflow`
+
 `cp /bitflow/64b/lib/* /usr/local/lib`
 
 If all of above is done, you should be able to build and run UltraGrid with bitflow, bitflow support has to be enabled explicitly:
