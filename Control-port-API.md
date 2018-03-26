@@ -2,7 +2,7 @@
 ### Common
 <dl>
 <dt>--control-port</dt>
-<dd>Defines control port socket to be opened, if you append **:1** parameter (eg. --control-port 8000:1), it connects to previously opened socket as a client.</dd>
+<dd>Defines control port socket to be opened, if you append <b>:1</b> parameter (eg. --control-port 8000:1), it connects to previously opened socket as a client.</dd>
 </dl>
 
 ### UltraGrid
@@ -57,16 +57,7 @@ You can also add and remove hosts to reflector by commands:
 **Note:** In older UltraGrid versions, the delimiter between <host> and <tx_port> was a space instead of the colon.
 
 ### Stat lines
-
-`stats on`
-
-Toggles statistics on while
-
-`stats off`
-
-toggles them off.
-
-Default state is off.
+See [[below | Control port API#statistics-and-events]].
 
 ### SSRC reset
 
@@ -206,3 +197,13 @@ Format
 `stats FWD receivedBytes <num> receivedPackets <num> timestamp <millis_since_unix_epoch>[ portList <port_list>]`
 
 where `<port_list>` is a comma separated list of output ports in format `<host>:<port>`. E.g., *h1.example.org:5004,h2.example.com:8000*. If `<port_list>` is empty (no active output ports), the keyword *portList* is omitted from the line.
+
+#### Audio
+Format (receiver):
+
+`stats ARECV volrms <double> volpeak <double>`
+
+Reported volumes are of first channel and are in dBFS.
+
+### Events
+TODO
