@@ -201,7 +201,7 @@ where `<port_list>` is a comma separated list of output ports in format `<host>:
 #### Audio
 Format (receiver):
 
-`stats ARECV volrms <double> volpeak <double>`
+`stats ARECV volrms0 <dBFS> volpeak0 <dBFS> volrms1 <dBFS> volpeak1 <dBFS>`
 
 Reported volumes are of first channel and are in dBFS.
 
