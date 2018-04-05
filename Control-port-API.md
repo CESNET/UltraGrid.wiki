@@ -203,7 +203,7 @@ Format (receiver):
 
 `stats ARECV volrms0 <dBFS> volpeak0 <dBFS> volrms1 <dBFS> volpeak1 <dBFS>`
 
-Reported volumes are of first channel and are in dBFS.
+Reports values for first and second channel. If mono is received, the values of first channel is copied to second channel.
 
 ### Events
 TODO
