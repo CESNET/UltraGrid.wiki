@@ -1,5 +1,5 @@
 # One side behind NAT
-In this scenario, we assume host A to have public IP while host B has a private IP address. In easiest scenario, we create an UDP hole from inside and send to it from outside. We are assuming use of default ports (5004 for video, 5006 for audio).
+In this scenario, we assume host A to have public IP while host B has a private IP address. The idea behind this approach is that the computer behind NAT initializes the connection. In easiest scenario, we create an UDP hole from inside and send to it from outside. We are assuming use of default ports (5004 for video, 5006 for audio).
 
 ## Behind NAT
 If we act in a full-duplex way (both sender and receiver), you can use:
