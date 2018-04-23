@@ -1,28 +1,55 @@
 # One side behind NAT
-In this scenario, we assume host A to have public IP while host B has a private IP address. The idea behind this approach is that the computer behind NAT initializes the connection. In easiest scenario, we create an UDP hole from inside and send to it from outside. We are assuming use of default ports (5004 for video, 5006 for audio).
+In this scenario, we assume one host has a public IP while the other doesn't. Obviously we are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround.
+
+The idea behind the approach described below is that the computer behind NAT initializes the connection. It is analogous to TCP in a sense that the NAT keeps track of the "connection" state even for UDP. Client behind the NAT is required to send keepalive data to keep the UDP hole open the whole time (even if it acts as a receiver only).
+
+In easiest scenario, we create an UDP hole from inside and send to it from outside. We are assuming use of default ports (5004 for video, 5006 for audio). Assuming that **A** has public IP while **B** is behind NAT (doesn't have a public IP address).
+
+<pre>
+A ---------------- B NAT --- B
+^                     ^      ^
+|                     |       \
+A IP (pub)      NAT IP (pub)   B IP (private)
+</pre>
+
+
+Follows the setup of both machines.
 
 ## Behind NAT
 If we act in a full-duplex way (both sender and receiver), you can use:
 
-`B$ uv -t decklink -c JPEG -d gl A`
+`uv -t decklink -c JPEG -d gl A`
 
-Please note that both -t and -d are required, if you want to **receive only**, use something like:
+Please note that both -t and -d are required.
 
-`B$ uv -t testcard:32:32:10:UYVY -d gl A`
+If you want to **receive only**, use something like:
 
-to generate a "dummy" traffic. Furthermore, if you want to only **send**, specify ports explicitly:
+`uv -t testcard:32:32:10:UYVY -d gl A`
 
-`B$ uv -t decklink -c JPEG -P 5004:5004`
+to generate a dummy keepalive traffic (to keep the connection open).
+
+Furthermore, if you want to only **send**, you'll need specify ports explicitly:
+
+`uv -t decklink -c JPEG -P 5004:5004`
 
 This is because if UltraGrid acts as a sender only, it uses random source port. It is better to use a deterministic port (although not strictly required).
 
 ## Outside NAT
-First, you have to obtain address of the B's NAT and source port , eg. by:
+In easiest case you can run UltraGrid as usual (assuming you now B's NAT IP address):
 
-`A$ sudo jnettop -i eth0 -x 'udp port 5004'`
+`uv -t decklink -d gl NAT`
 
-There you should see address and src port (in jnettop the column right next to address) of the NAT (in ideal case src port should be the the same as at B, by default 5004).
+This works as long as you know the NAT address and NAT keeps port numbers unchanged. If not, you may obtain the address of the B's NAT and source port by runnig:
+
+`sudo jnettop -i eth0 -x 'udp port 5004'`
+
+There you should see address and src port (in jnettop the column right next to address) of the NAT.
 
 With this knowledge, you can send to B using the NAT address and port:
 
-`A$ uv -t decklink -P 5004:NAT_RX NAT_IP`
+`uv -t decklink -P 5004:NAT_RX NAT_IP`
+
+## Audio
+Audio setup is not described to details for simplicity but is analogous to video - we need *always* send data from inside the NAT (host B) to keep the UDP hole opened.
+
+If the NAT changes port numbers you will also need to obtain the audio source port used by NAT (can be done by jnettop - see above).
