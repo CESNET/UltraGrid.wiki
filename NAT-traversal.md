@@ -52,4 +52,12 @@ With this knowledge, you can send to B using the NAT address and port:
 ## Audio
 Audio setup is not described to details for simplicity but is analogous to video - we need *always* send data from inside the NAT (host B) to keep the UDP hole opened.
 
-If the NAT changes port numbers you will also need to obtain the audio source port used by NAT (can be done by jnettop - see above).
+If the NAT changes port numbers you will also need to obtain the audio source port used by NAT (can be done by jnettop - see above). Full commands may look like:
+
+`B$ uv -t decklink -s analog A`
+
+`A$ uv -t decklink -s alsa -P 5004:NAT_VID_RX:5006:NAT_AUD_RX NAT_IP`
+
+or simply (if NAT keeps port numbers):
+
+`A$ uv -t decklink -s alsa NAT_IP`
