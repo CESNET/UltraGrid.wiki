@@ -8,7 +8,7 @@ Prerequisites
 Windows
 -------
 
-For compilation under Windows, you will need to use **MinGW**. For more flawless progress we recommend **MinGW-w64** and preferably its 32-bit version. We will assume that you also use **MSys** (although not necessary). Also Windows implemetation of **pthreads** is needed (included in some builds, notably from rubenvb). Up-to-date version (or builds) are highly recommended and required for some features (DirectShow). Recommended and most tested build is [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/rubenvb/gcc-4.8-unstable/).
+For compilation under Windows, you will need to use **MinGW** or **MinGW-w64** (the latter one is recommended). Visual Studio or MSVC will not run out-of-box. Strongly recommended is the use of **MSYS2** environment (although not necessary). Windows implementation of **pthreads** is also needed. 
 
 ### Build environment
 
