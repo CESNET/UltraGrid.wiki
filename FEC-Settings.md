@@ -33,7 +33,7 @@ Where <k> is matrix width, <m> matrix height and <c> number of ones per column.
 
 `uv ... `**`-f LDGM`**
 
-In that case, static predefined values are used. Note that this way is useful only in some cases. It has 3/4 redundancy.
+In that case, static predefined values are used. Note that this way is useful only in some cases. It has 1/3 redundancy.
 
 #### Selecting encoding device
 
