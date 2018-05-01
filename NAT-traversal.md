@@ -16,7 +16,7 @@ A IP (pub)      NAT IP (pub)   B IP (private)
 Follows the setup of both machines.
 
 ## Behind NAT
-If we act in a full-duplex way (both sender and receiver), you can use:
+If we act in a **full-duplex** way (both sender and receiver), you can use simply:
 
 `uv -t decklink -c JPEG -d gl A`
 
@@ -28,16 +28,16 @@ If you want to **receive only**, use something like:
 
 to generate a dummy keepalive traffic (to keep the connection open).
 
-Furthermore, if you want to only **send**, you'll need specify ports explicitly:
-
-`uv -t decklink -c JPEG -P 5004:5004`
-
-This is because if UltraGrid acts as a sender only, it uses random source port. It is better to use a deterministic port (although not strictly required).
-
 ## Outside NAT
 In easiest case you can run UltraGrid as usual (assuming you now B's NAT IP address):
 
 `uv -t decklink -d gl NAT`
+
+This is sufficient if you send and receive, if outside UltraGrid is **sender** only, use:
+
+`uv -t decklink -c JPEG -P 5004:5004`
+
+This is because if UltraGrid acts as a sender only, it uses random source port which may confuse NAT.
 
 This works as long as you know the NAT address and NAT keeps port numbers unchanged. If not, you may obtain the address of the B's NAT and source port by runnig:
 
