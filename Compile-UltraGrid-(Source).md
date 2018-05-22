@@ -61,7 +61,7 @@ If applicable, requirements are in pkg-config compatible format.
 | RTSP              | glib-2.0 &gt;= 2.24.1 libcurl                      | libglib2.0-dev libcurl4-nss-dev                                                                         |
 | RTSP server       | live555                                            | liblivemedia-dev                                                                                        |
 | resize            | opencv                                             | libopencv-dev                                                                                           |
-| GL                | glew GLUT gl                                       | libglew-dev freeglut3-dev libgl1-mesa-dev                                                               |
+| GL                | glew GLUT gl                                       | libglew-dev freeglut3-dev libgl1-mesa-dev                                                               | mesa-libGL-devel freeglut-devel glew-devel |
 | swmix             | gl                                                 | libgl1-mesa-dev                                                                                         |
 | screen            | none (OSX) x11 (Linux)                             | libx11-dev                                                                                              |
 | RTDXT             | gl                                                 | libgl1-mesa-dev                                                                                         |
