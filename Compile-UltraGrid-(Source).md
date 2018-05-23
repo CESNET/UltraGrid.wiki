@@ -367,9 +367,9 @@ Additionally, you may want to add support for HEVC:
 
 #### NVENC
 
-Checkout this GIT: https://git.videolan.org/?p=ffmpeg/nv-codec-headers.git
+Clone this GIT: https://git.videolan.org/git/ffmpeg/nv-codec-headers.git
 
-Then:
+Then install it:
 
  `make`
 
