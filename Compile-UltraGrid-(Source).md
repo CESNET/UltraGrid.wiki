@@ -367,6 +367,15 @@ Additionally, you may want to add support for HEVC:
 
 #### NVENC
 
+Checkout this GIT: https://git.videolan.org/?p=ffmpeg/nv-codec-headers.git
+
+Then:
+
+ `make`
+
+ `make install`
+
+<!--
 **Note:** This applies only for Linux, Windows could require something else.
 
 -   Download NVENC SDK from here:
@@ -374,7 +383,7 @@ Additionally, you may want to add support for HEVC:
 <https://developer.nvidia.com/nvidia-video-codec-sdk>
 
 -   Extract the archive and put contents `nvidia_video_sdk_x.y.z/Samples/common/inc/[Nn][Vv]*` into system visible include directory (eg. /usr/local/include or directory in $CPATH env variable).
-
+-->
 
 -   Then enable support for NVENC in FFMPEG:
 
