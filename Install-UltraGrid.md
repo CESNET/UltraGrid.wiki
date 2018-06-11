@@ -115,17 +115,14 @@ If you want to get the most fresh version of UltraGrid you can install it with
 
 ## Windows binaries
 
+-   **nightly build** - <https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win64-devel.zip>
 -   version **1.4** - <https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4-win32.zip>
 -   version **1.3** - <https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-win32.zip>
--   **nightly build** - <https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win32.zip>
 
 ## macOS binaries
-
--   version **1.4** (31st Mar 2017) [UltraGrid-1.4.dmg](https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4.dmg)
-
--   version **1.3** (23rd Dec 2014) [UltraGrid-1.3-OSX.dmg](https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-OSX.dmg)
-
 -   **nightly build** - <https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-macos.dmg>
+-   version **1.4** (31st Mar 2017) [UltraGrid-1.4.dmg](https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4.dmg)
+-   version **1.3** (23rd Dec 2014) [UltraGrid-1.3-OSX.dmg](https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-OSX.dmg)
 
 Source
 ------
@@ -139,7 +136,6 @@ Source
 ### Older versions
 
 -   version **1.3** (released 23rd Dec 2014) ([ultragrid-1.3.tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.3.tar.gz))
-
 -   version **1.2** ([ultragrid-1.2.tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.2.tar.gz))
 
 ### GIT Repository (Most recent, but unstable - we provide only limited support)
