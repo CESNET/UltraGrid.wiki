@@ -75,7 +75,7 @@ Note that on sender, you are required to fill in less options.
 
 If you want to use **gl**, run this command
 
-`./uv -d gl `<sourceIP>
+`./uv -d gl <sourceIP>`
 
 Advanced sender/reciever settings
 -------------------------------------
@@ -108,7 +108,7 @@ In this setup, you will use two Ultragrid instances, one for transmission, secon
 
 `computer1$ ./bin/uv -d decklink:2:5 -r embedded 147.251.240.74 # display`
 
-Please notice the ports 5104 and 5106 are substitutes for the default ones, the syntax is <video_rx>:<video_tx><audio_rx>:<audio_tx>.
+Please notice the ports 5104 and 5106 are substitutes for the default ones, the syntax is <video_rx>:<video_tx>:<audio_rx>:<audio_tx>.
 
 Advanced Settings
 -----------------
