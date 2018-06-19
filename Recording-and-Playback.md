@@ -114,6 +114,6 @@ Recorded audio is stored in the same directory alongside the video files. It nee
 
 ` sox <source> -e signed -b 16 sound.wav`
 
-or you can use FFMPEG (eg. if the source is multimedia conatiner):
+or you can use FFMPEG (eg. if the source is a multimedia conatiner):
 
 `ffmpeg -i <source> -acodec pcm_s16le -ar 48000 -ac 2 sound.wav`
