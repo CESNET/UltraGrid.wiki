@@ -110,6 +110,10 @@ Now you should be able to play image sequence by executing:
 
 ### Converting audio for UltraGrid
 
-Recorded audio is stored in the same directory alongside the video files. It needs to be in special format, as well. However, you can convert it quite easily to UG format:
+Recorded audio is stored in the same directory alongside the video files. It needs to be in uncompressed PCM format (signed, little-endian). However, you can convert it quite easily to UG format:
 
 ` sox <source> -e signed -b 16 sound.wav`
+
+or you can use FFMPEG (eg. if the source is multimedia conatiner):
+
+`ffmpeg -i <source> -acodec pcm_s16le -ar 48000 -ac 2 sound.wav`
