@@ -77,7 +77,7 @@ If applicable, requirements are in pkg-config compatible format.
 | scale             | gl                                                 | libgl1-mesa-dev                                                                                         |
 | V4L2              | libv4l2 libv4lconvert                              | libv4l-dev                                                                                              |
 | libavcodec        | libavcodec libavutil                               | libavcodec-dev libavutil-dev                                                                            |
-| OpenSSL           | crypto                                             | libssl-dev                                                                                              |
+| OpenSSL           | crypto (OpenSSL)                                   | libssl-dev                                                                                              |
 | quicktime         | QuickTime Framework (preinstalled in OS X)         |                                                                                                         |                 | disabled by default, use AV Foundation if possible (can be enabled in 32-bit builds) |
 | avfoundation      | AV Foundation Kit Framework (preinstalled in OS X) |
 ||
