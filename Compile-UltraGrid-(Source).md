@@ -69,6 +69,7 @@ If applicable, requirements are in pkg-config compatible format.
 | JPEG              | libgpujpeg                                         | (submodule of UltraGrid, see below)|
 | CUDA DXT          | CUDA                                               | nvidia-cuda-toolkit                                                                                     |
 | JPEG to DXT       | CUDA libgpujpeg                                    | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories)                                   |
+| Comprimato J2K    | <a href="https://comprimato.com/products/comprimato-jpeg2000/">UltraJ2K</a> | | | use `--enable-cmpto-j2k` to enable, expects libs/headers in common path
 | SAGE              | SAGE libraries                                     |
 | Portaudio         | portaudio-2.0                                      | portaudio19-dev                                                                                         |
 | JACK transport    | jack                                               | libjack-jackd2-dev                                                                                      |
