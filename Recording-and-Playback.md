@@ -12,11 +12,11 @@ Such video, you can latter send to a remote location:
 
 **Note:** In older UltraGrid versions the parameters were called --export/--import.
 
-### Converting exported video
+## Converting exported video
 
 Also, you can process saved images, depending on its compression.
 
-#### YUV
+### YUV
 
 You can process uncompressed **YUV** frames like that:
 
@@ -26,7 +26,7 @@ You can process uncompressed **YUV** frames like that:
 
 (you can use also "for n in *yuv; do mv $n ${n/yuv/Y}; done" instead of parallel, however you are limited by maximal lenght of command-line arguments, which will however limit the amount of files that can be processed, then)
 
-#### H.264/HEVC
+### H.264/HEVC
 
 **H.264** or **HEVC** pictures can be simply concatenated by running:
 
@@ -48,7 +48,7 @@ In this example:
 -   we are adding the sound recorded by UltraGrid, it is reencoded from PCM to AAC, option "-strict -2" is there because AAC support in FFMPEG is considered experimental
 -   output frame rate is there just for sure, it can be omitted
 
-#### JPEG
+### JPEG
 
 And for **JPEG**, you may use:
 
@@ -64,9 +64,9 @@ or (transcoding to H.264, two pass, very high quality)
 
 `mencoder mf://*jpg -audiofile sound.wav -oac copy -ovc x264 -x264encopts pass=2:preset=veryslow:bitrate=20000:tff -o out.avi`
 
-### Converting video for UltraGrid
+## Converting for UltraGrid
 
-#### RGB
+### RGB
 
 **Note:** RGB uncompressed video will consume significant amount of storage and you will need to have hi-bandwidth storage (aka SSD) to play it back. If it is not the case, consider storing the record as JPEG.
 
@@ -88,7 +88,7 @@ Finally, create **video.info** (in same folder) with following content (change s
      interlacing 0
      count 1000
 
-#### MJPEG
+### MJPEG
 
 You can also create JPEG files instead to RGB to reduce required disk space. The process is even easier than in previous case - just convert the video into sequence of video images:
 
@@ -117,3 +117,35 @@ Recorded audio is stored in the same directory alongside the video files. It nee
 or you can use FFMPEG (eg. if the source is a multimedia conatiner):
 
 `ffmpeg -i <source> -acodec pcm_s16le -ar 48000 -ac 2 sound.wav`
+
+## Direct playback with V4L2 and ALSA (Linux only)
+You can also directly playback a multimedia file through **v4l2loopback** device. Just add a module (it may be needed to compile for you kernel first):
+
+`modprobe v4l2loopback`
+
+Then new device */dev/videoX* appears (further assuming that device index is 2). This device can be written eg. with:
+
+`ffmpeg -re -i video.mp4 -f v4l2 /dev/video2`
+
+For more advanced setups please refer <a href="https://gist.github.com/zburgermeiszter/42b651a11f17578d9787">here</a> and <a href="https://github.com/umlaeute/v4l2loopback/wiki/Gstreamer">here</a>.
+
+Then you should be able to grab from that V4L2 device in UltraGrid as usual:
+
+`uv -t v4l2:device=/dev/video2 <receiver>`
+
+### Audio
+Similarly you may also add audio with ALSA loopback device:
+
+`modprobe snd_aloop`
+
+Media playback:
+
+`ffmpeg -re -i video.mp4 -f v4l2 /dev/video2 -f alsa hw:CARD=Loopback,DEV=0`
+
+UltraGrid apture:
+
+`uv -t v4l2:device=/dev/video2 -f alsa:hw:CARD=Loopback,DEV=1 <receiver>`
+
+**Note:** Please notice different ALSA device indices.
+
+Of course audio can be played alone.
