@@ -57,7 +57,7 @@ If applicable, requirements are in pkg-config compatible format.
 | BitFlow           | BitFlow SDK                                        |
 | Bluefish444       | bluefish444 SDK                                    |
 | DELTACAST         | VideoMasterHD SDK                                  |
-| SDL               | sdl &gt;= 1.2.14                                   | libsdl1.2-dev                                                                                           | SDL-devel       |
+| SDL               | sdl2 &#124; sdl &gt;= 1.2.14                       | libsdl2-dev &#124; libsdl1.2-dev                                                                                           | SDL2-devel &#124; SDL-devel       |
 | RTSP              | glib-2.0 &gt;= 2.24.1 libcurl                      | libglib2.0-dev libcurl4-nss-dev                                                                         |
 | RTSP server       | live555                                            | liblivemedia-dev                                                                                        |
 | resize            | opencv                                             | libopencv-dev                                                                                           |
@@ -506,24 +506,6 @@ Enter the directory and compile SAGE library.
 ### Running
 
 To be able to use the SAGE display, you need to run from a directory, where is placed SAGE application configuration file. The configuration file must be named "`ultragrid.conf`".
-
-SDL Display
------------
-
-### Windows
-
-Download SDL, configure it and install:
-
-     cd SDL-1.2.X
-     ./configure --prefix=/mingw/i686-w64-mingw32
-     make
-     make install
-
-Then copy SDL.dll to UltraGrid dir (optional):
-
-`cp /mingw/i686-w64-mingw32/bin/SDL.dll bin`
-
-Then you can configure UltraGrid and you should have OpenGL display.
 
 Syphon
 ------
