@@ -50,13 +50,13 @@ Module requirements
 
 If applicable, requirements are in pkg-config compatible format.
 
-| Module            | Required libraries                                 | Ubuntu packages                                                                                         | Fedora packages | Notes                                                                                |
-|-------------------|----------------------------------------------------|---------------------------------------------------------------------------------------------------------|-----------------|--------------------------------------------------------------------------------------|
-| DVS               | DVS SDK                                            |
-| DeckLink          | DesktopVideo                                       | | | not needed for UltraGrid compilation
-| BitFlow           | BitFlow SDK                                        |
-| Bluefish444       | bluefish444 SDK                                    |
-| DELTACAST         | VideoMasterHD SDK                                  |
+| Module            | Required libraries                                 | Ubuntu packages                                                                                         | Fedora packages | Notes | Non-free&ast;
+|-------------------|----------------------------------------------------|---------------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------------------------------| ---- |
+| DVS               | DVS SDK                                            | | | | yes
+| DeckLink          | DesktopVideo                                       | | | DesktopVideo is not needed for UltraGrid compilation (only for drivers)
+| BitFlow           | BitFlow SDK                                        | | | | yes
+| Bluefish444       | bluefish444 SDK                                    | | | | yes
+| DELTACAST         | VideoMasterHD SDK                                  | | | | yes
 | SDL               | sdl2 &#124; sdl &gt;= 1.2.14                       | libsdl2-dev &#124; libsdl1.2-dev                                                                                           | SDL2-devel &#124; SDL-devel       |
 | RTSP              | glib-2.0 &gt;= 2.24.1 libcurl                      | libglib2.0-dev libcurl4-nss-dev                                                                         |
 | RTSP server       | live555                                            | liblivemedia-dev                                                                                        |
@@ -69,7 +69,7 @@ If applicable, requirements are in pkg-config compatible format.
 | JPEG              | libgpujpeg                                         | (submodule of UltraGrid, see below)|
 | CUDA DXT          | CUDA                                               | nvidia-cuda-toolkit                                                                                     |
 | JPEG to DXT       | CUDA libgpujpeg                                    | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories)                                   |
-| Comprimato J2K    | <a href="https://comprimato.com/products/comprimato-jpeg2000/">UltraJ2K</a> | | | use `--enable-cmpto-j2k` to enable, expects libs/headers in common path
+| Comprimato J2K    | <a href="https://comprimato.com/products/comprimato-jpeg2000/">UltraJ2K</a> | | | use `--enable-nonfree-build --enable-cmpto-j2k` to enable, expects libs/headers in common path | yes
 | SAGE              | SAGE libraries                                     |
 | Portaudio         | portaudio-2.0                                      | portaudio19-dev                                                                                         |
 | JACK transport    | jack                                               | libjack-jackd2-dev                                                                                      |
@@ -81,7 +81,8 @@ If applicable, requirements are in pkg-config compatible format.
 | OpenSSL           | crypto (OpenSSL)                                   | libssl-dev                                                                                              |
 | quicktime         | QuickTime Framework (preinstalled in OS X)         |                                                                                                         |                 | disabled by default, use AV Foundation if possible (can be enabled in 32-bit builds) |
 | avfoundation      | AV Foundation Kit Framework (preinstalled in OS X) |
-||
+
+&ast; For modules marked as a non-free you shall obtain SDK from vendor by yourself. You further need to build UltraGrid as unredistributable (see "Compiling UltraGrid").
 
 Modules
 =======
@@ -142,7 +143,9 @@ Then
 And set AJA_DIRECTORY to your NTV2SDK, eg.:
  `export AJA_DIRECTORY=/Users/toor/ntv2sdkmac_13.0.0.79b79`
 
-Then you should be able to configure and compile UltraGrid with AJA support.
+Then you should be able to configure and compile UltraGrid with AJA support:
+
+`./autogen.sh --enable-nonfree-build --enable-aja`
 
 BitFlow
 ------------
@@ -165,7 +168,7 @@ UltraGrid needs header files to be present in source directory as bitflow, so yo
 
 If all of above is done, you should be able to build and run UltraGrid with bitflow, bitflow support has to be enabled explicitly:
 
-`./autogen.sh --enable-bitflow && make`
+`./autogen.sh --enable-nonfree-build --enable-bitflow && make`
 
 `./bin/uv -t bitflow`
 
@@ -191,7 +194,7 @@ Then export path to the the SDK directory, eg.:
 
 `export BLUE_LATEST_SDK=$HOME/EpochLinuxDriver_V5_11_0_19`
 
-After that, UltraGrid configure script should report support for BlueFish cards.
+After that, UltraGrid configure script should report support for BlueFish cards (requires nonfree UG build).
 
 DELTACAST
 ---------
@@ -232,7 +235,7 @@ DELTACAST
 
 `export DELTACAST_DIRECTORY=$HOME/VideoMasterHD`
 
--   then, you can configure UltraGrid and it should add DELTACAST support automatically
+-   then, you can configure UltraGrid and DELTACAST support should be detected automatically (if nonfree build is enabled)
 
 ### OS X
 
@@ -288,7 +291,7 @@ You may wish to also run 'ldconfig'. Then you can configure UltraGrid as usual.
 
 `export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig`
 
-`export PKG_CONFIG=/opt/local/bin/pkg-config #assuming you have pkg-config from MacPots`
+`export PKG_CONFIG=/opt/local/bin/pkg-config #assuming you have pkg-config from MacPorts`
 
 #### Windows
 
@@ -523,17 +526,13 @@ Once all above is done, based on your preferences, run the configuration script:
 
 ` ./autogen.sh`
 
-Note: If you intend to use DVS (Centaurus) card, you have to use slightly modified command - ./autogen.sh --with-dvs=<path_to_DVS_SDK>, where the path is where you extracted the tarball (in step [installing Centaurus drivers](/Centaurus_Setup_(Linux))).
+**Note:** Some modules are non-free and require the build to be unredistributable. In that case, add option `--enable-nonfree-build`.
 
 Here you can check whether all the features you have selected were detected and are going to be included. If so, compile UltraGrid:
 
-` make`
+`make`
 
-If no error has occured, the compilation is complete and ultragrid is ready to run. If you do not have `zip` installed, the following error will occur. This is because of an attempt to install an extension and has no effect on ultragrid's overall installation.
-
-     Creating AccessGrid plugin: uvRecieverService.zip
-     make: zip: Command not found
-     make: *** [ag_plugin/uvRecieverService.zip] Error 127
+If no error has occured, the compilation is complete and ultragrid is ready to run.
 
 Application bundle (MacOS X)
 ============================
@@ -542,9 +541,15 @@ On Mac systems, we recommend to create UltraGrid application bundle. UltraGrid i
 
 `make bundle`
 
+You can also use
+
+`make bundle-nolib`
+
+Which doesn't include libraries in that bundle (in that case the bundle won't probably run on another Mac).
+
 This creates bundle uv.app. To run UltraGrid from bundle via command-line, use this command:
 
-`<path_to> /uv.app/Contents/MacOS/uv --params`
+`<path_to> /uv.app/Contents/MacOS/uv [params]`
 
 GUI
 ===
