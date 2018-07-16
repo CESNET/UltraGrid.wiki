@@ -8,7 +8,7 @@ Prerequisites
 Windows
 -------
 
-For compilation under Windows, you will need to use **MinGW** or **MinGW-w64** (the latter one is recommended). Visual Studio or MSVC will not run out-of-box. Strongly recommended is the use of **MSYS2** environment (although not necessary). Windows implementation of **pthreads** is also needed. 
+For compilation under Windows, you will need to use **MinGW** or **MinGW-w64** (the latter one is recommended). Visual Studio with MSVC will not run out-of-box. Strongly recommended is the use of **MSYS2** environment (although not necessary). Windows implementation of **pthreads** is also needed. 
 
 ### Build environment
 
@@ -34,7 +34,11 @@ In following sections, we assume that you install libraries into */mingw* or */m
 
 ### CUDA
 
-You will need to add path to your Visual Studio installation to your path: PATH=$PATH:/c/Program\\ Files\\ *x*86/Microsoft\\ Visual\\ Studio\\ 11.0/Common7/Tools:/c/Program\\ Files\\ *x*86/Microsoft\\ Visual\\ Studio\\ 11.0/Common7/IDE:/c/Program\\ Files\\ *x*86/Microsoft\\ Visual\\ Studio\\ 11.0/VC/bin Furthermore, you need to have nvcc (CUDA compiler) in your path (usually already so, if not, add it).
+You will need to add path to your Visual Studio installation to your path, eg. something like the following (VS 2012):
+
+`PATH=$PATH:/c/Program\\ Files\\ \(x86\)/Microsoft\\ Visual\\ Studio\\ 11.0/Common7/Tools:/c/Program\\ Files\\ \(x86\)/Microsoft\\ Visual\\ Studio\\ 11.0/Common7/IDE:/c/Program\\ Files\\ \(x86\)/Microsoft\\ Visual\\ Studio\\ 11.0/VC/bin`
+
+Furthermore, you need to have nvcc (CUDA compiler) in your path (usually already so, if not, add it).
 
 Builds from GIT
 ---------------
@@ -69,7 +73,7 @@ If applicable, requirements are in pkg-config compatible format.
 | JPEG              | libgpujpeg                                         | (submodule of UltraGrid, see below)|
 | CUDA DXT          | CUDA                                               | nvidia-cuda-toolkit                                                                                     |
 | JPEG to DXT       | CUDA libgpujpeg                                    | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories)                                   |
-| Comprimato J2K    | <a href="https://comprimato.com/products/comprimato-jpeg2000/">UltraJ2K</a> | | | use `--enable-nonfree-build --enable-cmpto-j2k` to enable, expects libs/headers in common path | yes
+| Comprimato J2K    | <a href="https://comprimato.com/products/comprimato-jpeg2000/">UltraJ2K</a> | | | use `--enable-cmpto-j2k` to enable, expects libs/headers in common path | yes
 | SAGE              | SAGE libraries                                     |
 | Portaudio         | portaudio-2.0                                      | portaudio19-dev                                                                                         |
 | JACK transport    | jack                                               | libjack-jackd2-dev                                                                                      |
@@ -82,7 +86,7 @@ If applicable, requirements are in pkg-config compatible format.
 | quicktime         | QuickTime Framework (preinstalled in OS X)         |                                                                                                         |                 | disabled by default, use AV Foundation if possible (can be enabled in 32-bit builds) |
 | avfoundation      | AV Foundation Kit Framework (preinstalled in OS X) |
 
-&ast; For modules marked as a non-free you shall obtain SDK from vendor by yourself. You further need to build UltraGrid as unredistributable (see "Compiling UltraGrid").
+&ast; For modules marked as a non-free you shall obtain SDK from vendor by yourself.ms
 
 Modules
 =======
@@ -145,7 +149,7 @@ And set AJA_DIRECTORY to your NTV2SDK, eg.:
 
 Then you should be able to configure and compile UltraGrid with AJA support:
 
-`./autogen.sh --enable-nonfree-build --enable-aja`
+`./autogen.sh --enable-aja`
 
 BitFlow
 ------------
@@ -168,7 +172,7 @@ UltraGrid needs header files to be present in source directory as bitflow, so yo
 
 If all of above is done, you should be able to build and run UltraGrid with bitflow, bitflow support has to be enabled explicitly:
 
-`./autogen.sh --enable-nonfree-build --enable-bitflow && make`
+`./autogen.sh --enable-bitflow && make`
 
 `./bin/uv -t bitflow`
 
@@ -194,7 +198,7 @@ Then export path to the the SDK directory, eg.:
 
 `export BLUE_LATEST_SDK=$HOME/EpochLinuxDriver_V5_11_0_19`
 
-After that, UltraGrid configure script should report support for BlueFish cards (requires nonfree UG build).
+After that, UltraGrid configure script should report support for BlueFish cards.
 
 DELTACAST
 ---------
@@ -235,7 +239,7 @@ DELTACAST
 
 `export DELTACAST_DIRECTORY=$HOME/VideoMasterHD`
 
--   then, you can configure UltraGrid and DELTACAST support should be detected automatically (if nonfree build is enabled)
+-   then, you can configure UltraGrid and DELTACAST support should be detected automatically
 
 ### OS X
 
@@ -299,7 +303,7 @@ Open a gpujpeg project (inside UltraGrid source tree) in Visual Studio and build
 
 ### Configuring UltraGrid
 
-UltraGrid configuration script expects that CUDA Toolkit installation is located in /usr/local/cuda (default). If so, no other action is required. If it is located in other place, you can pass its directory to UltraGrid configuration script with _--with-cuda=<dir>_ parameter Eg.:
+UltraGrid configuration script expects that CUDA Toolkit installation is located in /usr/local/cuda (default). If so, no other action is required. If it is located in other place, you can pass its directory to UltraGrid configuration script with _--with-cuda=&lt;dir&gt;_ parameter. Eg.:
 
 `./autogen.sh --with-cuda=/opt/cuda/`
 
@@ -525,8 +529,6 @@ Once all above is done, based on your preferences, run the configuration script:
 ` cd ultragrid`
 
 ` ./autogen.sh`
-
-**Note:** Some modules are non-free and require the build to be unredistributable. In that case, add option `--enable-nonfree-build`.
 
 Here you can check whether all the features you have selected were detected and are going to be included. If so, compile UltraGrid:
 
