@@ -115,7 +115,8 @@ If you want to get the most fresh version of UltraGrid you can install it with
 
 ## Windows binaries
 
--   **nightly build** - <https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win64-devel.zip>
+-   **nightly build** - <https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win64-master.zip>
+-   **nightly build** (non-free version) - <https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win64-devel-nonfree.zip> (may contain additional non-free components)
 -   version **1.4** - <https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4-win32.zip>
 -   version **1.3** - <https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-win32.zip>
 
