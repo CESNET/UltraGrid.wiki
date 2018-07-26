@@ -446,13 +446,30 @@ Please note that PortAudio v19 is needed, some Linux distributions still stick w
 Download PortAudio, configure it and install:
 
      cd portaudio
-      # you may also use wasapi, which is, however, much less tested
+     # you may also use wasapi, which is, however, much less tested
      ./configure --prefix=/usr/local --enable-shared --disable-static --with-winapi=wmme 
      make && make install
 
 Then you can configure and compile UltraGrid as usual. Finally, copy PortAudio dll into location where resides UG binary:
 
 `cp /usr/local/bin/libportaudio-2.dll bin`
+
+#### WASAPI
+
+You may need to patch file **src/hostapi/wasapi/pa_win_wasapi.c** (as for version current stable version pa_stable_v190600_20161030):
+
+    58d57
+    < #if defined(_MSC_VER) && (_MSC_VER >= 1400)
+    65c64
+    < 	#include <functiondiscoverykeys.h>
+    ---
+    > 	//#include <functiondiscoverykeys.h>
+    68d66
+    < #endif
+    72a71,73
+    > #include <setupapi.h>
+    > #include <initguid.h>
+    > #include <Functiondiscoverykeys_devpkey.h>
 
 ### Configure UltraGrid
 
