@@ -456,7 +456,7 @@ Then you can configure and compile UltraGrid as usual. Finally, copy PortAudio d
 
 #### WASAPI
 
-You may need to patch file **src/hostapi/wasapi/pa_win_wasapi.c** (as for version current stable version pa_stable_v190600_20161030):
+You may need to patch file **src/hostapi/wasapi/pa_win_wasapi.c** if build with MinGW (as for version current stable version pa_stable_v190600_20161030):
 
     58d57
     < #if defined(_MSC_VER) && (_MSC_VER >= 1400)
