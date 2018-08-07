@@ -125,7 +125,7 @@ You should now be able to establish a basic non-HD connection. For Audio, HD, 4K
 - [[IPv6]]
 - [[Recording and Playback]]
 - [[Reflector settings]]
-- [[RTSP Server]]
+- [[RTSP Server, SDP]]
 - [[SAGE Settings]]
 - [[Screen Capture]]
 - [[Stereoscopic 3D Video Settings]]
