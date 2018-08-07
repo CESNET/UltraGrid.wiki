@@ -17,12 +17,6 @@ where **3** is multiplying factor, so video streams goes three-times.
 
 There are more possibilities to control properties of LDGM:
 
--   the most straightforward one is to provide it with expected maximal loss in percent:
-
-`uv ... `**`-f LDGM:<max_loss>%`**
-
-<max_loss> is maximal expected loss. UltraGrid will try to select appropriate LDGM configuration with respect to your predefined loss. You can look at messages to see how successful the lookup has been.
-
 -   If you are aware of LDGM scheme, you can set its properties directly. The syntax is:
 
 `uv ... `**`-f LDGM:<k>:<m>:<c>`**
