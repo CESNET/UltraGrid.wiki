@@ -23,6 +23,14 @@ There are more possibilities to control properties of LDGM:
 
 Where <k> is matrix width, <m> matrix height and <c> number of ones per column.
 
+Basically, *k* specifies matrix width, *m* number of redundant lines (thus k/m specifies redundancy). *c* shall be some small value, usually something about 5 will be ok, while a good value for *k* is in order of hundreds or few tousands (lets say up to 2000).
+
+-   You can use also following syntax:
+
+`uv ... `**`-f LDGM:<p>%`**
+
+In that case UltraGrid tries to cover losses up to *&lt;p&gt;* percent. Please note that this doesn't guarantee you that it will cover that percent loss - there are specified few good presets for FullHD formats (uncompressed or JPEG) that will be chosen from. If the stream is eg. H.264 it won't give good results (and for H.264/H.265 is better to use a Reed-Solomon scheme).
+
 -   Last possibility is not to specify anything:
 
 `uv ... `**`-f LDGM`**
