@@ -545,9 +545,8 @@ Compiling UltraGrid
 
 Once all above is done, based on your preferences, run the configuration script:
 
-` cd ultragrid`
-
-` ./autogen.sh`
+    cd ultragrid
+    ./autogen.sh
 
 Here you can check whether all the features you have selected were detected and are going to be included. If so, compile UltraGrid:
 
@@ -578,8 +577,17 @@ GUI
 QT
 --
 
-Sources for QT GUI are stored in directory **gui/QT**. To build it, simply use following commands:
+Sources for QT GUI are stored in directory **gui/QT**. To use it, compile UG with GUI support:
 
-`gui/QT$ qmake-qt4`
+`./autogen.sh --enable-qt`
 
-`gui/QT$ make`
+and then:
+
+`make gui/QT/uv-qt`
+
+The GUI itself can be built also alone which is, however, not recommended (preview will be disabled):
+
+    gui/QT$ qmake
+    gui/QT$ make
+
+When started, the GUI tries to find UltraGrid (uv) executable in system path or application bundle (macOS). Custom location can be provided with `--with-uv` parameter.
