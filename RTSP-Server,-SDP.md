@@ -16,3 +16,20 @@ If you omit audio/video compression, some suitable will be chosen.
 In this case, default compression will be chosen (can be changed similarly to RTSP, eg. also A-law or OPUS for audio). SDP file **ug.sdp** will be created which can then be played by the receiver given on command-line. Alternatively, the receiver can use (play) the URL provided by sender on terminal, eg.:
 
 `mplayer http://93.184.216.34:8080/ug.sdp`
+
+## Supported formats
+### Audio
+- 1 channel PCMA/PCMU 8000 Hz (G.711) - `--audio-codec u-law:sample-rate=8000`
+- 1 channel PCMA/PCMU or OPUS 48000 Hz
+- 2 channel PCMA/PCMU 48000 Hz (`--audio-codec u-law --audio-capture-format channels=2`)
+
+
+not working:
+- OPUS with 2 or more channels
+
+may be working:
+- 1 channel OPUS with supported sampling rates (8, 12, 16, 24 and 48 kHz)
+- multi-channel PCMA/PCMU with various sample rates
+
+### Video
+Only H.264 is currently supported. For best compatibility it is recommended to turn of Intra Frame Refresh and possibly reduce the bitrate.
