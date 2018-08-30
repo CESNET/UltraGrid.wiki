@@ -12,5 +12,4 @@ Table of Contents
 * [[Running UltraGrid]]
   * [[Use Cases]]
 * [[UltraGrid FAQ]]
-  * [[Tweaking UltraGrid Performance]]
 * [[Authors and Publications| Authors-and-Publications]]
