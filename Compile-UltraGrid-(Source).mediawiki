@@ -607,8 +607,10 @@ Here you can check whether all the features you have selected were detected and 
 
 If no error has occured, the compilation is complete and ultragrid is ready to run.
 
-= Application bundle (MacOS X) =
+= Bundling (macOS, Win) =
+Distributions in macOS and Windows usually includes adding (non-standard) libraries into a bundle (macOS) or a running directory (Windows). Without that, resulting executable may not be portable because of missing dependencies.
 
+== macOS ==
 On Mac systems, we recommend to create UltraGrid application bundle. UltraGrid itself doesn’t require this, but some drivers (SDL) do. To create a bundle, type
  make bundle
 
@@ -616,11 +618,24 @@ You can also use
  make bundle-nolib
 which doesn’t include libraries in that bundle (in that case the bundle won’t probably run on another Mac).
 
+'''Note:''' target ''bundle'' command requires '''dylibbundler''' to be installed, ''bundle-nolib'' doesn't.
+
 This creates bundle uv.app. To run UltraGrid from bundle via command-line, use this command:
 
 <code>
 <path_to>/uv.app/Contents/MacOS/uv [params]
 </code>
+
+=== GUI ===
+If you build UltraGrid with GUI, you can use Makefile target ''gui-bundle'' (UltraGrid needs to be configured to compile the GUI, see [[Compile UltraGrid (Source)#QT]]), which creates an application bundle ''gui/QT/uv-qt.app''. Because this is a normal GUI app, it can be executed normally by clicking in Finder (if moved to Applications).
+
+Furthermore, there exists also a target ''osx-gui-dmg'' that creates from the GUI bundle a DMG file.
+
+== Windows ==
+For Windows there exists a script ''get_dll_depends.sh'' inside source tree that generates dependencies of a executable and prints them on commandline. Please note that it is tailored to MSYS2 environment - it is a BASH script expecting ''objdump'' to be present and uses MSYS/cygwin paths. Intended use is something like:
+ for n in `./get_dll_depends.sh "<dir>/uv"`; do
+    cp "$n" <dir>
+ done
 
 = GUI =
 == QT ==
