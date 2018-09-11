@@ -1,8 +1,6 @@
 💡 '''Tip:''' There is a nice [[tutorial | https://community.jisc.ac.uk/system/files/15551/Ultragrid%20%E2%80%93%20How%20to%20use.pdf]] for UltraGrid by Janet that can be used as a good starting point.
 
-__TOC__
-
-Ultragrid is a command line application, run either via command '''uv''' (if you installed it) or manually from the folder &lt;Your-Ultragrid-Folder&gt;/ultragrid/ultragrid/bin.
+Ultragrid is a command line application, run either via command '''uv''' (if you installed it) or manually from the folder &lt;Your-Ultragrid-Folder&gt;/bin.
 
  ./uv
 
@@ -12,11 +10,11 @@ On Mac OS X, you can also run UltraGrid from the application bundle. Bundle crea
 
 where '''&lt;path_to&gt;''' may be '.' (a dot) only or any absolute/relative path to the bundle.
 
+== Basics ==
 Any specific sender-receiver connection can be established by appending parameters to the ./uv command.
 
 To establish a connection between two remote machines you need to run a 'Sender' and a 'Receiver' Ultragrid on the respective machines.
 
-== Basics ==
 Help for print help dialogue
 
  ./uv --help 
@@ -29,7 +27,7 @@ Help for displaying and then e.g., '''uv -d gl:help''' for particular parameters
 
  ./uv -d help
 
-Help for compression and then e.g., '''uv -c libavcodec:help'''
+Help for [[Compression Settings | compression]] and then e.g., '''uv -c libavcodec:help'''
 
  ./uv -c help
 
@@ -42,8 +40,8 @@ or
  ./uv -r help (playback)
 
 You may also care about:
-* traffic shaping '''-l'''
-* FEC '''-f'''
+* [[Traffic shaping | traffic shaping]] '''-l'''
+* [[FEC Settings | FEC]] '''-f'''
 * jumbo frames '''-m'''
 * port usage '''-P'''
 
