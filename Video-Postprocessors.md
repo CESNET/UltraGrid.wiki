@@ -1,6 +1,6 @@
 Video postprocessors can modify incoming video in several ways. Example usage is following:
 
-`uv -p `<postprocessor>` -d gl`
+`uv -p <postprocessor> -d gl`
 
 Eg.
 
@@ -30,8 +30,8 @@ text
 
 **Note:** This module is currently experimental. Requires MagickWand. You can add text to received video using **text** video postprocess filter. Usage is simply:
 
-`uv -d gl -p text:`<your_text>` `<sender_address>
+`uv -d gl -p text:<your_text> <sender_address>`
 
 If your text contains spaces, you can enclose entire argument with apostrophes:
 
-`uv -d gl -p "text:Your text with spaces" `<sender_address>
+`uv -d gl -p "text:Your text with spaces" <sender_address>`
