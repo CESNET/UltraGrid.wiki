@@ -67,6 +67,12 @@ Other options used when playing received audio are:
 * '''–audio-channel-map''' - can remap audio channels, mix/split them etc. For more info issue ‘uv –audio-channel-map help’
 * '''–audio-scale''' - scale audio signal, either by a constant value or adaptively, pleas see ‘uv –audio-scale help’ for details
 
+= Codecs =
+UltraGrid sends uncompressed PCM by default. If this is not desired, another codec can be specified with <code>--audio-codec</code> parameter:
+ uv -s testcard --audio-codec OPUS ug.example.com
+
+You can get list of available codecs with <code>uv --audio-codec help</code>. This parameter has also additional options like changing sample rate of the audio.
+
 = Other examples =
 * send and receive only audio, use Portaudio sound device nr. 3 for both input and output (you can list available devices with <code>-r/-s help</code> paramaters);
  uv -r portaudio:3 -s portaudio:3 <dest_addr>
