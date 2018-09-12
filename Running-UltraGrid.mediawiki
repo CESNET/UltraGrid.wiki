@@ -10,7 +10,7 @@ On Mac OS X, you can also run UltraGrid from the application bundle. Bundle crea
 
 where '''&lt;path_to&gt;''' may be '.' (a dot) only or any absolute/relative path to the bundle.
 
-== Basics ==
+= Basics =
 Any specific sender-receiver connection can be established by appending parameters to the ./uv command.
 
 To establish a connection between two remote machines you need to run a 'Sender' and a 'Receiver' Ultragrid on the respective machines.
@@ -45,8 +45,8 @@ You may also care about:
 * jumbo frames '''-m'''
 * port usage '''-P'''
 
-== Sending/receiving ==
-=== Sender settings ===
+= Sending/receiving =
+== Sender settings ==
 
 A command to start the sender version of ultragrid should look something like this:
 
@@ -64,7 +64,7 @@ To get a list of devices. After choosing a device, you can obtain further device
 
 You can now fill the rest of the information according to the list received. Note that different cards require different numbers of parameters.
 
-=== Reciever settings ===
+== Reciever settings ==
 
 You can now apply almost the same procedure to set the receiver, the difference is that you use '''-d''' ('''D'''isplay) parameter instead of '''-t''' e.g.:
 
@@ -76,8 +76,8 @@ If you want to use ''gl'', run this command
 
  ./uv -d gl <sourceIP>
 
-== Advanced sender/reciever settings ==
-=== Duplex ===
+= Advanced sender/reciever settings =
+== Duplex ==
 
 It is also possible to use one machine for both sending and receiving via UltraGrid. This is viable either for synchronous communication (Videoconferencing...) or testing purposes (Later).
 
@@ -97,7 +97,7 @@ This is done simply by inserting the testing machine IP in place of the remote I
 
  ./uv -d gl -t somecard:0:4:RGB <this_machine_IP>
 
-=== Bidirectional simplex ===
+== Bidirectional simplex ==
 
 In this setup, you will use two Ultragrid instances, one for transmission, second for receiving. You can start UltraGrid simply by entering devices' individual configurations. The thing that needs to be kept in mind is that you have to specify explicitly ports at least for one instance. By default, UltraGrid uses RTP port 5006 for audio and 5004 for video. Thus, the pair of ''source'' ports of the transmitter need to be changed (otherwise, you will need to change TX ports also on the remote machine), eg. to:
 
@@ -106,7 +106,7 @@ In this setup, you will use two Ultragrid instances, one for transmission, secon
 
 Please notice the ports 5104 and 5106 are substitutes for the default ones, the syntax is &lt;video_rx&gt;:&lt;video_tx&gt;:&lt;audio_rx&gt;:&lt;audio_tx&gt;.
 
-== Advanced Settings ==
+= Advanced Settings =
 
 You should now be able to establish a basic non-HD connection. For Audio, HD, 4K, Stereoscopic 3D and other features, please consult the corresponding sections:
 * [[4K Video Settings]]
