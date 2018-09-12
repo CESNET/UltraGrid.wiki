@@ -87,7 +87,7 @@ FFMPEG
 
 Latest snapshot of [ffmpeg](http://ffmpeg.org/releases/ffmpeg-snapshot.tar.bz2) is highly recommended. Before installing on system it is required to add RTMP and codec library dependences.
 
-There are two ffmpeg **SOURCE** input parameter cases for UltraGrid stream:
+There are three ffmpeg **SOURCE** input parameter cases for UltraGrid stream:
 
 ### RTSP source
 
@@ -95,7 +95,16 @@ RTSP uri:
 
 ` rtsp://<ultragrid_ip>:8554/ultragrid`
 
+### SDP/HTTP source
+**Note:** Requires current UltraGrid.
+
+SDP uri:
+
+`http://<ultragrid_ip>:8554/ug.sdp`
+
 ### SDP source
+
+Manual setup.
 
 SDP file:
 
@@ -154,12 +163,12 @@ HTML
        <h1>UltraGrid live web streaming with Nginx - Live stream</h1>
         <div class="flowplayer play-button fixed-controls">
          <video preload="none">
-         <source type="application/vnd.apple.mpegurl" src="http://<ffmpeg_with_nginx_server_IP>/media_server/stream.m3u8">`
-         <source type="video/flash" src="stream_low">`
-         </video>
-        </div>
-       </body>
-      </html>
+         <source type="application/vnd.apple.mpegurl" src="http://<ffmpeg_with_nginx_server_IP>/media_server/stream.m3u8">
+         <source type="video/flash" src="stream_low">
+         </video>
+        </div>
+     </body>
+    </html>
 
 Streaming
 =========
@@ -169,13 +178,14 @@ UltraGrid
 
 Start UltraGrid process with audio and video compression supported for standard RTP transmission:
 
-`uv -t <your_video_source> -c libavcodec:codec=H.264:subsampling=420 -s <your_audio_source> --audio-codec u-law --rtsp-server -P <port> <dest.IP>
+`uv -t <your_video_source> -c libavcodec:codec=H.264:subsampling=420 -s <your_audio_source> --audio-codec u-law --protocol rtsp|sdp -P <port> <dest.IP>`
 
 Notes:
 
 1.  To use ffmpeg with SDP source it is required to specify the destination port and IP to transmit to.
 2.  If RTSP protocol is used as input, then destination port ant IP are not required.
 3.  It is important to use a 420 subsampling in order to achieve maximum device compatibility when decoding video.
+4.  SDP protocol and *--protocol* keyword are available in newer UG, use *--audio-protocol* and *--video-protocol* in earlier versions.
 
 FFMPEG
 ------
