@@ -32,13 +32,20 @@ You will need to add path to your Visual Studio installation to your path, eg. s
 
 Furthermore, you need to have nvcc (CUDA compiler) in your path (usually already so, if not, add it).
 
-== Builds from GIT ==
+== macOS ==
 
-Sources in our GIT tree do not have the '''configure''' script, therefore it must be generated first. For doing this, you will need to run autogen.sh script, which generates and runs one for you. For successful script run, you will need autoconf, automake, libtool and pkg-config. Feel free to install it from your platform-specific distribution channel, eg. distro repository (Linux), MacPorts (OS X, preferable source) or Windows (described above):
+On macOS you need to have Xcode with command line tools (need to be installed separately). Highly recommended is also to install MacPorts.
 
- sudo port install autoconf automake pkgconfig libtool # OS X
-or
- sudo apt-get install autoconf automake pkg-config libtool # Ubuntu, Debian
+If you compile from GIT, that doesn't the '''configure''' script, you need additional dependencies (can be installed via MacPorts):
+ sudo port install autoconf automake pkgconfig libtool
+
+== Linux ==
+For Linux build you generally need working build environment, eg. for Debian/Ubuntu:
+ sudo apt install build-essential
+To be able to build from GIT (that doesn't have generated configure script), you also need:
+ sudo apt install autoconf automake pkg-config libtool # Ubuntu, Debian
+and of course if you are cloning from GIT:
+ sudo apt install git
 
 == Module requirements ==
 
