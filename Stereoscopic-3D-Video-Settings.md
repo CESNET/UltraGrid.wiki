@@ -1,9 +1,27 @@
-Stereoscopic 3D
----------------
+There are multiple options to capture/display **stereoscopic 3D**. Most straightforward is to use separate SDI for both left and right eye. Another possibility is to use both eyes packed in HDMI (see [here](http://www.keydigital.com/KnowledgeCenter_3DFeaturesHDMI1.4_wp.html)), which can be sometimes transmitted also 3D agnostic (eg. side-by-side packing). 
+
+UltraGrid supports multiple modes and there are two options to capture (provided that you have separate cables) - using single or multiple cards. Of course those can be combined - eg. captured with DeckLink 4K and displayed with two cards.
+
+## Using single card
+This expects a card that is aware of 3D and has either multiple inputs (SDI) or properly packed stereoscopic HDMI. Currently supported cards are **DeckLinks** only. Usage:
+
+```
+uv -t decklink:3D <receiver>
+uv -d decklink:3D <sender>
+```
+
+If using HDMI output, also packing can be specified:
+
+```
+uv -d decklink:3D:HDMI3DPacking=SideBySideHalfLineByLine
+uv -d decklink:fullhelp # to see full list of packings
+```
+
+## Using multiple cards
 
 ### Sending
 
--   sending stereoscopic 3D, Linsys Quad q/i
+-   sending stereoscopic 3D, Linsys Quad q/i (no longer supported, older releases only)
 
 `uv -t quad:0,1:10 <receiverIP> -m 8500`
 
@@ -38,3 +56,6 @@ eg.
 -   interlaced scanline video using GL (scaling is not currently supported). SDL (or another device) should be analogous:
 
 `uv -d gl -M 3D -p 3d-interlaced`
+
+### Aggregate
+If you have multiple (different card), you can consider using a capture and display **aggeregate**.
