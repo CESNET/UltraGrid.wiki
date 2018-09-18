@@ -128,7 +128,7 @@ In following setup, sender must capture v210 codec, display must be able to disp
 
 <code>uv -d decklink --param</code><b><code>lavd-use-10bit</code></b>
 
-=== Other HW acceleration ===
+=== Other HW accelerations ===
 '''VAAPI/VDPAU''' accelerated ''decoding'' (if supported) can be toggled with following command:
 
 <code>uv -d decklink --param</code><b><code>use-hw-accel</code></b>
