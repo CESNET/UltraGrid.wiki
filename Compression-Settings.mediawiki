@@ -128,7 +128,7 @@ In following setup, sender must capture v210 codec, display must be able to disp
 
 <code>uv -d decklink --param</code><b><code>lavd-use-10bit</code></b>
 
-=== Other HW accelerations ===
+=== HW accelerations ===
 '''VAAPI/VDPAU''' accelerated ''decoding'' (if supported) can be toggled with following command:
 
 <code>uv -d decklink --param</code><b><code>use-hw-accel</code></b>
@@ -137,9 +137,9 @@ HW accelerated ''encoding'' is toggled by sellecting appropriate encoder, eg. ''
 
 === Other compressions ===
 
-<code>uv -t deltacast -c libavcodec <address> # use default libavcodec codec (currently MJPEG)</code>
-
-<code>uv -t deltacast -c libavcodec:codec=MJPEG <address> # use MJPEG codec instead</code>
+ uv -t deltacast -c libavcodec <address> # use default libavcodec codec (currently MJPEG)
+ uv -t deltacast -c libavcodec:codec=MJPEG <address> # use MJPEG codec instead
+ uv -t deltacast -c libavcodec:help <address>        # prints available codecs/encoders (and decoders)
 
 = Audio compression settings =
 
