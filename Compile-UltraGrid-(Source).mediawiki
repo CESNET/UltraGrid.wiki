@@ -656,3 +656,19 @@ The GUI itself can be built also alone which is, however, not recommended (previ
  gui/QT$ make
 
 When started, the GUI tries to find UltraGrid (uv) executable in system path or application bundle (macOS). Custom location can be provided with ''--with-uv'' parameter.
+
+=== Building QT (macOS) ===
+Refer to:
+* [https://doc.qt.io/qt-5.11/osx-deployment.html QT deployment]
+* [https://wohlsoft.ru/pgewiki/Building_static_Qt_5 Building static QT]
+
+Although you are able to use QT from MacPorts, those are dynamic libraries which impose problems when deploying ('''UltraGrid''' Makefile with '''dylibbundler''' doesn't handle that) and must be solved manually. Therefore it is recommended to use static QT, which need to be however compiled from source (see the second referred link above):
+ wget https://download.qt.io/archive/qt/5.11/5.11.2/single/qt-everywhere-src-5.11.2.tar.xz # or use a newer version
+ tar xJf qt-everywhere-src-5.11.2.tar.xz
+ cd qt-everywhere-src-5.11.2
+ ./configure -static -release -nomake examples -opensource -confirm-license -opengl
+ make -j 6
+ sudo make install
+
+Sometimes some libraries are missing from the build flags and need to be added manually, eg. (before UltraGrid configure):
+ LIBS='-lqtpcre2'
