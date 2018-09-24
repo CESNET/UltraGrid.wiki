@@ -26,7 +26,7 @@ The resulting command can be
 
 * cuda_dxt, AV Foundation (macOS)
 
-<code>uv -t AV Foundation -c cuda_dxt 192.0.43.10</code>
+<code>uv -t avroundation -c cuda_dxt 192.0.43.10</code>
 
 * receiver (any platform/GPU)
 
@@ -74,7 +74,7 @@ Usage:
 
 <code>uv -t deltacast -c libavcodec:codec=H.264:subsampling=420 <address> # use subsampling 420 (default: 422 for interlaced, 420 for progressive)</code>
 
-Using '''NVENC''' compression (NVIDIA only):
+Using '''NVENC''' encoding (NVIDIA only):
 
 <code>uv -t deltacast -c</code><b><code>libavcodec:encoder=h264_nvenc</code></b><code><address></code>
 
@@ -129,11 +129,20 @@ In following setup, sender must capture v210 codec, display must be able to disp
 <code>uv -d decklink --param</code><b><code>lavd-use-10bit</code></b>
 
 === HW accelerations ===
+==== Linux ====
 '''VAAPI/VDPAU''' accelerated ''decoding'' (if supported) can be toggled with following command:
 
 <code>uv -d decklink --param</code><b><code>use-hw-accel</code></b>
 
-HW accelerated ''encoding'' is toggled by sellecting appropriate encoder, eg. '''hevc_vaapi''' or '''hevc_nvenc'''.
+'''CUVID''' ''decoder'' is described above.
+
+HW accelerated ''encoding'' is toggled by sellecting appropriate encoder, eg. '''hevc_vaapi''' or '''hevc_nvenc''':
+ uv -t testcard -c libavcodec:encoder=hevc_vaapi <receiver>
+
+==== macOS ====
+In macOS, you can use:
+# '''videotoolbox''' encoder: <code>uv -c libavcodec:encoder=h264_videotoolbox</code> (or ''hevc_videotoolbox'')
+# for NVIDIA cards - '''NVENC''' ''encoder'', '''CUVID''' ''decoder'' (similar to Linux, described above)
 
 === Other compressions ===
 
