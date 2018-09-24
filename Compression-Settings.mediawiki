@@ -161,11 +161,11 @@ Windows offers number of possible HW-accelerated encoders and decoders which may
  uv -c libavcodec:help
 
 No FFMPEG hw acceleration is specifically implemented for Windows, however, standalone HW-accelerated encoders/decoders may work as with other platforms, eg.:
-* NVENC, CUVID
-* Quick Sync
-* AMF (?)
+* '''NVENC''', '''CUVID'''
+* '''Intel Quick Sync''' - currently (2018-09-24) only 4:2:0 subsampling works (both decoding and encoding)
+* '''AMF''' (?)
 
-Remember that to enable HW-accelerated '''decoding''' you need to provide name of the encoder with a parameter <code>--param force-lavd-decoder=<name></code>.
+Remember that to enable HW-accelerated '''decoding''' you need to provide name of the decoder with a parameter <code>--param force-lavd-decoder=<name></code>.
 
 = Audio compression settings =
 
