@@ -60,7 +60,9 @@ You do not need any special settings on the receiver. Of course, also receiver n
 
 Please note that JPEG compression is quite sensitive to transmission errors (eg. lost packets), so if you use a lossy network, you may want to use some of [[Running-UltraGrid#Forward-Error-Checking|FEC schemes]].
 
-== H.264/HEVC and other libavcodec compression ==
+== Libavcodec compressions ==
+
+'''FFMPEG''' provides a huge collection of codecs for use. Some of them (but not all) may be used with UltraGrid.
 
 H.264/HEVC compression is provided via '''libavcodec''' (both Libav or FFPEG supported). Some other lavc codecs are supported as well.
 
@@ -128,13 +130,23 @@ In following setup, sender must capture v210 codec, display must be able to disp
 
 <code>uv -d decklink --param</code><b><code>lavd-use-10bit</code></b>
 
+=== Other compressions ===
+Besides H.264/HEVC, UltraGrid supports also few other codecs that may be used, eg.:
+* '''MJPEG'''
+* '''VP8/VP9'''
+* '''J2K''' - FFMPEG's implementation of J2K is however very slow
+
+ uv -t deltacast -c libavcodec <address> # use default libavcodec codec (currently MJPEG)
+ uv -t deltacast -c libavcodec:codec=MJPEG <address> # use MJPEG codec explicitly
+ uv -t deltacast -c libavcodec:help <address>        # prints available codecs/encoders (and decoders)
+
 === HW accelerations ===
 ==== Linux ====
 '''VAAPI/VDPAU''' accelerated ''decoding'' (if supported) can be toggled with following command:
 
 <code>uv -d decklink --param</code><b><code>use-hw-accel</code></b>
 
-'''CUVID''' ''decoder'' is described above.
+'''CUVID''' ''decoder'' is described above (section H.264/HEVC).
 
 HW accelerated ''encoding'' is toggled by sellecting appropriate encoder, eg. '''hevc_vaapi''' or '''hevc_nvenc''':
  uv -t testcard -c libavcodec:encoder=hevc_vaapi <receiver>
@@ -144,11 +156,16 @@ In macOS, you can use:
 # '''videotoolbox''' encoder: <code>uv -c libavcodec:encoder=h264_videotoolbox</code> (or ''hevc_videotoolbox'')
 # for NVIDIA cards - '''NVENC''' ''encoder'', '''CUVID''' ''decoder'' (similar to Linux, described above)
 
-=== Other compressions ===
+==== Windows ====
+Windows offers number of possible HW-accelerated encoders and decoders which may be viewed by:
+ uv -c libavcodec:help
 
- uv -t deltacast -c libavcodec <address> # use default libavcodec codec (currently MJPEG)
- uv -t deltacast -c libavcodec:codec=MJPEG <address> # use MJPEG codec instead
- uv -t deltacast -c libavcodec:help <address>        # prints available codecs/encoders (and decoders)
+No FFMPEG hw acceleration is specifically implemented for Windows, however, standalone HW-accelerated encoders/decoders may work as with other platforms, eg.:
+* NVENC, CUVID
+* Quick Sync
+* AMF (?)
+
+Remember that to enable HW-accelerated '''decoding''' you need to provide name of the encoder with a parameter <code>--param force-lavd-decoder=<name></code>.
 
 = Audio compression settings =
 
