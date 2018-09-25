@@ -21,5 +21,21 @@ Another options worth mentioning are:
  uv -t v4l2:codec=MJPG:size=1920x1080:fps=30:RGB -c libavcodec:codec=HEVC <receiver>
 
 === macOS ===
+In macOS use ''AVFoundation'' to capture from webcams and other supported devices.
+
+Basic usage:
+ uv -t avfoundation[:device=<idx>]
+ uv -t avfoundation:help
+
+Mode specification can be done in two ways:
+* using '''preset''' - use one of "low", "medium", "high", "VGA" or "HD"
+* setting the mode explicitly - use the one mode (and fps) from a list shown by <code>-t avfoundation:help</code>
 
 === Windows ===
+In Windows use the '''dshow''' device:
+ uv -t dshow[:help]
+
+You can specify a device index (obtained with <code>dshow:help</code>) and a mode, eg.:
+ uv -t dshow:device=1:mode=5
+
+You can also specify that you want to capture '''RGB''' (and perhaps perform conversion to that). Otherwise, the codec native to the mode is used. 
