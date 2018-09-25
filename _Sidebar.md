@@ -11,5 +11,6 @@ Table of Contents
   * [[Compile UltraGrid (Source)]]
 * [[Running UltraGrid]]
   * [[Use Cases]]
+  * [[Advanced Settings|Running-UltraGrid#Advanced_Settings]]
 * [[UltraGrid FAQ]]
 * [[Authors and Publications| Authors-and-Publications]]
