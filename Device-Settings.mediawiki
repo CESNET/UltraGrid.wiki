@@ -6,6 +6,19 @@ On this page there is an incomplete list of example device usage.
 For generic webcam you need to use a generic API native to your platform.
 
 === Linux ===
+In '''Linux''' use the '''V4L2''' API. Eg.:
+ uv -t v4l2[:help]
+You can specify a device:
+ uv -t v4l2:device=/dev/video1
+
+If not specified, V4L2 uses a default (usually last used) settings. That are those the ones marked with '''*''' (a star) in <code>-t v4l2:help</code>
+
+Another options worth mentioning are:
+* '''codec''' - codec to use. May be simply a pixel format or a compressed one. Note that the compressed ones cannot be further processed or recompressed. If this is desirable, see '''RGB''' option below.
+* '''size''' - the resolution. Can be either one of list or for some cameras an arbitrary one. (Those cameras have continuous space in which the resolution can be chosen.)
+* '''fps''' - frames per second to be use
+* '''RGB''' - forces input conversion to RGB. This may be useful in cases when you have an USB 2.0 camera that supports FullHD. The link speed of USB 2.0 is however lower than the required for uncompressed 1920x1080@30 stream. Therefore you may want to use ''MJPG'' for transport and force decoding to ''RGB'' in order to allow further processing:
+ uv -t v4l2:codec=MJPG:size=1920x1080:fps=30:RGB -c libavcodec:codec=HEVC <receiver>
 
 === macOS ===
 
