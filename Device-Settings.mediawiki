@@ -1,0 +1,12 @@
+On this page there is an incomplete list of example device usage.
+
+= Video =
+
+== Webcam ==
+For generic webcam you need to use a generic API native to your platform.
+
+=== Linux ===
+
+=== macOS ===
+
+=== Windows ===
