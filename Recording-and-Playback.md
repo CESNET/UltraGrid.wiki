@@ -138,14 +138,14 @@ Similarly you may also add audio with ALSA loopback device:
 
 `modprobe snd_aloop`
 
-Media playback:
+Then you can play the media **combined** through audio and video loopback:
 
-`ffmpeg -re -i video.mp4 -f v4l2 /dev/video2 -f alsa hw:CARD=Loopback,DEV=0`
+`ffmpeg -re -i media.mp4 -f v4l2 /dev/video2 -f alsa hw:CARD=Loopback,DEV=0`
 
-UltraGrid apture:
+and *UltraGrid* capture will be:
 
-`uv -t v4l2:device=/dev/video2 -f alsa:hw:CARD=Loopback,DEV=1 <receiver>`
+`uv -t v4l2:device=/dev/video2 -s alsa:hw:CARD=Loopback,DEV=1 <receiver>`
 
-**Note:** Please notice different ALSA device indices.
+**Note:** Please note different ALSA device indices in **ffmpeg** and **uv** commands (*DEV=0* and *DEV=1*).
 
-Of course audio can be played alone.
+Of course audio can be also played without the video.
