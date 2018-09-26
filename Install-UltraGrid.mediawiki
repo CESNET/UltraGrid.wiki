@@ -1,0 +1,107 @@
+Here you can download the '''UltraGrid''' for your computer. You can use either source release or binary packages suitable for your system.
+
+= Binaries =
+
+== Linux binaries ==
+
+The Linux binaries are hosted in the repository of [https://www.sitola.cz/wordpress/repository/en/ Laboratory of Advanced Network Technologies]. This repository holds certain 3rd party dependencies, namely RPM-fusion &amp; CUDA repositories. If you encounter a problem with unmet dependencies, please reffer to repository installation instruction on repository homepage.
+
+=== Fedora ===
+
+UltraGrid is packaged using the SITOLA repository and default packaging systems, in order to install it you need to:
+
+* Install the RPMFusion repository for the dependencies. To do so, follow the documentation at https://rpmfusion.org/Configuration.
+* Install the SITOLA repository. To do this, download the latest '''sitola-repo''' package available for your distribution and install it (can be found in the ''&lt;your-distro-name&gt;/noarch'' subdir):
+
+==== Fedora 24 ====
+ wget http://obs.fi.muni.cz:82/sitola/Fedora_24/noarch/sitola-repo-2-66.1.noarch.rpm
+ sudo yum localinstall sitola-repo-2-66.1.noarch.rpm
+
+==== Fedora 25 ====
+ wget http://obs.fi.muni.cz:82/sitola/Fedora_25/noarch/sitola-repo-2-66.1.noarch.rpm
+ sudo yum localinstall sitola-repo-2-66.1.noarch.rpm
+
+* After the installation run <code>yum clean all</code>. The repository becomes available with first yum operation that requires metadata download (eg. yum list ultragrid*). For example:
+ sudo yum clean all
+ sudo yum list ultragrid*
+
+* Install ultragrid
+ yum install ultragrid
+
+Consider updating your system configuration (follow [[OS-Setup-UltraGrid|OS Setup]]).
+
+If you want to use CUDA accelerated parts (eg. GPUJPEG), install CUDA. <!--
+`wget `[`http://developer.download.nvidia.com/compute/cuda/repos/fedora21/x86_64/cuda-repo-fedora21-7.0-28.x86_64.rpm`](http://developer.download.nvidia.com/compute/cuda/repos/fedora21/x86_64/cuda-repo-fedora21-7.0-28.x86_64.rpm)
+`sudo yum localinstall cuda-repo-fedora21-7.0-28.x86_64.rpm`
+--> <span id="ubuntu"></span><span id="debian"></span>
+
+=== Debian and Ubuntu ===
+
+UltraGrid is packaged using the SITOLA repository and default packaging systems. The latest release is usually packaged within a month following official release. In order to install it you need to:
+
+* Install the SITOLA repository. To do this, download the latest sitola-repo package available for your distribution and install it:
+
+==== Debian 8 Jessie ====
+
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_80/all/'
+sudo dpkg -i sitola-repo_*.deb</pre>
+==== Debian 9 Stretch ====
+
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_90/all/'
+sudo dpkg -i sitola-repo_*.deb</pre>
+==== Ubuntu 14.04 ====
+
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1404/all/'
+sudo dpkg -i sitola-repo_*.deb</pre>
+==== Ubuntu 16.04 ====
+
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1604/all/'
+sudo dpkg -i sitola-repo_*.deb</pre>
+==== Ubuntu 18.04 ====
+
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1804/all/'
+sudo dpkg -i sitola-repo_*.deb</pre>
+* After the installation run ''apt-get update'' to update the package cache.
+
+<code>sudo apt-get update</code>
+
+* Install ultragrid
+
+<code>sudo apt-get install ultragrid</code>
+
+Consider updating your system configuration (follow [[OS-Setup-UltraGrid|OS Setup]]).
+
+If you want to get the most fresh version of UltraGrid you can install it with
+
+<code>sudo apt-get install ultragrid-nightly</code>
+
+== Windows binaries ==
+
+* '''nightly build''' - https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win64.zip
+* version '''1.4''' - https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4-win32.zip
+* version '''1.3''' - https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-win32.zip
+
+== macOS binaries ==
+
+* '''nightly build''' - https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-macos.dmg
+* version '''1.4''' (31st Mar 2017) [https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4.dmg UltraGrid-1.4.dmg]
+* version '''1.3''' (23rd Dec 2014) [https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-OSX.dmg UltraGrid-1.3-OSX.dmg]
+
+= Source =
+
+== Latest stable release ==
+
+* version '''1.4''' (released 31st Mar 2017) ([https://github.com/CESNET/UltraGrid/archive/v1.4.tar.gz ultragrid-1.4.tar.gz])
+
+== Older versions ==
+
+* version '''1.3''' (released 23rd Dec 2014) ([https://github.com/CESNET/UltraGrid/archive/v1.3.tar.gz ultragrid-1.3.tar.gz])
+* version '''1.2''' ([https://github.com/CESNET/UltraGrid/archive/v1.2.tar.gz ultragrid-1.2.tar.gz])
+
+== GIT Repository (most recent, but may be unstable) ==
+
+* [https://github.com/CESNET/UltraGrid.git]
+
+== GIT Snapshot (updated nightly) ==
+
+*[ https://github.com/CESNET/UltraGrid/archive/nightly.tar.gz]
