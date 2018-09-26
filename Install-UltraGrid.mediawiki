@@ -13,14 +13,6 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
 * Install the RPMFusion repository for the dependencies. To do so, follow the documentation at https://rpmfusion.org/Configuration.
 * Install the SITOLA repository. To do this, download the latest '''sitola-repo''' package available for your distribution and install it (can be found in the ''&lt;your-distro-name&gt;/noarch'' subdir):
 
-==== Fedora 24 ====
- wget http://obs.fi.muni.cz:82/sitola/Fedora_24/noarch/sitola-repo-2-66.1.noarch.rpm
- sudo yum localinstall sitola-repo-2-66.1.noarch.rpm
-
-==== Fedora 25 ====
- wget http://obs.fi.muni.cz:82/sitola/Fedora_25/noarch/sitola-repo-2-66.1.noarch.rpm
- sudo yum localinstall sitola-repo-2-66.1.noarch.rpm
-
 ==== Fedora 26 ====
  wget -r -nd -nH -np -A 'sitola-repo-*.rpm' http://obs.fi.muni.cz:82/sitola/Fedora_26/noarch/
  sudo yum localinstall sitola-repo-*.rpm
