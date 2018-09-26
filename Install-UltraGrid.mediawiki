@@ -75,6 +75,17 @@ If you want to get the most fresh version of UltraGrid you can install it with
 
 <code>sudo apt-get install ultragrid-nightly</code>
 
+=== AppImage ===
+AppImage is a format of SW distribution of a portable application without needing a superuser permissions. Available versions:
+* nightly [https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-x86_64.AppImage UltraGrid-x86_64.AppImage]
+
+AppImage can be run without installing but requires a quite new distro (for now 2018+). Download it:
+ wget https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-x86_64.AppImage
+ chmod 755 UltraGrid-x86_64.AppImage
+
+Then, you can directly run UltraGrid:
+ ./UltraGrid-x86_64.AppImage -v
+
 == Windows binaries ==
 
 * '''nightly build''' - https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win64.zip
