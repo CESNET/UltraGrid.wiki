@@ -21,6 +21,14 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
  wget http://obs.fi.muni.cz:82/sitola/Fedora_25/noarch/sitola-repo-2-66.1.noarch.rpm
  sudo yum localinstall sitola-repo-2-66.1.noarch.rpm
 
+==== Fedora 26 ====
+ wget -r -nd -nH -np -A 'sitola-repo-*.rpm' http://obs.fi.muni.cz:82/sitola/Fedora_26/noarch/
+ sudo yum localinstall sitola-repo-*.rpm
+
+==== Fedora 27 ====
+ wget -r -nd -nH -np -A 'sitola-repo-*.rpm' http://obs.fi.muni.cz:82/sitola/Fedora_27/noarch/
+ sudo yum localinstall sitola-repo-*.rpm
+
 * After the installation run <code>yum clean all</code>. The repository becomes available with first yum operation that requires metadata download (eg. yum list ultragrid*). For example:
  sudo yum clean all
  sudo yum list ultragrid*
