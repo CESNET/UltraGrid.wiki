@@ -79,7 +79,7 @@ If you want to get the most fresh version of UltraGrid you can install it with
 AppImage is a format of SW distribution of a portable application without needing a superuser permissions. Available versions:
 * '''nightly''' - [https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-x86_64.AppImage UltraGrid-x86_64.AppImage] (without GUI)
 
-AppImage can be run without installing but requires a quite new distro (it is currently build with '''Ubuntu 18.04'''). '''Download''' it:
+AppImage can be run without installing but requires quite a new distro (it is currently build with ''Ubuntu 18.04''). '''Download''' it:
  wget https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-x86_64.AppImage
  chmod 755 UltraGrid-x86_64.AppImage
 
@@ -92,13 +92,14 @@ If you see something like this:
 That means that you don't have a distribution new enough - if so, please let us know.
 
 Image is '''compatible''' with:
-* current Arch Linux (except OpenGL display, SDL2 works)
-* Debian Buster
+* current Arch Linux (except of OpenGL display, SDL2 works)
+* Debian 10
 * Ubuntu 18.04
 * Fedora 28
 
 '''Doesn't''' work with:
 * CentOS 6, CentOS 7
+* Debian 9
 * Ubuntu 16.04
 
 == Windows binaries ==
