@@ -27,6 +27,9 @@ Please note that the source installation requires you to compile UltraGrid manua
 </tr>
 <tr>
 <td>
+<a href="https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-x86_64.AppImage"><img src="Media/AppImageTool.png" alt="Nightly builds" width="160"></a>
+</td>
+<td>
 <a href="https://github.com/CESNET/UltraGrid"><img src="Media/Git.png" alt="GIT repository" width="160"></a>
 </td>
 <td>
