@@ -86,6 +86,16 @@ AppImage can be run without installing but requires a quite new distro (for now 
 Then, you can directly run UltraGrid:
  ./UltraGrid-x86_64.AppImage -v
 
+Image is '''compatible''' with:
+* current Arch Linux (except OpenGL display, SDL2 works)
+* Debian Buster
+* Ubuntu 18.04
+* Fedora 28
+
+'''Doesn't''' work with:
+* CentOS 6, CentOS 7
+* Ubuntu 16.04
+
 == Windows binaries ==
 
 * '''nightly build''' - https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-nightly-win64.zip
