@@ -77,14 +77,19 @@ If you want to get the most fresh version of UltraGrid you can install it with
 
 === AppImage ===
 AppImage is a format of SW distribution of a portable application without needing a superuser permissions. Available versions:
-* nightly [https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-x86_64.AppImage UltraGrid-x86_64.AppImage]
+* '''nightly''' - [https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-x86_64.AppImage UltraGrid-x86_64.AppImage]
 
-AppImage can be run without installing but requires a quite new distro (for now 2018+). Download it:
+AppImage can be run without installing but requires a quite new distro (for now 2018+). '''Download''' it:
  wget https://github.com/CESNET/UltraGrid/releases/download/nightly/UltraGrid-x86_64.AppImage
  chmod 755 UltraGrid-x86_64.AppImage
 
-Then, you can directly run UltraGrid:
+Then, you can directly '''run UltraGrid''':
  ./UltraGrid-x86_64.AppImage -v
+
+If you see something like this:
+ /tmp/.mount_UltraGk8iU7S/bin/uv: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.27' not found (required by /tmp/.mount_UltraGk8iU7S/bin/uv)
+
+That means that you don't have a distribution new enough - if so, please let us know.
 
 Image is '''compatible''' with:
 * current Arch Linux (except OpenGL display, SDL2 works)
