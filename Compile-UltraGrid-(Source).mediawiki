@@ -271,23 +271,17 @@ If applicable, requirements are in pkg-config compatible format.
 
 === Linux ===
 
-In order to use AJA cards with native API, you have to have obtained SDK from AJA called NTV2. More specific, files '''libaja.a''' and '''libajastuff.a''' need to be compiled. First of them compiles make in subdirectory ntv2projects/classes. Second on is assembled with make in ajaapi/ajastuff. Also, set environment variable AJA_DIRECTORY to path to SDK location:
+In order to use AJA cards with native API, you have to have obtained SDK from AJA called NTV2. More specific, file '''libajantv2.a''' need to be compiled. Also, set environment variable AJA_DIRECTORY to path to SDK location:
 
- cd ntv2projects/classes 
- make
- cd ../../ajaapi/ajastuff
+ cd ~/ntv2sdklinux_14.2.0.6/ajalibraries/ajantv2
  make
 
 You may want to also build a driver:
- cd ../../ntv2projects/driver/linuxdriver
+ cd ~/ntv2sdklinux_14.2.0.6/ajadriver/linux
  make
 
-Or for 13.x:
- cd ajalibraries/ajantv2 && make
- cd ../../ajadriver/linux && make install # for driver
-
 Kernel object is not installed into the kernel tree by default, so you may want to load the driver prior its use:
- cd ~/ntv2sdklinux/bin && ./loadOEM2K
+ cd ~/ntv2sdklinux_14.2.0.6/bin && ./load_ajantv2
 
 '''Note:''' You should use the same C++ ABI for compilation of AJA libraries and UltraGrid itself (clang++ sometimes adds C++ 11 ABI version info into mangled symbol while GCC does not indicate ABI version explicitly).
 
