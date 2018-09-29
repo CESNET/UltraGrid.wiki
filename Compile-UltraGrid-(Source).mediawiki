@@ -679,5 +679,8 @@ To use static QT, it is needed to be however compiled from source (see [https://
  make -j 6
  sudo make install
 
-Sometimes some libraries are missing from the build flags and need to be added manually, eg. (before UltraGrid configure):
- LIBS='-lqtpcre2'
+UltraGrid needs to add option ''--enable-qt-static'' in order to use correct link flags (otherwise eg. libqtpcre2 may be omitted):
+ ./configure --enable-qt --enable-qt-static
+
+=== Linux ===
+For portable application it is mostly recommended static Qt build (eg. for AppImage) although ''linuxdeployqt'' also exists. The procedure is very similar to macOS so see the instructions above.
