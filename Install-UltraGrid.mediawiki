@@ -92,7 +92,7 @@ If you see something like this:
 That means that you don't have a distribution new enough - if so, please let us know.
 
 Image is '''compatible''' with:
-* current Arch Linux (except of OpenGL display, SDL2 works)
+* current Arch Linux (except of OpenGL display, SDL2 works; requires ''fuse2'')
 * Debian 10
 * Ubuntu 18.04
 * Fedora 28
