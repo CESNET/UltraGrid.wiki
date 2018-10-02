@@ -195,28 +195,28 @@ If applicable, requirements are in pkg-config compatible format.
 | Portaudio
 | portaudio-2.0
 | portaudio19-dev
-|
+| portaudio-devel
 |
 |
 |-
 | JACK transport
 | jack
 | libjack-jackd2-dev
-|
+| jack-audio-connection-kit-devel
 |
 |
 |-
 | JACK audio driver
 | jack
 | libjack-jackd2-dev
-|
+| jack-audio-connection-kit-devel
 |
 |
 |-
 | ALSA
 | alsa
 | libasound-dev
-|
+| alsa-lib-devel
 |
 |
 |-
@@ -230,21 +230,21 @@ If applicable, requirements are in pkg-config compatible format.
 | V4L2
 | libv4l2 libv4lconvert
 | libv4l-dev
-|
+| libv4l-devel
 |
 |
 |-
 | libavcodec
 | libavcodec libavutil
 | libavcodec-dev libavutil-dev
-|
+| ffmpeg-devel
 |
 |
 |-
 | OpenSSL
 | crypto (OpenSSL)
 | libssl-dev
-|
+| openssl-devel
 |
 |
 |-
