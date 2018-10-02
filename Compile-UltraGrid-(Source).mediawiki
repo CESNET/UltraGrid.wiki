@@ -608,8 +608,33 @@ Here you can check whether all the features you have selected were detected and 
 
 If no error has occured, the compilation is complete and ultragrid is ready to run.
 
-= Bundling (macOS, Win) =
-Distributions in macOS and Windows usually includes adding (non-standard) libraries into a bundle (macOS) or a running directory (Windows). Without that, resulting executable may not be portable because of missing dependencies.
+= Bundling =
+Distributions in ''macOS'' and ''Windows'' usually includes adding (non-standard) libraries into a bundle (macOS) or a running directory (Windows). Without that, resulting executable may not be portable because of missing dependencies. In ''Linux'' the situation is different - you may either distribute either a package or use AppImage. The second variant resembles the remaining 2 platforms.
+
+== Linux ==
+'''Note:''' further text describes creation of an '''AppImage'''. If you do not intend to create that package, you may ignore this part.
+
+First, compile UltraGrid. Although not necessary, it is recommended to use plugins:
+ ./autogen.sh --enable-plugins
+
+Then make a directory (AppDir). Use it as a dest dir of make:
+ make DESTDIR=<AppDir> install
+
+Copy libraries to &lt;AppDir&gt;/lib (eg. using ldd on '''uv''' executable). '''Do not bundle''' glibc libraries (eg. listed [https://gitlab.com/probono/platformissues#glibc here]) except ''libnsl.so.1'' (which Fedora 28 doesn't distribute by default). You may also consider removing other libraries mentioned at that page.
+
+Create ''&lt;AppDir&gt;''/AppRun, eg.:
+ #!/bin/sh
+ DIR=`dirname $0`
+ export LD_LIBRARY_PATH=$DIR/lib${LD_LIBRARY_PATH:+":$LD_LIBRARY_PATH"}
+ $DIR/bin/uv "$@"
+
+Supply ''icon'' and ''.desktop'' file (can be taken from UltraGrid ''data'' directory):
+ cp data/ultragrid.png $APPDIR/ultragrid.png
+ cp data/uv-qt.desktop $APPDIR/ultragrid.desktop
+
+At last, call ''appimagetool'' from [https://github.com/AppImage/AppImageKit/ AppImageKit] to the ''&lt;AppDir&gt;''.
+
+'''References:''' [https://github.com/AppImage/AppImageKit/wiki/Creating-AppImages 1] [https://gitlab.com/probono/platformissues 2]
 
 == macOS ==
 On Mac systems, we recommend to create UltraGrid application bundle. UltraGrid itself doesn’t require this, but some drivers (SDL) do. To create a bundle, type
