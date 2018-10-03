@@ -2,6 +2,21 @@ On this page there is an incomplete list of example device usage.
 
 = Video =
 
+== DeckLink ==
+Simplest use is:
+ uv -t decklink -c <compression> <receiver>
+and
+ uv -d decklink <sender> # display
+
+The capture command expects the use of first card that supports input format '''autodetection'''. If card doesn't support mode detection, you will either need to pass it as an argument:
+ uv -t decklink:mode=Hi50 -c <compression> <receiver> # for 1920x1080@50i
+or you may let ''UltraGrid'' detect the correct format:
+ uv -t decklink:detect-format
+
+There are plenty of other options that may be used, see:
+ uv -t decklink:help
+ uv -d decklink:help
+
 == Webcam ==
 For generic webcam you need to use a generic API native to your platform.
 
