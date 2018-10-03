@@ -708,5 +708,5 @@ UltraGrid needs to add option ''--enable-qt-static'' in order to use correct lin
  ./configure --enable-qt --enable-qt-static
 
 === Linux ===
-For portable application it is mostly recommended static Qt build (eg. for AppImage) although ''linuxdeployqt'' also exists. The procedure is very similar to macOS so see the instructions above. Recommended options are:
+For portable application it is mostly recommended static Qt build (eg. for AppImage) although ''linuxdeployqt'' also exists. The procedure is very similar to macOS so see the instructions above. Recommended configure options for '''Qt''' are:
  ./configure -static -release -nomake examples -opensource -confirm-license -opengl -no-fontconfig
