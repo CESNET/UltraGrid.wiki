@@ -87,7 +87,7 @@ If applicable, requirements are in pkg-config compatible format.
 |
 | yes
 |-
-| DELTACAST
+| [[Compile-UltraGrid-(Source)#deltacast|DELTACAST]]
 | VideoMasterHD SDK
 |
 |
@@ -370,6 +370,9 @@ After that, UltraGrid configure script should report support for BlueFish cards.
  export DELTACAST_DIRECTORY=$HOME/VideoMasterHD
 
 * then, you can configure UltraGrid and DELTACAST support should be detected automatically
+
+==== DKMS ====
+In ''Linux'' you may wish to [[DELTACAST DKMS | create a DKMS]] to allow automatical drivers build with new kernels.
 
 === OS X ===
 
