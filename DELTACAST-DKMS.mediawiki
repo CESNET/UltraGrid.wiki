@@ -1,6 +1,6 @@
 = Delta-* DKMS =
 Follow these instructions to create  DKMS
-* copy driver directory ('''including''' files starting with a dot!), eg. ''~/VideoMasterHD/driver/X300'':
+* copy driver directory ('''include''' files starting with a dot (!), otherwise the resulting module will be non-functional), eg. ''~/VideoMasterHD/driver/X300'':
  cp -r ~/VideoMasterHD/driver/X300 /usr/src/delta-x300
 * add '''dkms.conf''' file:
  PACKAGE_NAME="delta-x300"
