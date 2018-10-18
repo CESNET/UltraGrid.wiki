@@ -182,7 +182,7 @@ If applicable, requirements are in pkg-config compatible format.
 | <a href="https://comprimato.com/products/comprimato-jpeg2000/">UltraJ2K</a>
 |
 |
-| use ''--enable-cmpto-j2k'' to enable, expects libs/headers in common path
+| expects libs/headers in common path
 | yes
 |-
 | SAGE
@@ -261,6 +261,14 @@ If applicable, requirements are in pkg-config compatible format.
 |
 |
 |
+|-
+| [[Compile-UltraGrid-(Source)#ndi|NDI]]
+| [https://www.newtek.com/ndi/sdk/ NDI SDK]
+|
+|
+| expects libs/headers in common path
+| yes
+
 |}
 
 <nowiki>*</nowiki> For modules marked as a non-free you shall obtain SDK from vendor by yourself.
@@ -594,6 +602,15 @@ To be able to use the SAGE display, you need to run from a directory, where is p
 == Syphon ==
 On OS X, you can compile in support for Syphon by downloading and installing framework (to /Library/Frameworks). UltraGrid should be then configured with following option:
  ./configure --enable-syphon
+
+== NDI ==
+Obtain the [[SDK | https://www.newtek.com/ndi/sdk/]] and run the script:
+ ./InstallNDISDK_v3_Linux.sh
+which creates you directory ''"NDI SDK for Linux"'' after agreeing license. Then copy headers and libs to system path:
+ sudo cp -r NDI\ SDK\ for\ Linux/include/* /usr/local/include
+ sudo cp -r NDI\ SDK\ for\ Linux/lib/x86_64-linux-gnu/libndi.so /usr/local/lib
+
+After that, UltraGrid should detect installed NDI.
 
 = Compiling UltraGrid =
 Once all above is done, based on your preferences, run the configuration script:
