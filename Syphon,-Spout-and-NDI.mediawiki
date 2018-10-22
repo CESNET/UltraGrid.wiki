@@ -1,0 +1,47 @@
+= NDI =
+'''Note:''' Due to licensing restrictions you need to [[Compile UltraGrid (Source)#ndi | compile]] NDI support by yourself. After that you may use '''NDI''' receiver/capturer. Basic usage is simply:
+ uv -t ndi -c <compression> [-s embedded --audio-codec <ac>] <receiver>
+
+The above command picks first source found on a local network and sends the data to the receiver.
+
+You may also specify '''name''' and/or '''URL''' (either in form ''ip_addr'' or ''ip_addr:port'', exact URL format may change with future NDI releases) to capture from, eg.:
+ uv -t "ndi:name=HD10 (DeckLink 4K Extreme)" -c JPEG ultragrid-receiver.example.net
+ uv -t ndi:url=192.0.2.15 -c JPEG ultragrid-receiver.example.net
+ uv -t ndi:url=192.0.2.15:5961 -c JPEG ultragrid-receiver.example.net
+
+(Note that the apostrophes in the first command are because the resource name contains spaces.)
+
+You can also let UltraGrid discover available '''sources''' on a local network:
+ uv -t ndi:help
+
+(The list doesn't need to be complete - UltraGrid waits only limited amount of time to response.)
+
+= Spout =
+
+Currently there is only '''[http://spout.zeal.co/ Spout]''' server support.
+== Server ==
+Use following command to create Spout sender:
+
+<code>uv -d gl:spout</code>
+
+Similarly to Syphon, you can specify server name:
+
+<code>uv -d gl:spout=<name></code>
+
+= Syphon =
+
+== Server ==
+
+'''[http://syphon.v002.info/ Syphon]''' support is added to UltraGrid OpenGL display. You can run it with following command:
+
+<code>uv -d gl:syphon</code>
+
+Alternatively, you can specify server name (instead of default ''UltraGrid''):
+
+<code>uv -d gl:syphon=<another_name></code>
+
+== Client ==
+
+Syphon clinet can be simply run as a normal capturer:
+
+<code>uv -t syphon -c <compression> <receiver_addr></code>
