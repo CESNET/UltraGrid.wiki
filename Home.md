@@ -15,12 +15,12 @@ Features
 -   OpenGL and SDL software displays
 -   GLSL-based DXT compression
 -   CUDA accelerated JPEG compression
--   Libavcodec-backed compressions
--   Runs on OS X, Windows, and various Linux distributions
--   Support for various [[HD/3G/6G-SDI and HDMI cards|Tested-cards]](AJA, BlackMagic, BlueFish444, Deltacast, DVS), generic capture APIs (DShow, AVFoundation, V4L2), and computer screen capture
+-   Libavcodec-backed compressions (H.264/HEVC) including HW acceleration
+-   Runs on macOS, Windows, and various Linux distributions
+-   Support for various [[SDI and HDMI cards|Tested-cards]] (AJA, BlackMagic, BlueFish444, Deltacast, DVS), generic capture APIs (DShow, AVFoundation, V4L2), and computer screen capture
 -   Support for system audio, JACK or SDI-embeeded sound
 -   Dual-link transmission mode (sending via two different routs to achieve larger bandwidth)
--   [iHDTV](http://www.washington.edu/ihdtv/) compatibility mode
+-   [iHDTV](http://www.washington.edu/ihdtv/) compatibility mode, SPOUT, Syphon and NDI
 -   3D support
--   Flexible [RTP-based format](http://www.sitola.cz/files/4K-packet-format.pdf) for HD/2K/4K video
+-   Flexible [RTP-based format](http://www.sitola.cz/files/4K-packet-format.pdf) for up to 8K video
 -   for list of recent changes in UltraGrid code see [here](https://github.com/CESNET/UltraGrid/commits/master)
