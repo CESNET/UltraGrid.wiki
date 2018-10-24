@@ -604,6 +604,7 @@ On OS X, you can compile in support for Syphon by downloading and installing fra
  ./configure --enable-syphon
 
 == NDI ==
+=== Linux ===
 Obtain the [[SDK | https://www.newtek.com/ndi/sdk/]] and run the script:
  ./InstallNDISDK_v3_Linux.sh
 which creates you directory ''"NDI SDK for Linux"'' after agreeing license. Then copy headers and libs to system path:
@@ -611,6 +612,16 @@ which creates you directory ''"NDI SDK for Linux"'' after agreeing license. Then
  sudo cp -r NDI\ SDK\ for\ Linux/lib/x86_64-linux-gnu/libndi.so /usr/local/lib
 
 After that, UltraGrid should detect installed NDI.
+
+=== macOS ===
+NDI installes itself to "/NewTek NDI SDK/". In order to avoid troubles I'd recommend to rename it to a name without spaces, eg by replacing them by underscores. Then you need to add headers/libs to your paths:
+ export CPATH=${CPATH:+":$CPATH"}:/NewTek_NDI_SDK/include
+ export LIBRARY_PATH=${LIBRARY_PATH:+":$LIBRARY_PATH"}/NewTek_NDI_SDK/lib/x64
+ export DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH:+":$LIBRARY_PATH"}/NewTek_NDI_SDK/lib/x64
+
+UltraGrid then detects NDI automatically. 
+
+'''Note:''' If you are making a bundle ('''make bundle''' or '''make gui-bundle''') it you may want to set '''EXTRA_LIB_PATH''' to same content as DYLD_LIBRARY_PATH for ''dylibbundler'' to find and bundle the NDI library located in a non-standard path.
 
 = Compiling UltraGrid =
 Once all above is done, based on your preferences, run the configuration script:
