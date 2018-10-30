@@ -547,9 +547,10 @@ Then you can configure and compile UltraGrid as usual. Finally, copy PortAudio d
  cp /usr/local/bin/libportaudio-2.dll bin
 
 ==== ASIO ====
-'''TODO:''' How to build UltraGrid?
-
-Use [http://portaudio.com/docs/v19-doxydocs/compile_windows.html these instructions] to build PortAudio with ASIO backend.
+Use [http://portaudio.com/docs/v19-doxydocs/compile_windows.html these instructions] to build PortAudio with ASIO backend. When compiled, the resulting dll can replace the one with different backend. You can also link UltraGrid directly with the dll, in that case (assuming MSYS build environment):
+# copy '''dll''' to ''/usr/local/bin'' and '''lib''' to ''/usr/local/lib''
+# copy contents of '''include''' subdirectory to ''/usr/local/include''
+# modify UltraGrid ''configure.ac'' not to use pkg-config (or supply appropriate ''.pc'' file by yourself)
 
 ==== WASAPI ====
 You may need to patch file '''src/hostapi/wasapi/pa_win_wasapi.c''' if build with MinGW (as for version current stable version pa_stable_v190600_20161030):
