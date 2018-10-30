@@ -1,3 +1,7 @@
+When using _network protocol_ **SDP** or **RTSP**, UltraGrid uses _RTP_ as normally but 2 things act differently:
+1. codecs are packed according to the RFCs (that however limits available codecs that can be used - _H.264_ for video and _OPUS_ or _PCMU_ for audio)
+2. descriptive SDP file is produced - depending on the protocol used it is provided either as a file (or with a HTTP server) or utilized within a RTSP session
+
 ## RTSP
 
 RTSP server can be run with following commands:
@@ -13,9 +17,16 @@ If you omit audio/video compression, some suitable will be chosen.
 ## SDP
 `uv -t <video_capture> -s <audio_capture> --protocol sdp <receiver>`
 
-In this case, default compression will be chosen (can be changed similarly to RTSP, eg. also A-law or OPUS for audio). SDP file **ug.sdp** will be created which can then be played by the receiver given on command-line. Alternatively, the receiver can use (play) the URL provided by sender on terminal, eg.:
+In this case, default compression will be chosen (can be changed similarly to RTSP, eg. also A-law or OPUS for audio). SDP file **ug.sdp** will be created which can then be played by the receiver given on command-line. Alternatively, the receiver can use (play) the **URL** provided by sender on terminal, eg.:
 
-`mplayer http://93.184.216.34:8080/ug.sdp`
+`mplayer http://93.184.216.34:8554/ug.sdp`
+
+### Multicast
+UltraGrid can also use a multicast address as a receiver. In that case all receivers that are able to receive multicast can join the multicast group:
+
+    uv -t <video_capture> -s <audio_capture> --protocol sdp 224.0.0.20 # sender IPv4
+    uv -t <video_capture> -s <audio_capture> --protocol sdp ff02::20 # sender IPv6
+    mplayer http://93.184.216.34:8554/ug.sdp # receivers IPv4
 
 ## Supported formats
 ### Audio
