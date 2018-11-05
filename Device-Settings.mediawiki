@@ -1,5 +1,14 @@
 On this page there is an incomplete list of example device usage.
 
+= Audio =
+== Portaudio/ASIO ==
+Using ''Portaudio'' with '''ASIO''' backend (Windows) works, but it requires audio playback to be run from within different process than audio capture:
+    uv -s portaudio --audio-codec OPUS 192.0.2.2
+    uv -r portaudio 192.0.2.2
+works. However the following:
+    uv -s portaudio --audio-codec OPUS -r poraudio 192.0.2.2 # playback initialization will fail
+'''doesn't''' work.
+
 = Video =
 
 == DeckLink ==
