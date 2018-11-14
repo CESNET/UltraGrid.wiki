@@ -268,7 +268,13 @@ If applicable, requirements are in pkg-config compatible format.
 |
 | expects libs/headers in common path
 | yes
-
+|-
+| Qt GUI
+| Qt5
+| qtbase5-dev
+| 
+|
+|
 |}
 
 <nowiki>*</nowiki> For modules marked as a non-free you shall obtain SDK from vendor by yourself.
