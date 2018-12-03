@@ -547,7 +547,9 @@ Download PortAudio, configure it and install:
  ./configure --prefix=/usr/local --enable-shared --disable-static --with-winapi=wmme 
  make && make install
 
-Default Windows Portaudio backend is WDM but MME may be more stable. WASAPI looks currently (stable build from 2016) defunct (although it compiles). See also [https://en.wikipedia.org/wiki/Windows_legacy_audio_components here].
+Default Windows Portaudio backend is ''MME'' but ''WDM'' also works. ''WASAPI'' looks currently (stable build from 2016) defunct for capture (although it compiles). See also [https://en.wikipedia.org/wiki/Windows_legacy_audio_components here].
+
+''DirectSound'' and ''ASIO'' APIs are also available. You can use multiple APIs within one build.
 
 Then you can configure and compile UltraGrid as usual. Finally, copy PortAudio dll into location where resides UG binary:
  cp /usr/local/bin/libportaudio-2.dll bin
