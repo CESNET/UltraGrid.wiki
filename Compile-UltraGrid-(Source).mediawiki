@@ -535,6 +535,36 @@ Configure FFMPEG with following flag:
 Then build and install it as usual:
  make && sudo make install
 
+== Cineform ==
+
+First you need to init and update git submodules
+ git submodule init && git submodule update
+
+=== Linux ===
+
+Before building Ultragrid you need to build the static Cineform library.
+You may need to install uuid-dev package for this to work.
+
+ cd cineform-sdk/ && cmake . && make CFHDCodecStatic
+
+If the compilation succeeds the file libCFHDCodec.a should appear in the cineform-sdk directory.
+After this, you can compile Ultragrid with
+ ./autogen --enable-cineform && make
+
+=== Windows ===
+
+On Windows Cineform needs to be compiled as a dynamic library with MSVC.
+For this you need to install CMake and Visual Studio (tested on 2017).
+
+The first step is to open CMake select the cineform-sdk as the source and build folders. Then press the Configure button and select Visual Studio 15 2017. After that you need to uncheck the BUILD_STATIC option and press Generate.
+
+You can then press the Open Project button to launch Visual Studio. If you want to build Ultragrid as a 64-bit binary you need to also build Cineform as 64-bit. To do this you need to right-click on CFHDCodecShared in Solution Explorer and select Properties then Configuration Manager -> Active solution platform -> new. Here we select x64 and copy settings from Win32. Then we select Release configuration. Then in Linker -> All options we need to replace /machine:X86 in Additional options with /machine:x64. Finally we can build CFHDCodecShared solution.
+
+This should result in CFHDCodec.lib in cineform-sdk/Release/ and CFHDCodec.dll in cineform-sdk/x64/Release/
+
+After this you can compile Ultragrid with the --enable-cineform option.
+Keep in mind that you need to have the CFHDCodec.dll in PATH or in the executable directory.
+
 == PortAudio ==
 === General ===
 To use Portaudio, you will need Portaudio library installed inside your system including headers. When recognize with configure script, Portaudio support will be automatically added.
