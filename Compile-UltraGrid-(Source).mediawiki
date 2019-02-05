@@ -540,7 +540,7 @@ Then build and install it as usual:
 First you need to init and update git submodules
  git submodule init && git submodule update
 
-=== Linux ===
+=== Linux & MacOS ===
 
 Before building Ultragrid you need to build the static Cineform library.
 You may need to install uuid-dev package for this to work.
