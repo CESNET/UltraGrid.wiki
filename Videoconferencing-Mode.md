@@ -40,3 +40,5 @@ Notes:
 	`bin/uv -s <your_capture> -P 5004:5004:5010:5006`
 
 	for the UltraGrid instance that is part of the conference (not the mixer!)
+
+3. you can use `--param low-latency-audio` to improve the **latency** (but double check if the audio is stable in this case)
