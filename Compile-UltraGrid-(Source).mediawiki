@@ -62,9 +62,9 @@ If applicable, requirements are in pkg-config compatible format.
 | Conference
 | OpenCV
 | libopencv-dev
+| opencl-devel
 |
-|
-| yes
+| no
 |-
 | DVS
 | DVS SDK
@@ -125,7 +125,7 @@ If applicable, requirements are in pkg-config compatible format.
 | resize
 | opencv
 | libopencv-dev
-|
+| opencv-devel
 |
 |
 |-
