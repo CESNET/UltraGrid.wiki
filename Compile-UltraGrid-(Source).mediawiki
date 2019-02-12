@@ -59,6 +59,13 @@ If applicable, requirements are in pkg-config compatible format.
 ! Notes
 ! Non-free*
 |-
+| Conference
+| OpenCV
+| libopencv-dev
+|
+|
+| yes
+|-
 | DVS
 | DVS SDK
 |
