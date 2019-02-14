@@ -34,11 +34,11 @@ The general usage of the audio mixer is as follows:
 Notes:
 
 1. You do not need to specify audio participants explicitly, UltraGrid simply sends the the stream back to the host that is sending to mixer. Therefore it is necessary that the participant uses single UltraGrid for both sending and receiving audio.
-2.	Uses default port for receiving, therefore if you want to use it
-	on machine that is a part of the conference, you should use something like:
+2.	Mixer uses default port for receiving, therefore if you want to use it
+	on machine that is a part of the conference, you must change the default audio RX port, eg. to 5010:
 
-	`bin/uv -s <your_capture> -P 5004:5004:5010:5006`
+	`uv -s <your_capture> -P 5004:5004:`**`5010`**`:5006`
 
-	for the UltraGrid instance that is part of the conference (not the mixer!)
+	for the UltraGrid instance that is part of the conference (**not** the mixer!).
 
 3. you can use `--param low-latency-audio` to improve the **latency** (but double check if the audio is stable in this case)
