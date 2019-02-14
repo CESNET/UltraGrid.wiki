@@ -6,6 +6,10 @@ For the **video** UltraGrid scales and composes the incoming video streams in a 
 
 See also [[Multipoint Setup]] if you want to omit mixing and run the multipoint directly. This is usually only suitable for few parties (3-4) otherwise it is rather complex to setup provided that it should be a full mesh setup.
 
+**Note:** Videoconference must be compiled-in. If not, check [[Compile UltraGrid (Source)#Conference]]. You can verify presence of the module with following command:
+
+    uv -d help | grep conference
+
 ## Video Mixer
 
 To start the video mixer run:
@@ -56,3 +60,20 @@ Notes:
 	for the UltraGrid instance that is part of the conference (**not** the mixer!).
 
 3. you can use `--param low-latency-audio` to improve the **latency** (but double check if the audio is stable in this case)
+
+## Example Use Case
+In this use case will be presented case with 3 parties **A**, **B** and **C**. Mixers will be running on **A** - without that it will be easier because you won't need to fiddle with ports:
+
+    A$ uv -t testcard -s testcard -d gl -r alsa -c libavcodec --audio-codec OPUS -P 5008:5004:5010:5006 localhost
+    A$ uv -r mixer:codec=OPUS
+    A$ hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M B C -P 5008 localhost
+    B$ uv -t testcard -s testcard -d gl -r alsa -c libavcodec --audio-codec OPUS A
+    C$ uv -t testcard -s testcard -d gl -r alsa -c libavcodec --audio-codec OPUS A
+
+If there is a separate host **M** that mixes the streams, commands will be:
+
+    A$ uv -t testcard -s testcard -d gl -r alsa -c libavcodec --audio-codec OPUS M
+    B$ uv -t testcard -s testcard -d gl -r alsa -c libavcodec --audio-codec OPUS M
+    C$ uv -t testcard -s testcard -d gl -r alsa -c libavcodec --audio-codec OPUS M
+    M$ uv -r mixer:codec=OPUS
+    M$ hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M A B C
