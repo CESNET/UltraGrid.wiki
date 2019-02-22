@@ -703,6 +703,19 @@ Here you can check whether all the features you have selected were detected and 
 
 If no error has occured, the compilation is complete and ultragrid is ready to run.
 
+== Cross-compile (for Windows on Linux) ==
+ export CC=/usr/bin/x86_64-w64-mingw32-gcc-posix
+ export CXX=/usr/bin/x86_64-w64-mingw32-g++-posix
+ export CPATH=
+ export LIBRARY_PATH=
+ export PKG_CONFIG_LIBDIR=
+ ./autogen.sh --host=x86_64-w64-mingw32 
+
+Notes:
+# setting CC/CXX explicitly, otherwise Win32 threading model gcc will be used, which disables C++11 thread/mutex
+# CPATH/LIBRARY_PATH is optional to cancel potential incompatible includes/libs from host system
+# PKG_CONFIG_LIBDIR causes host system packages to be ignored
+
 = Bundling =
 Distributions in ''macOS'' and ''Windows'' usually includes adding (non-standard) libraries into a bundle (macOS) or a running directory (Windows). Without that, resulting executable may not be portable because of missing dependencies. In ''Linux'' the situation is different - you may either distribute either a package or use AppImage. The second variant resembles the remaining 2 platforms.
 
