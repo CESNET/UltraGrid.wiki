@@ -5,7 +5,7 @@ Documents
 
 -   [Packet format for UltraGrid (TR 2)](http://www.cesnet.cz/wp-content/uploads/2013/01/ultragrid-4k.pdf)
 -   [Auxiliary packet formats for UltraGrid](Media/Aux_pkt_fmts.pdf)
--   [[UltraGrid Packet types]]
+-   [[UltraGrid packet types]]
 
 Internals
 ---------
