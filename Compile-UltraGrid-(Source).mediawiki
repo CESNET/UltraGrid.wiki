@@ -684,7 +684,12 @@ which creates you directory ''"NDI SDK for Linux"'' after agreeing license. Then
 After that, UltraGrid should detect installed NDI.
 
 === macOS ===
-NDI installes itself to "/NewTek NDI SDK/". In order to avoid troubles I'd recommend to rename it to a name without spaces, eg by replacing them by underscores. Then you need to add headers/libs to your paths:
+NDI installes itself to "/NewTek NDI SDK/". In order to avoid troubles I'd recommend to rename it to a name without spaces, eg by replacing them by underscores:
+ sudo mv "/NewTek NDI SDK" /NewTek_NDI_SDK
+Sometimes links are not created, if so, run:
+ cd /NewTek_NDI_SDK/lib/x64
+ sudo ln -s libndi.3.dylib libndi.dylib  
+Then you need to add headers/libs to your paths:
  export CPATH=${CPATH:+"$CPATH:"}/NewTek_NDI_SDK/include
  export LIBRARY_PATH=${LIBRARY_PATH:+"$LIBRARY_PATH:"}/NewTek_NDI_SDK/lib/x64
  export DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH:+"$DYLD_LIBRARY_PATH:"}/NewTek_NDI_SDK/lib/x64
