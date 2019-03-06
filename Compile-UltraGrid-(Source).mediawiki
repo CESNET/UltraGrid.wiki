@@ -698,6 +698,9 @@ UltraGrid then detects NDI automatically.
 
 '''Note:''' If you are making a bundle ('''make bundle''' or '''make gui-bundle''') it you may want to set '''EXTRA_LIB_PATH''' to same content as DYLD_LIBRARY_PATH for ''dylibbundler'' to find and bundle the NDI library located in a non-standard path.
 
+=== Windows ===
+Make sure that configure is able to find the library ''Processing.NDI.Lib.x64'' and headers (by default installed to "C:\Program Files\NewTek\NewTek NDI X.Y SDK").
+
 = Compiling UltraGrid =
 Once all above is done, based on your preferences, run the configuration script:
  cd ultragrid
