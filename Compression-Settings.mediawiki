@@ -124,7 +124,7 @@ In following setup, sender must capture v210 codec, display must be able to disp
 
 * sender
 
-<code>uv -t testcard:1920:1080:25:v210 -c libavcodec:encoder=libx265 –param lavc-use-codec=yuv422p10le <receiver_addr></code>
+<code>uv -t testcard:1920:1080:25:v210 -c libavcodec:encoder=libx265 --param lavc-use-codec=yuv422p10le <receiver_addr></code>
 
 * receiver
 
