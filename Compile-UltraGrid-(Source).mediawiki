@@ -314,7 +314,7 @@ Kernel object is not installed into the kernel tree by default, so you may want 
 '''Note:''' You should use the same C++ ABI for compilation of AJA libraries and UltraGrid itself (clang++ sometimes adds C++ 11 ABI version info into mangled symbol while GCC does not indicate ABI version explicitly).
 
 Then, define AJA_DIRECTORY environment variable pointing to path to the SDK to tell UltraGrid configure, where to find the SDK, eg.:
- export AJA_DIRECTORY=/home/ultragrid/ntv2sdklinux
+ export AJA_DIRECTORY=${HOME}/ntv2sdklinux
 
 === macOS ===
 
