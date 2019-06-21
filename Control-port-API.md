@@ -1,3 +1,33 @@
+## Table of Contents
+
+- [Command-line arguments](#command-line-arguments)
+  * [Common](#common)
+  * [UltraGrid](#ultragrid)
+  * [Reflector](#reflector)
+- [Control socket usage howto](#control-socket-usage-howto)
+  * [Reflector](#reflector-1)
+    + [Receiver change](#receiver-change)
+    + [Transcoding mode change](#transcoding-mode-change)
+    + [Adding and removing output ports](#adding-and-removing-output-ports)
+  * [Stat lines](#stat-lines)
+  * [SSRC reset](#ssrc-reset)
+  * [FEC change](#fec-change)
+  * [Volume setting](#volume-setting)
+  * [Video Switcher](#video-switcher)
+  * [Video postprocess change (receiver only)](#video-postprocess-change--receiver-only-)
+  * [Capture filter change (sender only)](#capture-filter-change--sender-only-)
+  * [Other - (currently in-)complete reference](#other----currently-in--complete-reference)
+    + [Sender only](#sender-only)
+    + [Receiver only](#receiver-only)
+- [Statistics and events](#statistics-and-events)
+  * [Statistics](#statistics)
+    + [UltraGrid and transcoding reflector](#ultragrid-and-transcoding-reflector)
+    + [Packet reflector](#packet-reflector)
+    + [Audio](#audio)
+  * [Events](#events)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## Command-line arguments
 ### Common
 <dl>
@@ -124,6 +154,12 @@ to border.the video with 10 px red border.
 When you do not want to use any video postprocessor, use following command
 
 `postprocess flush`
+
+### Capture filter change (sender only)
+    capture.filter mirror            # add capture filter
+    capture.filter blank:0:0:200:100 # add capture filter
+    capture.filter delete 0          # delete first capture filter
+    capture.filter flush             # flush all capture filters
 
 ### Other - (currently in-)complete reference
 
