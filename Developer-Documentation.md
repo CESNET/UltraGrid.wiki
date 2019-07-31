@@ -37,3 +37,4 @@ Other
 -   [[Transcoding reflector]]
 -   [[H.264 testing]]
 -   [[Capabilities output format]]
+-   [Effect of compiler optimizations on video codec conversions](https://github.com/MartinPulec/UltraGrid/blob/archive/optimization-test/REPORT.md)
