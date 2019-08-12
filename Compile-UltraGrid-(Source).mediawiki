@@ -335,6 +335,12 @@ And set ''AJA_DIRECTORY'' to your ''NTV2SDK'', eg.:
 Then you should be able to configure and compile UltraGrid with AJA support:
  ./autogen.sh --enable-aja
 
+=== Windows ===
+* download [http://sdksupport.aja.com AJA SDK] for Windows
+* compile NTV2 lib with the MSVS project in SDK root (x86, Release) if needed (prebuilt is for VS12 only)
+* open <code>build_aja_lib_win64.sh</code> in UltraGrid and adjust paths to match your installation (MSYS2 and MSVS)
+* configure UltraGrid witn <code>--enable-aja</code> (on MSW disabled by default)
+
 == BitFlow ==
 
 Following instructions applies currently to '''Linux''' only.
