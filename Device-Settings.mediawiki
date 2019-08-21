@@ -71,4 +71,34 @@ In Windows use the '''dshow''' device:
 You can specify a device index (obtained with <code>dshow:help</code>) and a mode, eg.:
  uv -t dshow:device=1:mode=5
 
-You can also specify that you want to capture '''RGB''' (and perhaps perform conversion to that). Otherwise, the codec native to the mode is used. 
+You can also specify that you want to capture '''RGB''' (and perhaps perform conversion to that). Otherwise, the codec native to the mode is used.
+
+= Other =
+== Raspberry Pi ==
+Following applies mainly to RasPi 3.
+=== Platform ===
+There need to be enabled codecs:
+ vcgencmd codec_enabled MPG2
+ vcgencmd codec_enabled H264
+
+For capture, the module needs to be loaded:
+ sudo modprobe bcm2835-v4l2
+
+(alternatively you may add ''bcm2835-v4l2'' to ''/etc/modules'')
+
+=== Video compression ===
+If not configured by default (eg. in Raspbian), you need to configure ''FFMPEG'' with following flags to support HW-accelerated encoding and decoding:
+ ./configure --enable-mmal --enable-omx-rpi --enable-omx
+
+==== Encoding ====
+To use HW-acceleration, use the encoder ''h264_omx'':
+ uv -t testcard:1280:720:30:UYVY -c libavcodec:encoder=h264_omx
+
+'''Note:''' There was an issue that the compressed stream contained 
+
+==== Decoding ====
+You need to specify explicitly the hardware accelerated decoder:
+ uv --param force-lavd-decoder=h264_mmal -d sdl 
+
+=== Capture ===
+Capture can be done with the '''V4L2''' module, either in H.264 or MJPEG.
