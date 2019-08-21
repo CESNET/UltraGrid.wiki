@@ -20,6 +20,10 @@ Also, if in the above example you to change input cable from HDMI to SDI1, you n
 
  uv -d aja:connection=HDMI:channel=1 -t aja:connection=SDI1:channel=2 -c <compression> <receiver>
 
+==== Notes ====
+* audio output over HDMI doesn't work
+* video output for HDMI works only on channel 1
+
 == DeckLink ==
 Simplest use is:
  uv -t decklink -c <compression> <receiver>
