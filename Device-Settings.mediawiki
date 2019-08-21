@@ -75,7 +75,7 @@ You can also specify that you want to capture '''RGB''' (and perhaps perform con
 
 = Other =
 == Raspberry Pi ==
-Following applies mainly to RasPi 3.
+Following instructions work with Raspberry Pi 3. There may be differences with other Raspberry devices. 
 === Platform ===
 There need to be enabled codecs:
  vcgencmd codec_enabled MPG2
