@@ -81,7 +81,7 @@ You can also specify that you want to capture '''RGB''' (and perhaps perform con
 == Raspberry Pi ==
 Following instructions work with Raspberry Pi 3. There may be differences with other Raspberry devices. 
 === Platform ===
-There need to be enabled codecs:
+You may want to check whether you have enabled HW codecs (at least H.264 should be enabled):
  vcgencmd codec_enabled MPG2
  vcgencmd codec_enabled H264
 
