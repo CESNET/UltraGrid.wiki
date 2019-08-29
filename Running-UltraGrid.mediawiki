@@ -1,14 +1,16 @@
 💡 '''Tip:''' There is a nice [[tutorial | https://community.jisc.ac.uk/system/files/15551/Ultragrid%20%E2%80%93%20How%20to%20use.pdf]] for UltraGrid by Janet that can be used as a good starting point.
 
-Ultragrid is a command line application, run either via command '''uv''' (if you installed it) or manually from the folder &lt;Your-Ultragrid-Folder&gt;/bin.
+'''UltraGrid''' is a command line application which is run by a command called '''uv''' (from "'''''U'''ltraGrid'' '''''v'''ideo''"). If it is not in system paths, you may need to use a ''relative'' path inside the UltraGrid folder:
 
- ./uv
+ ./uv [arguments]
 
-On Mac OS X, you can also run UltraGrid from the application bundle. Bundle creation is described [[Setup-UltraGrid-(MacOS-X-source)#creating-application-bundle|here]]. If running from bundle, use whole path to the binary inside the bundle:
+On '''macOS''', you can also run UltraGrid from the ''application bundle''. Bundle creation is described [[Setup-UltraGrid-(MacOS-X-source)#creating-application-bundle|here]]. If running from bundle, use whole path to the binary inside the bundle:
 
  <path_to>/uv.app/Contents/MacOS/uv
 
 where '''&lt;path_to&gt;''' may be '.' (a dot) only or any absolute/relative path to the bundle.
+
+To run an '''AppImage''' on Linux, make sure you [[Install-UltraGrid#AppImage|make it executable]]. Last but not least option is to use the '''UltraGrid GUI'''.
 
 = Basics =
 Any specific sender-receiver connection can be established by appending parameters to the ./uv command.
@@ -40,8 +42,9 @@ or
  ./uv -r help (playback)
 
 You may also care about:
-* [[Traffic shaping | traffic shaping]] '''-l'''
-* [[FEC Settings | FEC]] '''-f'''
+* [[Audio Settings|audio]]
+* [[Traffic shaping |traffic shaping]] '''-l'''
+* [[FEC Settings |FEC]] '''-f'''
 * jumbo frames '''-m'''
 * port usage '''-P'''
 
