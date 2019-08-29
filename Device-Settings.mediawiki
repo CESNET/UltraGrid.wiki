@@ -81,11 +81,10 @@ You can also specify that you want to capture '''RGB''' (and perhaps perform con
 == Raspberry Pi ==
 Following instructions work with Raspberry Pi 3. There may be differences with other Raspberry devices. 
 === Platform ===
-You may want to check which HW codecs hav you enabled (at least H.264 should be enabled):
+You may want to check which HW codecs have you enabled:
  for codec in H263 H264 MPG2 WVC1 MPG4 AGIF MJPA MJPB MJPG WMV9 MVC0; do
      echo -e "$codec:\t$(vcgencmd codec_enabled $codec)"
  done
-
 
 For capture, the module needs to be loaded:
  sudo modprobe bcm2835-v4l2
