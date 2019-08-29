@@ -87,6 +87,10 @@ AppImage can be run without installing but there may occur small incompatibiliti
 Then, you can directly '''run UltraGrid''':
  ./UltraGrid-*.AppImage -v
 
+You may also need install and load a ''FUSE'' module prior to running the AppImage:
+ apt-get -y install fuse
+ modprobe fuse # the module may be also added to /etc/modules
+
 If you see something like this:
  /tmp/.mount_UltraGk8iU7S/bin/uv: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.17' not found (required by /tmp/.mount_UltraGk8iU7S/bin/uv)
 
