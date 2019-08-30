@@ -81,7 +81,7 @@ You can also specify that you want to capture '''RGB''' (and perhaps perform con
 == Raspberry Pi ==
 Following instructions work with Raspberry Pi 3. There may be differences with other Raspberry devices. 
 === Platform ===
-You may want to check which HW codecs have you enabled:
+You may want to check [https://elinux.org/RPI_vcgencmd_usage with vcgencmd] which HW codecs have you enabled:
  for codec in H263 H264 MPG2 WVC1 MPG4 AGIF MJPA MJPB MJPG WMV9 MVC0; do
      echo -e "$codec:\t$(vcgencmd codec_enabled $codec)"
  done
@@ -91,8 +91,10 @@ For capture, the module needs to be loaded:
 
 (alternatively you may add ''bcm2835-v4l2'' to ''/etc/modules'')
 
+'''Note:''' Currently the UltraGrid display (SDL/GL) seems to have a low throughput because uncompressed video is copied from main to video memory. This is especially obvious for HD. If you run into this issue, please consult with ''ultragrid-dev@cesnet.cz''.
+
 === Video compression ===
-If not configured by default (eg. in Raspbian), you need to configure ''FFMPEG'' with following flags to support HW-accelerated encoding and decoding:
+If not configured by default, you need to configure ''FFMPEG'' with following flags to support HW-accelerated encoding and decoding:
  ./configure --enable-mmal --enable-omx-rpi --enable-omx
 
 ==== Encoding ====
@@ -104,6 +106,8 @@ To use HW-acceleration, use the encoder ''h264_omx'':
 ==== Decoding ====
 You need to specify explicitly the hardware accelerated decoder:
  uv --param force-lavd-decoder=h264_mmal -d sdl 
+
+'''Note:''' You may need to [https://www.raspberrypi.org/documentation/configuration/config-txt/memory.md increase GPU memory] to 128 or 256 MB in order to get rid of eventual MMAL errors).
 
 === Capture ===
 Capture can be done with the '''V4L2''' module, either in H.264 or MJPEG.
