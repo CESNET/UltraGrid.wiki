@@ -15,6 +15,7 @@ Tested SW:
 * Raspberry Pi 3 Model B
 * Raspbian Buster with desktop
 * 128 MB video RAM
+* G3 GL (Full KMS) OpenGL desktop driver with full KMS
 
 ### Results
 
