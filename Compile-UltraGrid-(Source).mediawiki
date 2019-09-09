@@ -390,10 +390,9 @@ For CUDA-accelerated OpenCV build, follow instructions [http://blog.aicry.com/ub
 * download SDK from [http://www.deltacast.tv/support/download-center DELTACAST download center]
 * extract it to directory of your choice, eg. ''$HOME/VideoMasterHD''
 * install libraries:
-
- make -C $HOME/VideoMasterHD/Library/VideoMasterHD/x64 install
- make -C $HOME/VideoMasterHD/Library/VideoMasterHD_Audio/x64 install
- make -C $HOME/VideoMasterHD/Library/VideoMasterHD_SP/x64 install # if present
+ for n in $HOME/VideoMasterHD/Library/*; do
+     make -C $n/x64 install
+ done
 
 * install drivers:
  # for HDMI devices and newer SDI devices
