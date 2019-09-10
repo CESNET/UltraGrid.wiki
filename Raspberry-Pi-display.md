@@ -14,21 +14,23 @@ Tested SW:
 ### Setup 
 - Raspberry Pi 3 Model B
 - Raspbian Buster with desktop
-- 128 MB video RAM (`gpu_mem=128`)
+- 256 MB video RAM (`gpu_mem=256`)
 - G3 GL (Full KMS) OpenGL desktop driver with full KMS (`dtoverlay=vc4-kms-v3d`)
 
 ### Results
 
-#### File playback (1080p50 H.264)
-- **omxplayer** - smooth
-- **ffplay -vcodec h264_mmal** - didn't play
-- **ffplay -vcodec h264_v4l2m2m** - works but no rendering
-- **mpv --hwdec=v4l2m2m** - around 12 FPS
-- **mpv --hwdec=mmal** - ditto
+#### File playback ([New Zealand 4K](https://www.youtube.com/watch?v=bMUxpTb_wWc) transcoded to 1080p H.264 @10 Mbps)
+- **omxplayer** + G1/G2 - smooth
+- **omxplayer** + G3 - doesn't work
+- **ffplay -vcodec h264_mmal** + G1 - strobbing
+- **ffplay -vcodec h264_mmal** + G3 - smooth
+- **ffplay -vcodec h264_v4l2m2m** + G1/G3 - works but no rendering
+- **ffplay** and **mpv** + G2 - doesn't work
+- **mpv** + G1 - slow
 
 **Note:** HW acceleration work with G3 GL, not G1 (G2 not tested)!
 
-#### UltraGrid (as for 10th Sep 2019)
+#### UltraGrid (as for 10th Sep 2019), 
 - **uv -d gl --param force-lavd-decoder=h264_v4l2m2m** - crashes
 - **uv -d gl --param force-lavd-decoder=h264_mmal** - something like 8 FPS
 - **uv -d sdl --param force-lavd-decoder=h264_mmal** - 7 FPS
