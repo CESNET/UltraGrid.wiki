@@ -28,7 +28,7 @@ Tested SW:
 
 **Note:** HW acceleration work with G3 GL, not G1 (G2 not tested)!
 
-#### UltraGrid (as for110th Sep 2019)
+#### UltraGrid (as for 10th Sep 2019)
 - **uv -d gl --param force-lavd-decoder=h264_v4l2m2m** - crashes
 - **uv -d gl --param force-lavd-decoder=h264_mmal** - something like 8 FPS
 - **uv -d sdl --param force-lavd-decoder=h264_mmal** - 7 FPS
