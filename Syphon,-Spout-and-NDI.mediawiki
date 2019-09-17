@@ -1,5 +1,8 @@
 = NDI =
-'''Note:''' Due to licensing restrictions you need to [[Compile UltraGrid (Source)#ndi | compile]] NDI support by yourself. After that you may use '''NDI''' receiver/capturer. Basic usage is simply:
+'''Note:''' Due to licensing restrictions you need to [[Compile UltraGrid (Source)#ndi | compile]] NDI support by yourself. After that you may use '''NDI''' receiver/capturer and sender/display.
+
+== Capture ==
+Basic usage is simply:
  uv -t ndi -c <compression> [-s embedded --audio-codec <ac>] <receiver>
 
 The above command picks first source found on a local network and sends the data to the receiver.
@@ -15,6 +18,11 @@ You can also let UltraGrid discover available '''sources''' on a local network:
  uv -t ndi:help
 
 (The list doesn't need to be complete - UltraGrid waits only limited amount of time to response.)
+
+== Display ==
+Basic usage is quite usual:
+ uv -d ndi[:name=<n>] [-r embedded] <sender>
+
 
 = Spout =
 
