@@ -24,6 +24,24 @@ Also, if in the above example you to change input cable from HDMI to SDI1, you n
 * audio output over HDMI doesn't work
 * video output for HDMI works only on channel 1
 
+=== RGB over SDI ===
+When SDI signal is in RGB, you need to pass a parameter '''RGB''' to indicate that explicitly:
+ uv -t aja:RGB
+
+This sets input to RGB and RGBA as the captured codec, which is equivalent to:
+ uv -t aja:RGB:codec=RGBA
+
+If you want to capture 10-bit RGB, set the codec to R10k:
+ uv -t aja:RGB:codec=R10k
+
+You can also let the card convert to YCbCr if you think it is reasonable:
+ uv -t aja:RGB:codec=UYVY # (or v210)
+
+On contrary, the following '''won't work''' provided that the input signal is in RGB:
+ uv -t aja:codec=RGBA
+
+UltraGrid assumes that input is in YCbCr and tells the card to convert the input YCbCr to RGBA.
+
 == DeckLink ==
 Simplest use is:
  uv -t decklink -c <compression> <receiver>
