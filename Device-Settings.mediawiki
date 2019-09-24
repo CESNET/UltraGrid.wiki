@@ -25,6 +25,7 @@ Also, if in the above example you to change input cable from HDMI to SDI1, you n
 * video output for HDMI works only on channel 1
 
 === RGB over SDI ===
+==== Capture ====
 When SDI signal is in RGB, you need to pass a parameter '''RGB''' to indicate that explicitly:
  uv -t aja:RGB
 
@@ -44,6 +45,11 @@ On contrary, the following '''won't work''' provided that the input signal is in
  uv -t aja:codec=RGBA
 
 To sum up - when nothing is specified, codec is expected to be UYVY and therefore input as YCbCr. To capture RGB, you need to set either ''codec'' option or ''RGB''. You can also combine the input and output codec options to convert the color space provided that is correctly set the color space which is on the wire.
+
+==== Display ====
+For SDI output, by default the card respects the incoming signal. Similarly to AJA capture, you can override the default setting by adding '''RGB''' or '''YUV''' option.
+ uv -t aja:RGB # force RGB SDI output
+ uv -t aja:YUV # force SDI output in YCbCr
 
 == DeckLink ==
 Simplest use is:
