@@ -25,6 +25,7 @@ Tested SW:
 - **ffplay -vcodec h264_mmal** + G1 - strobbing
 - **ffplay -vcodec h264_mmal** + G3 - smooth
 - **ffplay -vcodec h264_v4l2m2m** + G1/G3 - works but no rendering
+- **ffplay** and **mpv** + G3 - smooth
 - **ffplay** and **mpv** + G2 - doesn't work
 - **mpv** + G1 - slow
 
