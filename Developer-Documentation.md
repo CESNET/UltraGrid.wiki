@@ -1,6 +1,7 @@
 Development
 ---------
 -   [[Raspberry Pi display]]
+-   [[Better H.264 error resiliency|H.264 error resiliency]]
 
 Documents
 ---------
