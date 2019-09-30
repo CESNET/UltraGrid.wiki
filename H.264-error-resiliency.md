@@ -6,6 +6,7 @@
 - divide RTP packets according to H.264 NAL units (like it is already for RFC-compliant transmission)
 - consider fetching the lavd not H.264 frames but NAL units/packets
 - consider invalidating incomplete NAL units
+- different transport (SRT/QUIC/UDT)
 
 ## Testing
 - testing data for all tests trud:/mnt/xfs/videa/New/Zeland/NZ-1080p-yuv-H.264-15M
