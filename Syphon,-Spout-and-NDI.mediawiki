@@ -19,6 +19,13 @@ You can also let UltraGrid discover available '''sources''' on a local network:
 
 (The list doesn't need to be complete - UltraGrid waits only limited amount of time to response.)
 
+=== Audio ===
+'''NDI''' video capture is capable of capturing video alongside with audio as usual:
+ uv -t ndi -s embedded -c libavcodec --audio-codec OPUS ultragrid-receiver.example.net
+
+If the ''NDI source'' is '''audio only''', it is possible to capture the audio with the NDI vidcap module even in the absence of video signal:
+ uv -t ndi:name=mic -s embedded --audio-codec OPUS ultragrid-receiver.example.net   # if "mic" is audio only NDI source, no video is sent
+
 == Display ==
 Basic usage is quite usual:
  uv -d ndi[:name=<n>] [-r embedded] <sender>
