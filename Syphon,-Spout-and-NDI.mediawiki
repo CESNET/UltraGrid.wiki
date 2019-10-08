@@ -30,6 +30,7 @@ If the ''NDI source'' is '''audio only''', it is possible to capture the audio w
 Basic usage is quite usual:
  uv -d ndi[:name=<n>] [-r embedded] <sender>
 
+Analogically to the capture, the ''NDI display'' can also playback the audio without a video.
 
 = Spout =
 
