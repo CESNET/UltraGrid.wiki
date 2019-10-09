@@ -34,9 +34,9 @@ Furthermore, you need to have nvcc (CUDA compiler) in your path (usually already
 
 == macOS ==
 
-On macOS you need to have Xcode with command line tools (need to be installed separately). Highly recommended is also to install MacPorts.
+On macOS you need to have Xcode with command line tools (need to be installed separately). Highly recommended is also to install '''MacPorts''' ('''Homebrew''', '''Fink''' or '''pkgin''' would be also fine).
 
-If you compile from GIT, that doesn't the '''configure''' script, you need additional dependencies (can be installed via MacPorts):
+If you compile from GIT, that doesn't the '''configure''' script, you need additional dependencies (can be installed eg. via MacPorts):
  sudo port install autoconf automake pkgconfig libtool
 
 == Linux ==
