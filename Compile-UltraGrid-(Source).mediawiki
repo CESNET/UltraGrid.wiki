@@ -317,17 +317,19 @@ Then, define AJA_DIRECTORY environment variable pointing to path to the SDK to t
  export AJA_DIRECTORY=${HOME}/ntv2sdklinux
 
 === macOS ===
-
+Following is not needed with current NTV2, you can skip to xcodebuild.
+--------------
 Go to ''&lt;ntv2_dir&gt;/ajalibraries/ajantv2/build''. In ''ajantv2.xcodeproj/project.pbxproj'' replace (all occurences) of
 
  CLANG_CXX_LIBRARY = "libstdc++";
 to
  CLANG_CXX_LIBRARY = "libc++";
-
+---------------
 Then
  xcodebuild -project ajantv2.xcodeproj
+ sudo rm -f /usr/local/lib/libajantv2.dylib
  sudo cp ../../../bin/ajantv2.dylib /usr/local/lib/libajantv2.dylib
- sudo ln -s /usr/local/lib/libajantv2.dylib /usr/local/lib/ajantv2.dylib
+ sudo ln -fs /usr/local/lib/libajantv2.dylib /usr/local/lib/ajantv2.dylib
 
 And set ''AJA_DIRECTORY'' to your ''NTV2SDK'', eg.: 
  export AJA_DIRECTORY=/Users/toor/ntv2sdkmac_13.0.0.79b79
