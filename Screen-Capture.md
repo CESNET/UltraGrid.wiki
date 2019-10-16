@@ -15,3 +15,12 @@ For Windows, you will need to have screen capture DirectShow filter which can be
 `uv -t `**`dshow:1`**` `<receiver>
 
 **Note:** In Windows 7 you may want to disable Aero for better performance (Start-&gt;Control panel-&gt;Appearance and Personalization-&gt;Personalization and select "Windows 7 Basic" instead of "Windows 7").
+
+### Customizing video properties
+
+The _screen-capture-recorder_ DirectShow capture filter goes with predefined frame rate 30 and also capped video dimensions. This, however, can be increased by changing values in Windows register (eg. using [regedit](https://en.wikipedia.org/wiki/Windows_Registry#Editing)) – find a key **HKEY_CURRENT_USER\Software\screen-capture-recorder** (create if unset) and in that, you can add following DWORD subkeys:
+* default_max_fps
+* capture_width
+* capture_height
+
+For more details you can refer [here](https://github.com/rdp/screen-capture-recorder-to-video-windows-free#user-content-configuration). More parameters that can be set by the _regedit_ can be found in [this Ruby source](https://github.com/rdp/screen-capture-recorder-to-video-windows-free/blob/master/configuration_setup_utility/setup_screen_tracker_params.rb#L9) (members of array Settings).
