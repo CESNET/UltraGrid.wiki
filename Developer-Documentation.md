@@ -1,10 +1,7 @@
-Development
+Documentation
 ---------
--   [[Raspberry Pi display]]
--   [[Better H.264 error resiliency|H.264 error resiliency]]
 
-Documents
----------
+-   [UltraGrid Doxygen](https://frakira.fi.muni.cz/~xpulec/ultragrid-doxygen/html/index.html)
 
 ### Packet formats
 
@@ -12,10 +9,14 @@ Documents
 -   [Auxiliary packet formats for UltraGrid](Media/Aux_pkt_fmts.pdf)
 -   [[UltraGrid packet types]]
 
-Internals
----------
+### Internals
 
 -   [[Adding new modules]]
+
+Current development topics
+---------
+-   [[Raspberry Pi display]]
+-   [[Better H.264 error resiliency|H.264 error resiliency]]
 
 API changes
 -----------
