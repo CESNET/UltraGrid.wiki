@@ -69,156 +69,38 @@ Compression
 
 Here you can see the performance of individual compression modules (encoding). For the measurement purposes, we used machine **hd2** running Ubuntu as receiver and **hd7** as sender. We used Decklink HD Extreme as grabbing cards on both sides. We used a 4k video with increasing framerate to pin down the biggest achievable that still offers fluent video experience.
 
-<table>
-<caption><strong>UYVY, 8bit</strong></caption>
-<thead>
-<tr class="header">
-<th><p>module</p></th>
-<th><p>2k</p></th>
-<th><p>4k</p></th>
-<th><p>Content</p></th>
-<th><p>HW</p></th>
-<th><p>version</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p><strong>RTDXT:DXT1</strong></p></td>
-<td><p> 150 Fps</p></td>
-<td><p> 52 Fps</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>RTDXT:DXT5_YCoCg</strong></p></td>
-<td><p> 110 Fps</p></td>
-<td><p> 38 Fps</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>cuda_DXT</strong></p></td>
-<td><p> 280 Fps</p></td>
-<td><p> 80 Fps</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>libavcodec:codec=H.264</strong></p></td>
-<td><p> 50 Fps</p></td>
-<td><p> 16 Fps</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>libavcodec:codec=H.264</strong></p></td>
-<td><p></p></td>
-<td><p> 43 Fps</p></td>
-<td><p>New Zeland 4K</p></td>
-<td><p>Intel i7-4960X</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>libavcodec:codec=H.264</strong></p></td>
-<td><p></p></td>
-<td><p> 32 Fps</p></td>
-<td><p>New Zeland 4K</p></td>
-<td><p>Intel i7-980X</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>libavcodec:codec=VP8</strong></p></td>
-<td><p></p></td>
-<td><p> 28 Fps</p></td>
-<td><p>New Zeland 4K</p></td>
-<td><p>Intel i7-4960X</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>libavcodec:codec=MJPEG</strong></p></td>
-<td><p></p></td>
-<td><p> 65 Fps</p></td>
-<td><p>New Zeland 4K</p></td>
-<td><p>Intel i7-4960X</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>JPEG:90</strong></p></td>
-<td><p> 170 Fps</p></td>
-<td><p> 45 Fps</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>JPEG:90</strong></p></td>
-<td></td>
-<td><p> 150 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>kypowall0 (i7-4770S, NV GTX 980, 4x8G DDR3@1600)</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>JPEG:90</strong></p></td>
-<td></td>
-<td><p> 137 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>hd12 (i7-4960X, 32 GB 1866 MHz DDR3, NV GTX 960)</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>JPEG:90</strong></p></td>
-<td></td>
-<td><p> 157 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>i7-5960X, DDR4@2166, NV GTX 960</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>JPEG:90</strong></p></td>
-<td></td>
-<td><p> 201 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>i7-5960X, DDR4@2166, GeForce GTX Titan Black</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>JPEG:90:8</strong></p></td>
-<td></td>
-<td><p> 207 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>i7-5960X, DDR4@2166, GeForce GTX Titan Black</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>JPEG:90:16</strong></p></td>
-<td></td>
-<td><p> 200 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>i7-5960X, DDR4@2166, GeForce GTX Titan Black</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>JPEG:90</strong></p></td>
-<td></td>
-<td><p> 178 + 146 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>i7-5960X, DDR4@2166, GeForce GTX Titan Black + NV 960</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>JPEG:90</strong></p></td>
-<td></td>
-<td><p> 92 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>bunny(2x Xeon E5-2660 v2, DDR3@1.6Ghz, GeForce GTX Titan)</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>JPEG:90</strong></p></td>
-<td></td>
-<td><p> 96 + 96 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>bunny(2x Xeon E5-2660 v2, DDR3@1.6Ghz, 2 x GeForce GTX Titan)<br />
-(utilization of both cards around 50%,<br />
-the same in previous case)</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>JPEG:90</strong></p></td>
-<td></td>
-<td><p> 130 Fps</p></td>
-<td><p>NZ (frame 2500)</p></td>
-<td><p>hdd1(i7-4930K, 780Ti,2x4GB DDR3@1333)</p></td>
-<td><p>UG v1.3-140-g08dba83</p></td>
-</tr>
-</tbody>
-</table>
+| Encoder (setting) | res   | FPS | Content | HW | Ver |
+| ----------------- | ----- | --- | ------- | -- | --- |
+| libx264           | 2160p | 43  | NZ      | H1 |     |
+| libx264           | 2160p | 32  | NZ      | H2 |     |
+| libvpx            | 2160p | 28  | NZ      | H1 |     |
+| mjpeg             | 2160p | 65  | NZ      | H1 |     |
+| gpujpeg (90)      | 2160p | 150 | NZ2500  | H3 | 1.3 |
+| gpujpeg (90)      | 2160p | 137 | NZ2500  | H4 | 1.3 |
+| gpujpeg (90)      | 2160p | 157 | NZ2500  | H5 | 1.3 |
+| gpujpeg (90)      | 2160p | 201 | NZ2500  | H6 | 1.3 |
+| gpujpeg (90:8)    | 2160p | 207 | NZ2500  | H6 | 1.3 |
+| gpujpeg (90:16)   | 2160p | 200 | NZ2500  | H6 | 1.3 |
+| gpujpeg (90)      | 2160p | 178+146 | NZ2500  | H7 | 1.3 |
+| gpujpeg (90)      | 2160p | 92  | NZ2500  | H8 | 1.3 |
+| gpujpeg (90)      | 2160p | 96+96 | NZ2500  | H9 | 1.3 |
+| gpujpeg (90)      | 2160p | 130 | NZ2500  | H10 | 1.3 |
+
+Legend:
+<dl>
+<dt>H1</dt><dd>Intel i7-4960X</dd>
+<dt>H2</dt><dd>Intel i7-980X</dd>
+<dt>H3</dt><dd>kypowall0 (i7-4770S, NV GTX 980, 4x8G DDR3@1600)</dd>
+<dt>H4</dt><dd>hd12 (i7-4960X, 32 GB 1866 MHz DDR3, NV GTX 960)</dd>
+<dt>H5</dt><dd>i7-5960X, DDR4@2166, NV GTX 960</dd>
+<dt>H6</dt><dd>i7-5960X, DDR4@2166, GeForce GTX Titan Black</dd>
+<dt>H7</dt><dd>i7-5960X, DDR4@2166, GeForce GTX Titan Black + NV 960</dd>
+<dt>H8</dt><dd>bunny(2x Xeon E5-2660 v2, DDR3@1.6Ghz, 2 x GeForce GTX Titan)
+(utilization of both cards around 50%,
+the same in previous case)</dd>
+<dt>H9</dt><dd>hdd1(i7-4930K, 780Ti,2x4GB DDR3@1333)</dd>
+<dt>1.3</dt><dd>v1.3-140-g08dba83</dd>
+</dl>
 
 ### Latency
 
