@@ -1,7 +1,7 @@
 Documentation
 ---------
 
--   [UltraGrid Doxygen](https://frakira.fi.muni.cz/~xpulec/ultragrid-doxygen/html/index.html) (re-genearted occasionally)
+-   [UltraGrid Doxygen](https://frakira.fi.muni.cz/~xpulec/ultragrid-doxygen/html/index.html)
 
 ### Packet formats
 
