@@ -85,6 +85,8 @@ Here you can see the performance of individual compression modules (encoding). F
 | gpujpeg (90)      | 2160p | 92  | NZ2500  | H8 | 1.3 |
 | gpujpeg (90)      | 2160p | 96+96 | NZ2500  | H9 | 1.3 |
 | gpujpeg (90)      | 2160p | 130 | NZ2500  | H10 | 1.3 |
+| libx264           | 1080p | 4 | NZ      | H11 | 1.5d |
+| mjpeg             | 1080p | 10 | NZ      | H11 | 1.5d |
 
 Legend:
 <dl>
@@ -95,11 +97,16 @@ Legend:
 <dt>H5</dt><dd>i7-5960X, DDR4@2166, NV GTX 960</dd>
 <dt>H6</dt><dd>i7-5960X, DDR4@2166, GeForce GTX Titan Black</dd>
 <dt>H7</dt><dd>i7-5960X, DDR4@2166, GeForce GTX Titan Black + NV 960</dd>
-<dt>H8</dt><dd>bunny(2x Xeon E5-2660 v2, DDR3@1.6Ghz, 2 x GeForce GTX Titan)
+<dt>H8</dt><dd>bunny(2x Xeon E5-2660 v2, DDR3@1.6Ghz, GeForce GTX Titan)</dd>
+<dt>H9</dt><dd>bunny(2x Xeon E5-2660 v2, DDR3@1.6Ghz, 2 x GeForce GTX Titan)
 (utilization of both cards around 50%,
 the same in previous case)</dd>
-<dt>H9</dt><dd>hdd1(i7-4930K, 780Ti,2x4GB DDR3@1333)</dd>
+<dt>H10</dt><dd>hdd1(i7-4930K, 780Ti,2x4GB DDR3@1333)</dd>
+<dt>H11</dt><dd>Via Nano U2250, 1 GB ram</dd>
 <dt>1.3</dt><dd>v1.3-140-g08dba83</dd>
+<dt>1.5d</dt><dd>1.5 (rev 3fa1a0d7)</dd>
+<dt>NZ</dt><dd>New Zealand UYVY</dd>
+<dt>NZ2500</dt><dd>New Zealand frame 2500 UYVY</dd>
 </dl>
 
 ### Latency
