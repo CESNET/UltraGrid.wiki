@@ -11,7 +11,7 @@ Documentation
 
 ### Internals
 
--   [Adding new modules](../../blob/master/ADDING-MODULES.md)
+-   [Adding new modules](../blob/master/ADDING-MODULES.md)
 
 Current development topics
 ---------
