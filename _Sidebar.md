@@ -2,7 +2,7 @@ Table of Contents
 =================
 
 * [[Homepage| Home]]
-* [[Developer Documentation|Developer-Documentation]]
+* [[Development]]
 * [[Performance]]
 * [[System requirements]]
   * [[OS Setup UltraGrid]]
