@@ -502,8 +502,9 @@ Or, to have most complete installation, you can better use
 === Windows ===
 
 ==== FFMPEG ====
+You can use directly a '''MSYS2''' package. If so, you are done, UltraGrid configure script will detect '''FFMPEG''' automatically.
 
-Download buids from [http://ffmpeg.zeranoe.com/builds/ this page], select LGPL Dev and Shared version for 32-bit Windows. Copy files from Dev in include, lib to appropriate /usr/local directories. From Shared, copy from bin DLL files to path visible to uv.exe binary (that is eg /usr/local/bin or to a directory where is UltraGrid executable)
+Alternatively you can download builds from [http://ffmpeg.zeranoe.com/builds/ this page], select '''Dev''' and '''Shared''' version for Windows 64-bit. Copy directories ''include'' and ''lib'' from '''Dev''' to  to appropriate ''/usr/local'' directories. From ''Shared'', copy DLL files from '''bin''' to path visible to uv.exe binary (that is eg. '''/usr/local/bin''' or to a directory where is UltraGrid executable).
 
 === From Source ===
 
