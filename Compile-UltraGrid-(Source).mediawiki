@@ -61,7 +61,7 @@ If applicable, requirements are in pkg-config compatible format.
 |-
 | [[Compile-UltraGrid-(Source)#Cineform|Cineform]]
 | Cineform SDK
-|
+| uuid-dev
 |
 | Requires cmake
 | no
