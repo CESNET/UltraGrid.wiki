@@ -114,7 +114,9 @@ Image is '''compatible''' (tested) with:
 * version '''1.4''' - https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4-win32.zip
 * version '''1.3''' - https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-win32.zip
 
-== macOS binaries ==
+== OS X binaries ==
+
+It is necessary to allow to open apps from unidentified developers on OS X. This requires additional steps on OS X 10.15 Catalina. See https://www.imore.com/how-open-apps-anywhere-macos-catalina-and-mojave for more details and tutorial.
 
 * '''nightly build''' - https://github.com/CESNET/UltraGrid/releases/tag/nightly
 * version '''1.5''' (8rd Oct 2018) https://github.com/CESNET/UltraGrid/releases/download/v1.5/UltraGrid-1.5.dmg
