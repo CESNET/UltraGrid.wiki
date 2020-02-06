@@ -23,3 +23,7 @@ In this setup, both reflectors are packet-retransmitting reflectors. This is onl
 `hd-rum-transcode 8M 6004 -P 5004 -c JPEG -m 9000 receiver1 -P 5004 receiver2`
 
 In this case, packet retransmission is used for receiver2. Transcoding to JPEG is performed for receiver1 and Jumbo frames are used (changing packet size is possible only when transcoding).
+
+### See also
+- [[Multipoint Setup]]
+- [[Reflector settings]]
