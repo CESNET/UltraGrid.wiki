@@ -77,3 +77,6 @@ If there is a separate host **M** that mixes the streams, commands will be:
     C$ uv -t testcard -s testcard -d gl -r alsa -c libavcodec --audio-codec OPUS M
     M$ uv -r mixer:codec=OPUS
     M$ hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M A B C
+
+## See also
+- [[Multipoint Setup]]
