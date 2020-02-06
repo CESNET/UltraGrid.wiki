@@ -48,3 +48,8 @@ Following options will be used only if '-c' parameter is set:
 -   -f <fec> - FEC that will be used for transmission.
 
 For more info refer to [[this page|Transcoding-reflector]].
+
+### See also
+- [[Multipoint Setup]]
+- [[Transcoding reflector]]
+- [[Videoconferencing Mode]]
