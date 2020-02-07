@@ -695,6 +695,8 @@ if optional path is omitted, SDK in '''src/SpoutSDK''' is supposed.
 
 == NDI ==
 === Linux ===
+'''Note:''' This instructions are for NDI 3, with NDI 4 the process may need to be modified.
+
 Obtain the [[SDK | https://www.newtek.com/ndi/sdk/]] and run the script:
  ./InstallNDISDK_v3_Linux.sh
 which creates you directory ''"NDI SDK for Linux"'' after agreeing license. Then copy headers and libs to system path:
@@ -704,7 +706,7 @@ which creates you directory ''"NDI SDK for Linux"'' after agreeing license. Then
 After that, UltraGrid should detect installed NDI.
 
 === macOS ===
-NDI installes itself usually to "/Library/NDI\ SDK\ for\ Apple/" (may differ by version). In order to avoid troubles I'd recommend to rename it to a name without spaces, eg by replacing them by underscores:
+NDI installes itself usually to "/Library/NDI SDK for Apple/" (may differ in different versions). In order to avoid problems I'd recommend to symlink it to a name without spaces, eg. by replacing them by underscores:
  sudo ln -s "/Library/NDI\ SDK\ for\ Apple/" /Library/NDI
 Sometimes links are not created, if so, run:
  cd /Library/NDI/lib/x64
