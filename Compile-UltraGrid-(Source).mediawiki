@@ -681,6 +681,18 @@ To be able to use the SAGE display, you need to run from a directory, where is p
 On OS X, you can compile in support for Syphon by downloading and installing framework (to /Library/Frameworks). UltraGrid should be then configured with following option:
  ./configure --enable-syphon
 
+== SPOUT ==
+For SPOUT you will need [https://spout.zeal.co/download-spout/ SPOUT] (SpoutSDK is located in the SPOUT installation) and installed headers (subdirectory '''SpoutSDK''' visible to compiler), dtto for LIB and DLL file.
+
+Then you need to build the actual SPOUT library with MSVC (can be found with vswhere) because the prebuilt one is for VS 2012 only:
+ MSBUILD=`/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/Installer/vswhere.exe -latest -requires Microsoft.Component.MSBuild -find 'MSBuild\**\Bin\MSBuild.exe'`
+ $MSBUILD -p:PlatformToolset=v142  -p:Configuration=Release -p:Platform=x64 SpoutSDK/VS2012
+
+And finally the UltraGrid wrapper with MSVC (which also install it to MSYS2 /usr/local paths):
+ data/scripts/build_spout64.sh [path to SPOUT build]
+
+if optional path is omitted, SDK in '''src/SpoutSDK''' is supposed.
+
 == NDI ==
 === Linux ===
 Obtain the [[SDK | https://www.newtek.com/ndi/sdk/]] and run the script:
