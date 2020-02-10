@@ -417,7 +417,7 @@ drivers and Cuda Toolkit, both can be obtained from [NVidia web
 pages](http://developer.nvidia.com/cuda-downloads) or with distro
 packages/
 
-### Compiling GPUJPEG library
+### Obtaining GPUJPEG library
 
 GPUJPEG sources are distributed as a submodule within UltraGrid GIT, run
 following command to fetch current version:
@@ -431,30 +431,19 @@ Official repository of GPUJPEG can be found here
 [here](https://github.com/CESNET/GPUJPEG). (UltraGrid submodule is
 tracked from there.)
 
-#### Linux (and macOS up to 10.13)
+#### Compile
 
 Enter the GPUJPEG directory and compile the library.
 
-`cd gpujpeg`  
-`./autogen.sh`  
-`make `  
-`make install`
+    cd gpujpeg
+    ./autogen.sh
+    make
+    make install
 
 You may wish to also run *ldconfig*. Then you can configure UltraGrid as
 usual.
 
-**Note:** On macOS there is sometimes needed to provide manually
-PKG\_CONFIG/PKG\_CONFIG\_PATH, so you can add following to your .profile
-file:
-
-`export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig `  
-`export PKG_CONFIG=/opt/local/bin/pkg-config #assuming you have pkg-config from MacPorts`
-
-#### Windows
-
-Open a gpujpeg project (inside UltraGrid source tree) in Visual Studio
-and build the library (target Release). No further steps need to be be
-done.
+More information on compilation can be found [here](https://github.com/CESNET/GPUJPEG#compile).
 
 ### Configuring UltraGrid
 
@@ -466,7 +455,7 @@ its directory to UltraGrid configuration script with
 
 `./autogen.sh --with-cuda=/opt/cuda/`
 
-You should verify if JPEG is going to be compiled from the script
+You should verify if GPUJPEG is going to be compiled from the script
 output. Look for line like this:
 
     Configuration summary:
