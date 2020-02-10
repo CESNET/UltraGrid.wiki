@@ -26,13 +26,13 @@
     + [Audio](#audio)
   * [Events](#events)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 ## Command-line arguments
-### Common
+### Common (UG \& reflector)
 <dl>
 <dt>--control-port</dt>
 <dd>Defines control port socket to be opened, if you append <b>:1</b> parameter (eg. --control-port 8000:1), it connects to previously opened socket as a client.</dd>
+<dt>--param control-accept-global</dt>
+<dd>Allow remote control (by default disabled).</dd>
 </dl>
 
 ### UltraGrid
