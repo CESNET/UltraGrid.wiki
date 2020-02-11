@@ -1,3 +1,5 @@
+**Control port API** allows runtime control of various UltraGrid parts. It opens a plain text TCP socket for the control (optionally can also connect to already opened socket).
+
 ## Table of Contents
 
 - [Command-line arguments](#command-line-arguments)
@@ -29,8 +31,8 @@
 ## Command-line arguments
 ### Common (UG \& reflector)
 <dl>
-<dt>--control-port</dt>
-<dd>Defines control port socket to be opened, if you append <b>:1</b> parameter (eg. --control-port 8000:1), it connects to previously opened socket as a client.</dd>
+<dt>--control-port &lt;port&gt;[:0|:1]</dt>
+<dd>Defines control socket port to be opened, if you append <b>:1</b> parameter (eg. --control-port 8000:1), it connects to previously opened socket as a client. If parameter is absent, dynamic port is opened (number can be viewed by pressing <b>'i'</b> in UltraGrid console).</dd>
 <dt>--param control-accept-global</dt>
 <dd>Allow remote control (by default disabled).</dd>
 </dl>
