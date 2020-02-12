@@ -63,19 +63,20 @@ command (eg. compiler). Then you can use **–prefix=/usr/local** when
 building packages. You may also need some (or all) of these environment
 variables adjusted:
 
-`` export PATH=/usr/local/bin`[ -n "$PATH" ] && echo :$PATH` ``  
-`` export CPATH=/usr/local/include`[ -n "$CPATH" ] && echo :$CPATH` ``  
-`` export LIBRARY_PATH=/usr/local/lib`[ -n "$LIBRARY_PATH" ] && echo :$LIBRARY_PATH` ``
+    export PATH=/usr/local/bin${PATH:-:$PATH}
+    export CPATH=/usr/local/include${CPATH:-:$CPATH}
+    export LIBRARY_PATH=/usr/local/lib${LIBRARY_PATH":-:$LIBRARY_PATH}
 
 ### CUDA
 
 You will need to add path to your Visual Studio installation to your
 path, eg. something like the following (VS 2012):
 
-`PATH=$PATH:/c/Program\ Files\ `\(x86\)`/Microsoft\ Visual\ Studio\ 11.0/Common7/Tools:/c/Program\ Files\ `\(x86\)`/Microsoft\ Visual\ Studio\ 11.0/Common7/IDE:/c/Program\ Files\ `\(x86\)`/Microsoft\ Visual\ Studio\ 11.0/VC/bin`
+`PATH=$PATH:/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio\ 11.0/Common7/Tools:/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio\ 11.0/Common7/IDE:/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio\ 11.0/VC/bin`
 
-Furthermore, you need to have nvcc (CUDA compiler) in your path (usually
-already so, if not, add it).
+**Note:** You may also use _vswhere_ to locate VS installation (this is the preferred alternative for VS 2017 and newer).
+
+Furthermore, you need to have nvcc (CUDA compiler) in your path (usually already so, if not, add it).
 
 ## macOS
 
@@ -140,7 +141,7 @@ If applicable, requirements are in pkg-config compatible format.
 | [SAGE](#sage) | SAGE libraries | | | | |
 | scale | gl | libgl1-mesa-dev | | | |
 | screen | none (OSX) x11 (Linux) | libx11-dev | | | |
-| SDL | sdl2 | sdl \>= 1.2.14 | libsdl2-dev | libsdl1.2-dev | SDL2-devel | SDL-devel | | |
+| SDL | sdl2 \| sdl \>= 1.2.14 | libsdl2-dev \| libsdl1.2-dev | SDL2-devel \| SDL-devel | | |
 | [SPOUT](#spout) | | | | | |
 | [Syphon](#syphon) | | | | | |
 | swmix | gl | libgl1-mesa-dev | | | |
@@ -159,7 +160,7 @@ from AJA called NTV2. More specific, file **libajantv2.a** need to be
 compiled. Also, set environment variable AJA\_DIRECTORY to path to SDK
 location:
 
-`cd ~/ntv2sdklinux_14.2.0.6/ajalibraries/ajantv2`  
+`cd ~/ntv2sdklinux_14.2.0.6/ajalibraries/ajantv2`
 `make`
 
 You may want to also build a driver:
@@ -333,7 +334,7 @@ command-line shell (Command Prompt or PowerShell) only by substituting
 path separators.
 
 `/c/Program\ Files/CMake/bin/cmake -DBUILD_STATIC=false -G "Visual Studio 15 2017" -A x64 .`  
-`/c/Program\ Files\ `\(x86\)`/Microsoft\ Visual\ Studio/2017/Community/MSBuild/15.0/Bin/MSBuild.exe CineFormSDK.sln -property:Configuration=Release`
+`/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/2017/Community/MSBuild/15.0/Bin/MSBuild.exe CineFormSDK.sln -property:Configuration=Release`
 
 ## Conference
 
@@ -739,7 +740,7 @@ file.
 Then you need to build the actual SPOUT library with MSVC (can be found
 with vswhere) because the prebuilt one is for VS 2012 only:
 
-``MSBUILD=`/c/Program\ Files\ ``\(x86\)`` /Microsoft\ Visual\ Studio/Installer/vswhere.exe -latest -requires Microsoft.Component.MSBuild -find 'MSBuild\**\Bin\MSBuild.exe'` ``  
+`MSBUILD=/c/Program\ Files\ \(x86\) /Microsoft\ Visual\ Studio/Installer/vswhere.exe -latest -requires Microsoft.Component.MSBuild -find 'MSBuild\**\Bin\MSBuild.exe'`  
 `$MSBUILD -p:PlatformToolset=v142  -p:Configuration=Release -p:Platform=x64 SpoutSDK/VS2012`
 
 And finally the UltraGrid wrapper with MSVC (which also install it to
@@ -989,7 +990,7 @@ MacPort QT distribution now.
 To use static QT, it is needed to be however compiled from source (see
 [Building static QT](https://wohlsoft.ru/pgewiki/Building_static_Qt_5)):
 
-`wget `<https://download.qt.io/archive/qt/5.11/5.11.2/single/qt-everywhere-src-5.11.2.tar.xz>` # or use a newer version`  
+`wget https://download.qt.io/archive/qt/5.11/5.11.2/single/qt-everywhere-src-5.11.2.tar.xz # or use a newer version`  
 `tar xJf qt-everywhere-src-5.11.2.tar.xz`  
 `cd qt-everywhere-src-5.11.2`  
 `./configure -static -release -nomake examples -opensource -confirm-license -opengl`  
