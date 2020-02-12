@@ -160,7 +160,7 @@ from AJA called NTV2. More specific, file **libajantv2.a** need to be
 compiled. Also, set environment variable AJA\_DIRECTORY to path to SDK
 location:
 
-`cd ~/ntv2sdklinux_14.2.0.6/ajalibraries/ajantv2`
+`cd ~/ntv2sdklinux_14.2.0.6/ajalibraries/ajantv2`  
 `make`
 
 You may want to also build a driver:
