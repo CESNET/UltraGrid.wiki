@@ -32,7 +32,7 @@
 ### Common (UG \& reflector)
 <dl>
 <dt>--control-port &lt;port&gt;[:0|:1]</dt>
-<dd>Defines control socket port to be opened, if you append <b>:1</b> parameter (eg. --control-port 8000:1), it connects to previously opened socket as a client. If parameter is absent, dynamic port is opened (number can be viewed by pressing <b>'i'</b> in UltraGrid console).</dd>
+<dd>Defines control socket port to be opened. If <b>:1</b> is appended (eg. --control-port 8000<b>:1</b>), it connects to previously opened socket on localhost as a client (<b>:0</b>, default, starts a server mode). If parameter is absent, dynamic port is opened in a server mode (number can be viewed by pressing <b>'i'</b> in UltraGrid console).</dd>
 <dt>--param control-accept-global</dt>
 <dd>Allow remote control (by default disabled).</dd>
 </dl>
