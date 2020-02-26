@@ -115,7 +115,7 @@ If applicable, requirements are in pkg-config compatible format.
 | ALSA | alsa | libasound-dev | alsa-lib-devel | | |
 | avfoundation | AV Foundation Kit Framework (preinstalled in OS X) | | | | |
 | [BitFlow](#bitflow) | BitFlow SDK | | | | yes        |
-| [Bluefish444](#bluefish444) | bluefish444 SDK | | | | yes        |
+| [Bluefish444](#bluefish-444) | bluefish444 SDK | | | | yes        |
 | [Cineform](#cineform) | Cineform SDK  | uuid-dev |              | Requires cmake | no |
 | Comprimato J2K | [UltraJ2K](https://comprimato.com/products/comprimato-jpeg2000) | | | expects libs/headers in common path | yes |
 | [Conference](#conference) | OpenCV | libopencv-dev | opencl-devel |     | no         |
@@ -269,14 +269,12 @@ SDK](http://bluefish444.com/support/downloads.html) for in your system.
 Extract the archive and then execute following command in extracted
 directory:
 
-`cd apis/BlueVelvet`  
+`cd apis/BlueVelvetC/lin`  
 `make install`  
-`cd ../BlueHancUtils`  
-`make install`
 
 Then export path to the the SDK directory, eg.:
 
-`export BLUE_LATEST_SDK=$HOME/EpochLinuxDriver_V5_11_0_19`
+`export BLUE_LATEST_SDK=$HOME/Bluefish_linux_driver_6_0_1_21`
 
 After that, UltraGrid configure script should report support for
 BlueFish cards.
