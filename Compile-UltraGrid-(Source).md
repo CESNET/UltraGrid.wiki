@@ -290,14 +290,14 @@ First you need to init and update git submodules
 Before building Ultragrid you need to build the static Cineform library.
 You may need to install uuid-dev package for this to work.
 
-`cd cineform-sdk/ && cmake . && make CFHDCodecStatic`
+`cd cineform-sdk && cmake . && make CFHDCodecStatic`
 
 If the compilation succeeds the file libCFHDCodec.a should appear in the
-cineform-sdk directory. After this, you can compile Ultragrid with
+cineform-sdk directory. After this, you can compile UltraGrid with
 
-`./autogen --enable-cineform && make`
+`./autogen.sh --enable-cineform && make`
 
-### Windows
+### Windows (using GUI)
 
 On Windows Cineform needs to be compiled as a dynamic library with MSVC.
 For this you need to install CMake and Visual Studio (tested on 2017).
@@ -324,15 +324,17 @@ After this you can compile Ultragrid with the --enable-cineform option.
 Keep in mind that you need to have the CFHDCodec.dll in PATH or in the
 executable directory.
 
-#### MSYS2 or cmd/PS
+### Windows (CLI - MSYS2 or cmd/PS)
 
 From the MSYS2 environment, the project can be build with following
 commands. Similarly this commands can be used in a normal Windows
 command-line shell (Command Prompt or PowerShell) only by substituting
 path separators.
 
-`/c/Program\ Files/CMake/bin/cmake -DBUILD_STATIC=false -G "Visual Studio 15 2017" -A x64 .`  
-`/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/2017/Community/MSBuild/15.0/Bin/MSBuild.exe CineFormSDK.sln -property:Configuration=Release`
+    CMAKE=`/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/Installer/vswhere.exe -latest -find **\\Bin\\CMake.exe`
+    MSBUILD=`/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/Installer/vswhere.exe -latest -requires Microsoft.Component.MSBuild -find MSBuild\\**\\Bin\\MSBuild.exe`
+    $CMAKE -DBUILD_STATIC=false -A x64 .
+    $MSBUILD CineFormSDK.sln -property:Configuration=Release`
 
 ## Conference
 
