@@ -754,13 +754,10 @@ if optional path is omitted, SDK in **src/SpoutSDK** is supposed.
 
 ### Linux
 
-**Note:** This instructions are for NDI 3, with NDI 4 the process may
-need to be modified.
-
 Obtain the [ <https://www.newtek.com/ndi/sdk/>](SDK "wikilink") and run
 the script:
 
-`./InstallNDISDK_v3_Linux.sh`
+`./InstallNDISDK_v4_Linux.sh`
 
 which creates you directory *"NDI SDK for Linux"* after agreeing
 license. Then copy headers and libs to system path:
