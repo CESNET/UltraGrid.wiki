@@ -7,14 +7,8 @@ We have successfully tested and used following I/O devices:
 
 <!-- -->
 
--   BlackMagic Design DeckLink 4K Extreme
--   BlackMagic Design DeckLink HD Extreme 3D+
--   BlackMagic Design DeckLink Mini Monitor/Recorder
--   BlackMagic Design DeckLink Pro HD PCIe
--   BlackMagic Design DeckLink Quad
--   BlackMagic Design Intensity/Intensity Pro/Intensity Shuttle
--   BlackMagic Design MultiBridge PCIe
--   BlackMagic UltraStudio Pro/Thunderbolt
+-   BlackMagic Design DeckLink (4K Extreme, HD Extreme 3D+, Mini Monitor/Recorder, Pro HD PCIe, Quad,  Intensity/Intensity Pro/Intensity Shuttle, MultiBridge PCIe, 8K Pro)
+-   BlackMagic UltraStudio Pro/Thunderbolt, 4K, HD Mini
 
 <!-- -->
 
