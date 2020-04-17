@@ -12,8 +12,7 @@ A ---------------- B NAT --- B
 A IP (pub)      NAT IP (pub)   B IP (private)
 </pre>
 
-
-Follows the setup of both machines.
+This approach utilizes a concept of [UDP hole punching](https://en.wikipedia.org/wiki/UDP_hole_punching). Follows the setup of both machines.
 
 ## Behind NAT
 If we act in a **full-duplex** way (both sender and receiver), you can use simply:
