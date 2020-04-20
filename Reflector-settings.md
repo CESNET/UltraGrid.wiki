@@ -12,17 +12,18 @@ where 8M is buffer size and 5004 port (default UltraGrid video port). For audio 
 
 ### Hd-rum-transcode
 
-The other reflector, called **hd-rum-transcode**, is more powerful. It is capable of transcoding the received video as well as simply retransmitting packets (in a similar way as hd-rum does). Transcoding occurs when **-c** parameter is specified in host options. Usage is:
+The other reflector, called **hd-rum-transcode**, is more powerful. It is capable of transcoding the received _video_ as well as simply retransmitting packets (in a similar way as hd-rum does). Transcoding occurs when **-c** parameter (compression) is specified in host options. Usage is:
 
-`hd-rum-transcode <global_opts> 8M 5004 <host1_opts> <host1> <host2_opts> <host2> ... <hostn_opts> <hostn>`
+    hd-rum-transcode <global_opts> 8M 5004 <host1_opts> <host1> <host2_opts> <host2> ... <hostn_opts> <hostn>
 
-**Note:** As for legacy hd-rum, _hd-rum-transcode_ only retransmits/transcodes selected port (here 5004). Because UltraGrid uses different ports for video and audio (5004 and 5006 by default, <vport>+2 for audio in general), reflector needs to be run for both, therefore one instance for video and the other for audio. For audio, it must be run in retransmitting mode.
+**Note:** As for legacy hd-rum, _hd-rum-transcode_ only retransmits/transcodes selected port (here 5004). Because UltraGrid uses different ports for video and audio (5004 and 5006 by default, <vport>+2 for audio in general), reflector needs to be run for both, therefore one instance for video and the other for audio.
+
+**Note 2:** Transcoding is currently not supported for the _audio_, so the reflector must be run in retransmitting mode.
 
 Sample usage is:
 
-`hd-rum-transcode 8M 5004 -c libavcodec:codec=H.264 receiver1 receiver2 -m 9000 -c jpeg receiver3 # video`
-
-`hd-rum-transcode 8M 5006 receiver1 receiver2 receiver3 # audio`
+    hd-rum-ranscode 8M 5004 -c libavcodec:codec=H.264 receiver1 receiver2 -m 9000 -c jpeg receiver3 # video
+    hd-rum-transcode 8M 5006 receiver1 receiver2 receiver3    # audio
 
 In this setup, first two arguments are mandatory with following meaning:
 
