@@ -36,8 +36,7 @@ are listed below.
 For compilation under Windows, you will need to use **MinGW** or
 **MinGW-w64** (the latter one is recommended). Visual Studio with MSVC
 will not run out-of-box. Strongly recommended is the use of **MSYS2**
-environment (although not necessary). Windows implementation of
-**pthreads** is also needed.
+environment (although not necessary). **Winpthreads** is also needed (already included in MinGW-w64).
 
 ### Build environment
 
@@ -70,24 +69,24 @@ variables adjusted:
 ### CUDA
 
 You will need to add path to your Visual Studio installation to your
-path, eg. something like the following (VS 2012):
+path, eg. something like the following (VS 2019):
 
-`PATH=$PATH:/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio\ 11.0/Common7/Tools:/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio\ 11.0/Common7/IDE:/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio\ 11.0/VC/bin`
+    PATH=$PATH:/C/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/2019/Community/VC/Tools/MSVC/14.24.28314/bin/Hostx64/x64/
 
-**Note:** You may also use _vswhere_ to locate VS installation (this is the preferred alternative for VS 2017 and newer).
+**Note:** You may also use _vswhere_ to locate VS installation (this is the preferred alternative for VS 2017 and newer), see [here](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/Windows/find_msvc.ps1).
 
 Furthermore, you need to have nvcc (CUDA compiler) in your path (usually already so, if not, add it).
 
 ## macOS
 
 On macOS you need to have Xcode with command line tools (need to be
-installed separately). Highly recommended is also to install
-**MacPorts** (**Homebrew**, **Fink** or **pkgin** would be also fine).
+installed separately). Recommended is also to install
+**Homebrew** (or any of **MacPorts**, **Fink** and **pkgin**).
 
 If you compile from GIT, that doesn't the **configure** script, you need
-additional dependencies (can be installed eg. via MacPorts):
+additional dependencies (can be installed via Homebrew):
 
-`sudo port install autoconf automake pkgconfig libtool`
+`brew install autoconf automake pkgconfig libtool`
 
 ## Linux
 
@@ -107,16 +106,16 @@ and of course if you are cloning from GIT:
 
 # Modules
 
-If applicable, requirements are in pkg-config compatible format.
+This section lists dependencies for **optional** UltraGrid modules and instructions how to install that dependencies and configure UltraGrid. When content with the selection, continue to [Compile section](#compiling-ultragrid).
 
-| Module | Required libraries | Ubuntu packages | Fedora packages | Notes | Non-free\* |
+| Module | Required libraries¹ | Ubuntu packages | Fedora packages | Notes | Non-free² |
 | ------ | ------------------ | --------------- | --------------- | ----- | ---------- |
 | [AJA](#aja) | AJA SDK       |                 |                 |       | yes        |
 | ALSA | alsa | libasound-dev | alsa-lib-devel | | |
 | avfoundation | AV Foundation Kit Framework (preinstalled in OS X) | | | | |
 | [BitFlow](#bitflow) | BitFlow SDK | | | | yes        |
 | [Bluefish444](#bluefish-444) | bluefish444 SDK | | | | yes        |
-| [Cineform](#cineform) | Cineform SDK  | uuid-dev |              | Requires cmake | no |
+| [Cineform](#cineform) | Cineform SDK  | uuid-dev (dependency) |              | Requires cmake | no |
 | Comprimato J2K | [UltraJ2K](https://comprimato.com/products/comprimato-jpeg2000) | | | expects libs/headers in common path | yes |
 | [Conference](#conference) | OpenCV | libopencv-dev | opencl-devel |     | no         |
 | CUDA DXT | CUDA | nvidia-cuda-toolkit | | | |
@@ -148,7 +147,9 @@ If applicable, requirements are in pkg-config compatible format.
 | UYVY | CUDA | nvidia-cuda-toolkit | | | |
 | V4L2 | libv4l2 libv4lconvert | libv4l-dev | libv4l-devel | | |
 
-\* For modules marked as a non-free you shall obtain SDK from vendor by
+**¹** If applicable, requirements are in pkg-config compatible format.
+
+**²** For modules marked as a non-free you shall obtain SDK from vendor by
 yourself.
 
 ## AJA
