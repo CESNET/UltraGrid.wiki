@@ -4,9 +4,9 @@
 
  ./uv [arguments]
 
-On '''macOS''', you can also run UltraGrid from the ''application bundle''. Bundle creation is described [[Setup-UltraGrid-(MacOS-X-source)#creating-application-bundle|here]]. If running from bundle, use whole path to the binary inside the bundle:
+On '''macOS''', you can also run UltraGrid from the ''application bundle''. Bundle creation is described [[Setup-UltraGrid-(MacOS-X-source)#creating-application-bundle|here]]. If [[Running UltraGrid from macOS bunde|running from bundle]], use whole path to the binary inside the bundle:
 
- <path_to>/uv.app/Contents/MacOS/uv
+ <path_to>/uv-qt.app/Contents/MacOS/uv
 
 where '''&lt;path_to&gt;''' may be '.' (a dot) only or any absolute/relative path to the bundle.
 
