@@ -912,7 +912,7 @@ command-line, use this command:
 If you build UltraGrid with GUI, you can use Makefile target
 **gui-bundle** (UltraGrid needs to be configured to compile the GUI, see
 [Compile UltraGrid
-(Source)\#QT](Compile_UltraGrid_\(Source\)#QT "wikilink")), which
+(Source)\#QT](Compile-UltraGrid-\(Source\)#QT "wikilink")), which
 creates an application bundle *gui/QT/uv-qt.app*. Because this is a
 normal GUI app, it can be executed normally by clicking in Finder (if
 moved to Applications).
