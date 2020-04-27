@@ -905,7 +905,7 @@ installed, *bundle-nolib* doesn't.
 This creates bundle uv.app. To run UltraGrid from bundle via
 command-line, use this command:
 
-<path_to>`/uv.app/Contents/MacOS/uv [params]`
+`<path_to>/uv.app/Contents/MacOS/uv [params]`
 
 ### GUI
 
@@ -915,7 +915,9 @@ If you build UltraGrid with GUI, you can use Makefile target
 (Source)\#QT](Compile-UltraGrid-\(Source\)#QT "wikilink")), which
 creates an application bundle *gui/QT/uv-qt.app*. Because this is a
 normal GUI app, it can be executed normally by clicking in Finder (if
-moved to Applications).
+moved to Applications), eg.:
+
+`mv gui/QT/uv-qt.app /Applications`
 
 Furthermore, there exists also a target **osx-gui-dmg** that creates
 from the GUI bundle a DMG file.
@@ -988,12 +990,12 @@ MacPort QT distribution now.
 To use static QT, it is needed to be however compiled from source (see
 [Building static QT](https://wohlsoft.ru/pgewiki/Building_static_Qt_5)):
 
-`wget https://download.qt.io/archive/qt/5.11/5.11.2/single/qt-everywhere-src-5.11.2.tar.xz # or use a newer version`  
-`tar xJf qt-everywhere-src-5.11.2.tar.xz`  
-`cd qt-everywhere-src-5.11.2`  
-`./configure -static -release -nomake examples -opensource -confirm-license -opengl`  
-`make -j 6`  
-`sudo make install`
+    wget https://download.qt.io/archive/qt/5.11/5.11.2/single/qt-everywhere-src-5.11.2.tar.xz # or use a newer version
+    tar xJf qt-everywhere-src-5.11.2.tar.xz
+    cd qt-everywhere-src-5.11.2
+    ./configure -static -release -nomake examples -opensource -confirm-license -opengl
+    make -j 6
+    sudo make install
 
 UltraGrid needs to add option *--enable-qt-static* in order to use
 correct link flags (otherwise eg. libqtpcre2 may be omitted):
