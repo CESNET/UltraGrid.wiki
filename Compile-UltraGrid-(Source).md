@@ -816,7 +816,7 @@ detected and are going to be included. If so, compile UltraGrid:
 `make`
 
 If no error has occured, the compilation is complete and UltraGrid is
-ready to run. If [bundling](#bundling) is not needed, you can jump to [Running UltraGrid](../Running-UltraGrid).
+ready to run. If [bundling](#bundling) is not needed, you can jump to [Running UltraGrid](Running-UltraGrid).
 
 ## Cross-compile (for Windows on Linux)
 
