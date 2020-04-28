@@ -1,9 +1,10 @@
-For source distribution, you have to compile _UltraGrid_ by yourself.
-Prior to compiling UltraGrid, you need to setup a build environment
-and satisfy dependencies for individual modules you want to compile with UltraGrid.
+For source distribution, you have to compile **UltraGrid** by yourself.
+Prior to compiling UltraGrid, you need to [setup](#prerequisites) a _build environment_
+and [satisfy dependencies](#modules) for those _modules_, that you want to compile with UltraGrid.
 
-Instructions for the setting of optional modules and UltraGrid itself
-are listed below.
+If you want to use UltraGrid only locally, after the [Compilation step](#compiling-ultragrid) you may be able to directly run UltraGrid. If you want to distribute UltraGrid (or run on another computer), you should follow the [Bundling](#bundling) instructions (this is recommended for macOS in any case).
+
+There is also a extra section dedicated [GUI compilation](#gui).
 
 # TOC
 - [Prerequisites](#prerequisites)
@@ -806,16 +807,16 @@ Make sure that configure is able to find the library
 Once all above is done, based on your preferences, run the configuration
 script:
 
-`cd ultragrid`  
-`./autogen.sh`
+    cd ultragrid
+    ./autogen.sh           # optional args may follow
 
 Here you can check whether all the features you have selected were
 detected and are going to be included. If so, compile UltraGrid:
 
 `make`
 
-If no error has occured, the compilation is complete and ultragrid is
-ready to run.
+If no error has occured, the compilation is complete and UltraGrid is
+ready to run. If [bundling](#bundling) is not needed, you can jump to [Running UltraGrid](../Running-UltraGrid).
 
 ## Cross-compile (for Windows on Linux)
 
@@ -836,12 +837,11 @@ Notes:
 
 # Bundling
 
-Distributions in *macOS* and *Windows* usually includes adding
-(non-standard) libraries into a bundle (macOS) or a running directory
-(Windows). Without that, resulting executable may not be portable
-because of missing dependencies. In *Linux* the situation is different -
-you may either distribute either a package or use AppImage. The second
-variant resembles the remaining 2 platforms.
+Distributions in *macOS*, *Linux* and *Windows* usually includes adding
+(non-system) libraries into a _bundle_ (macOS), a _running directory_
+(Windows) or a _AppImage_ (Linux). Without that, resulting executable may not be portable
+because of missing dependencies. For *Linux*, another option is to use a distribution
+package, which will, however, not be described here.
 
 ## Linux
 
