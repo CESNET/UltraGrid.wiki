@@ -1,6 +1,6 @@
-For source distribution, you have to compile UltraGrid by yourself.
-Prior to compiling UltraGrid, you need to satisfy dependencies for
-individual modules you want to compile with UltraGrid.
+For source distribution, you have to compile _UltraGrid_ by yourself.
+Prior to compiling UltraGrid, you need to setup a build environment
+and satisfy dependencies for individual modules you want to compile with UltraGrid.
 
 Instructions for the setting of optional modules and UltraGrid itself
 are listed below.
@@ -853,17 +853,17 @@ use plugins:
 
 `./autogen.sh --enable-plugins`
 
-Then make a directory (AppDir). Use it as a dest dir of make:
+Then make a directory (we will use _AppDir_ below). Use it as a dest dir of make:
 
-`make DESTDIR=`<AppDir>` install`
+`make DESTDIR=AppDir install`
 
-Copy libraries to \<AppDir\>/lib (eg. using ldd on **uv** executable).
+Copy libraries to _AppDir/lib_ (eg. using ldd on **uv** executable).
 **Do not bundle** glibc libraries (eg. listed
 [here](https://gitlab.com/probono/platformissues#glibc)) except
 *libnsl.so.1* (which Fedora 28 doesn't distribute by default). You may
 also consider removing other libraries mentioned at that page.
 
-Create *\<AppDir\>/AppRun*, eg.:
+Create *AppDir/AppRun*, eg.:
 
     #!/bin/sh
     DIR=`dirname $0
@@ -873,16 +873,19 @@ Create *\<AppDir\>/AppRun*, eg.:
 Supply *icon* and *.desktop* file (can be taken from UltraGrid *data*
 directory):
 
-`cp data/ultragrid.png $APPDIR/ultragrid.png`  
-`cp data/uv-qt.desktop $APPDIR/ultragrid.desktop`
+`cp data/ultragrid.png AppDir/ultragrid.png`  
+`cp data/uv-qt.desktop AppDir/ultragrid.desktop`
 
 At last, call *appimagetool* from
 [AppImageKit](https://github.com/AppImage/AppImageKit/) to the
-*\<AppDir\>*.
+*AppDir*:
+
+`appimagetool AppDir UltraGrid.AppImage`
 
 **References:**
 1. https://github.com/AppImage/AppImageKit/wiki/Creating-AppImages
 2. https://gitlab.com/probono/platformissues
+3. https://github.com/CESNET/UltraGrid/blob/master/data/scripts/Linux-AppImage/create-appimage.sh
 
 ## macOS
 
@@ -913,7 +916,11 @@ If you build UltraGrid with GUI, you can use Makefile target
 **gui-bundle** (UltraGrid needs to be configured to compile the GUI, see
 [Compile UltraGrid
 (Source)\#QT](Compile-UltraGrid-\(Source\)#QT "wikilink")), which
-creates an application bundle *gui/QT/uv-qt.app*. Because this is a
+creates an application bundle *gui/QT/uv-qt.app*:
+
+`make gui-bundle`
+
+Because this is a
 normal GUI app, it can be executed normally by clicking in Finder (if
 moved to Applications), eg.:
 
@@ -952,7 +959,9 @@ compile UG with GUI support:
 
 and then:
 
-`make gui/QT/uv-qt`
+`make`
+
+The GUI will be created in **gui/QT/uv-qt.app**.
 
 The GUI itself can be built also alone which is, however, not
 recommended (preview will be disabled):
@@ -974,20 +983,14 @@ tested.
 
 #### Dynamic Linking
 
-You may be able to use QT from MacPorts, those are dynamic libraries
-which impose problems when deploying (**UltraGrid** Makefile with
-**dylibbundler** doesn't handle that) and must be solved manually.
-
-There exists a program **macdeployqt** (distributed with QT) which
-should handle the deployment.
-
-**TODO:** Not tested, ideally this should be added to Makefile.
-*macdeployqt*, however, doesn't currently look like to be included in
-MacPort QT distribution now.
+You may be able to use Qt from Homebrew or MacPorts. Provided that there is
+a program **macdeployqt** (distributed with QT) and **dylibbundler** present,
+UltraGrid should handle the deployment automatically if make called is called
+with a _gui-bundle_ target.
 
 #### Static Linking
 
-To use static QT, it is needed to be however compiled from source (see
+To use static QT, it is needed to be compiled from source (see
 [Building static QT](https://wohlsoft.ru/pgewiki/Building_static_Qt_5)):
 
     wget https://download.qt.io/archive/qt/5.11/5.11.2/single/qt-everywhere-src-5.11.2.tar.xz # or use a newer version
