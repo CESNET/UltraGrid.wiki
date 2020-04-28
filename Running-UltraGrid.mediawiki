@@ -10,7 +10,7 @@ On '''macOS''', you can also run UltraGrid from the ''application bundle''. Bund
 
 where '''&lt;path_to&gt;''' may be '.' (a dot) only or any absolute/relative path to the bundle.
 
-To run an '''AppImage''' on Linux, make sure you [[Install-UltraGrid#AppImage|make it executable]]. Last but not least option is to use the '''UltraGrid GUI'''.
+To run an '''AppImage''' on Linux, make sure you [[Install-UltraGrid#AppImage|make it executable]]. Last but not least option is to use the [[Running-UltraGrid#GUI|UltraGrid GUI]].
 
 = Basics =
 Any specific sender-receiver connection can be established by appending parameters to the ./uv command.
@@ -134,3 +134,25 @@ You should now be able to establish a basic non-HD connection. For Audio, HD, 4K
 * [[Video Postprocessors]]
 * [[Video Switcher]]
 * [[Videoconferencing Mode]]
+
+= GUI =
+== Invoking the GUI ==
+First step is to invoke the '''UltraGrid GUI'''. This differs whether or not you are running it from a ''command prompt'' or a OS GUI (usually a file manager).
+
+When run from a '''command prompt''' you will need to specify the path for the executable, this is usually something like:
+
+ $ gui/QT/uv-qt                                      # running from UltraGrid build directory
+ $ gui/QT/uv-qt.app/Contents/MacOS/uv-qt             # ditto, in macOS
+ $ .\uv-qt.exe                                       # Windows PowerShell, UltraGrid Windows distribution
+ $ ./UltraGrid.AppImage                              # Linux AppImage
+ $ /Volumes/ULTRAGRID/uv-qt.app/Contents/MacOS/uv-qt # downloaded and mounted macOS DMG
+
+When you compiled UltraGrid with GUI by yourself and don't have UltraGrid binary available in a ''system-wide'' path, you will need to pass the path with ''--with-uv'' parameter:
+
+ $ gui/QT/uv-qt --with-uv bin/uv
+ $ gui/QT/uv-qt.app/Contents/MacOS/uv-qt --with-uv bin/uv   # in macOS
+
+If running via a '''OS GUI''' (a file manager), you will perhaps invoke the ''UltraGrid GUI'' as usual (by double-clicking etc.). This requires either officially distributed UltraGrid, or refer to [[Compile-UltraGrid-(Source)#bundling|bundling]] for homemade builds.
+
+== UltraGrid GUI Usage ==
+See [[UltraGrid GUI Usage]].
