@@ -906,7 +906,7 @@ You can also use
 which doesn’t include libraries in that bundle (in that case the bundle
 won’t probably run on another Mac).
 
-**Note:** target *bundle* command requires **dylibbundler** to be
+**Note:** target *bundle* command requires **dylibbundler** (see the prerequisite [above](Compile-UltraGrid-(Source)#macos)) to be
 installed, *bundle-nolib* doesn't.
 
 This creates bundle uv.app. To run UltraGrid from bundle via
