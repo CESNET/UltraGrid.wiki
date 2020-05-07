@@ -2,6 +2,8 @@ When using _network protocol_ **SDP** or **RTSP**, UltraGrid uses _RTP_ as norma
 1. codecs are packed according to the RFCs (that however limits available codecs that can be used - _H.264_ for video and _OPUS_ or _PCMU_ for audio)
 2. descriptive SDP file is produced - depending on the protocol used it is provided either as a file (or with a HTTP server) or utilized within a RTSP session
 
+**Note:** Current implementation is able to handle *only one* receiver at the same time. To process multiple receivers, check [Use Cases](Use-cases).
+
 ## RTSP
 
 RTSP server can be run with following commands:
