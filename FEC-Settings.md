@@ -3,8 +3,9 @@ recognized automatically with receiver. All schemes can be used for
 video while first one (multiplied stream) is eligible also for audio.
 
 For high-bitrate video (uncompressed, JPEG, DXT) it is usually a good
-idea to use LDGM. For lower bitrate video (H.264/HEVC) it is advisable
-to use Reed-Solomon.
+idea to use *LDGM*. For lower bitrate video (H.264/HEVC) it is advisable
+to use *Reed-Solomon*. In other words, in the range 50-100 Mbps, both options
+can be considered, for less Reed-Solomon while for more LDGM would be suitable.
 
 # Table of Contents
 
