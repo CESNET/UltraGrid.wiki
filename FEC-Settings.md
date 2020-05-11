@@ -9,6 +9,7 @@ can be considered, for less Reed-Solomon while for more LDGM would be suitable.
 
 # Table of Contents
 
+- [General](#general)
 - [Interleaved multiplied stream](#interleaved-multiplied-stream)
 - [LDGM](#ldgm)
   * [Selecting encoding device](#selecting-encoding-device)
