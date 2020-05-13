@@ -118,7 +118,8 @@ Image is '''compatible''' (tested) with:
 
 For version 1.5 and below, it is necessary to allow to open apps from unidentified developers on macOS. This requires additional steps on macOS 10.15 Catalina. See https://www.geekrar.com/how-to-allow-third-party-apps-install-on-macos-catalina/ for more details and tutorial.
 
-* '''continuous build''' - https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous.dmg
+* '''continuous build''' [https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous.dmg UltraGrid-continuous.dmg] - most recent build
+* '''alternative build''' [https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-nightly-alt.dmg UltraGrid-nightly-alt.dmg] - also current build, intended systems with older macOS versions
 * version '''1.5''' (8rd Oct 2018) https://github.com/CESNET/UltraGrid/releases/download/v1.5/UltraGrid-1.5.dmg
 * version '''1.4''' (31st Mar 2017) [https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4.dmg UltraGrid-1.4.dmg]
 * version '''1.3''' (23rd Dec 2014) [https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-OSX.dmg UltraGrid-1.3-OSX.dmg]
