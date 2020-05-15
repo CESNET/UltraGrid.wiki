@@ -3,6 +3,23 @@ Overview
 
 This guide explains how to embed RTMP and/or HLS stream protocols coming from UltraGrid inside a web page.
 
+Table of Contents
+-----------------
+- [Setting up](#setting-up)
+- [UltraGrid](#ultragrid)
+- [Nginx](#nginx)
+  * [nginx.conf](#nginxconf)
+- [FFMPEG](#ffmpeg)
+  * [RTSP source](#rtsp-source)
+  * [SDP/HTTP source](#sdphttp-source)
+  * [SDP source](#sdp-source)
+- [HTML](#html)
+- [Streaming](#streaming)
+  * [UltraGrid](#ultragrid-1)
+  * [FFMPEG](#ffmpeg-1)
+- [Troubleshooting](#troubleshooting)
+  * [Latency](#latency)
+
 Setting up
 ==========
 
@@ -205,5 +222,8 @@ Troubleshooting
 ===============
 
 Due to performance issues, ffmpeg may suffer RTP missed packets. If it's the case, is strongly recommended to use a lower x264 preset (i.e.: ultrafast, superfast,...) in order to decrease computational cost.
+
+## Latency
+To reduce FFmpeg *input* latency, an option `-probesize` may be considered, see [here](https://obsproject.com/forum/threads/0-delay-stream-to-ffplay-ffmpeg-required.106048/) for more details.
 
 If more troubleshooting is of interest to be added don't hesitate on contacting us.
