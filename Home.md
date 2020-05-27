@@ -20,5 +20,5 @@ Features
 -   Support for **system audio**, **JACK** or **SDI**-embedded sound
 -   **3D** support, **encryption** support, **10/12 bit** depth video support (including *RGB* and *4:4:4* subsampling)
 -   Flexible [RTP-based format](http://www.sitola.cz/files/4K-packet-format.pdf) for up to 8K video or standard **SDP**/**RTSP** source
--   Support for **multicast**, included **packet reflectors** for multi-point distribution
+-   Support for **multicast**, included **packet reflectors** for application-level multi-point distribution
 -   for list of recent changes in UltraGrid code see [here](https://github.com/CESNET/UltraGrid/commits/master)
