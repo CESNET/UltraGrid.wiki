@@ -9,18 +9,15 @@ UltraGrid is open-source software, distributed under BSD license - we're interes
 Features
 --------
 
--   As low as 83ms end-to-end latency
--   Support for various video standards (PAL/NTSC, HD, 2K, 4K - both tiled and untiled)
--   SAGE support
--   OpenGL and SDL software displays
--   GLSL-based DXT compression
--   CUDA accelerated JPEG compression
--   Libavcodec-backed compressions (H.264/HEVC) including HW acceleration
--   Runs on macOS, Windows, and various Linux distributions
--   Support for various [[SDI and HDMI cards|Tested-cards]] (AJA, BlackMagic, BlueFish444, Deltacast, DVS), generic capture APIs (DShow, AVFoundation, V4L2), and computer screen capture
--   Support for system audio, JACK or SDI-embeeded sound
--   Dual-link transmission mode (sending via two different routs to achieve larger bandwidth)
--   [iHDTV](http://www.washington.edu/ihdtv/) compatibility mode, SPOUT, Syphon and NDI
--   3D support
--   Flexible [RTP-based format](http://www.sitola.cz/files/4K-packet-format.pdf) for up to 8K video
+-   As low as **83ms** end-to-end latency
+-   Support for various video standards (**PAL/NTSC**, **HD**, **2K**, **4K** - both tiled and untiled)
+-   Runs on **macOS**, **Windows**, and various **Linux** distributions, shipped with a cross-platform **GUI**
+-   **OpenGL** and **SDL** software displays
+-   *CUDA* accelerated **JPEG** compression, low-complexity GPU accelerated **DXT** compression, support for **Comprimato J2K** codec
+-   **FFmpeg**-backed compressions (i.a. **H.264**/**HEVC**) including HW acceleration, **CineForm**
+-   **Syphon**, **SPOUT**, **NDI** and **SAGE** support
+-   Support for various [[SDI and HDMI cards|Tested-cards]] (**AJA**, **BlackMagic**, **BlueFish444**, **Deltacast**, **DVS**, **XIMEA**), generic capture APIs (**DirectShow**, **AVFoundation**, **V4L2**), and computer screen capture
+-   Support for **system audio**, **JACK** or **SDI**-embedded sound
+-   **3D** support, **encryption** support, **10/12 bit** depth video support (including *RGB* and *4:4:4* subsampling)
+-   Flexible [RTP-based format](http://www.sitola.cz/files/4K-packet-format.pdf) for up to 8K video or standard **SDP**/**RTSP** source
 -   for list of recent changes in UltraGrid code see [here](https://github.com/CESNET/UltraGrid/commits/master)
