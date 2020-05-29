@@ -16,6 +16,9 @@
       - [Linux](#linux)
       - [macOS](#macos)
       - [Windows](#windows)
+  * [Comprimato J2K](#comprimato-j2k)
+    + [J2K encode](#j2k-encode)
+    + [J2K decode](#j2k-decode)
 - [Audio compression settings](#audio-compression-settings)
 
 # Video compression settings
@@ -242,6 +245,32 @@ other platforms, eg.:
 Remember that to enable HW-accelerated **decoding** you need to provide
 name of the decoder with a parameter `--param
 force-lavd-decoder=`<name>.
+
+## Comprimato J2K
+### J2K encode
+Examples:
+
+`uv -c cmpto_j2k[optional_parameters] [--cuda-device <first>[<second>]]`
+
+Parameters:
+- **rate** - target bitrate
+- **quality** - decimal number *0-1*, higher is better (default 0.7)
+- **mem_limit** - memory limit that encoder can occupy (default 1 GB), recommended as much as possible (without affecting other application)
+- **tile_limit** - number of concurrently compressed images - higher number increases parallelism but also can decrease latency (default 1)
+- **pool_limit** - superset of the above - includes all stages (default 4), similar rules apply)
+- **cuda-device** - CUDA device(s) to use
+
+### J2K decode
+Usage:
+
+`uv [--param param=val[param2=val2]] [--cuda-device <first>[,<second>]]`
+
+Following options are available:
+- **j2k-dec-mem-limit** - same as for encoder
+- **j2k-dec-tile-limit** - same as *pool_limit* for encoder
+- **j2k-queue-len** - maximal number of frames waiting for decompress (default 2)
+- **j2k-dec-encoder-queue** - same as for encoder
+- **cuda-device** - CUDA device(s) to use
 
 # Audio compression settings
 
