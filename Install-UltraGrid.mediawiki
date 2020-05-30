@@ -8,6 +8,8 @@ The Linux binaries are hosted in the repository of [https://www.sitola.cz/wordpr
 
 === Fedora ===
 
+'''Note:''' Fedora packages are currently not built, please use a [https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage AppImage] for current ''UltraGrid'' version.
+
 UltraGrid is packaged using the SITOLA repository and default packaging systems, in order to install it you need to:
 
 * Install the RPMFusion repository for the dependencies. To do so, follow the documentation at https://rpmfusion.org/Configuration.
@@ -36,6 +38,8 @@ If you want to use CUDA accelerated parts (eg. GPUJPEG), install CUDA. <!--
 --> <span id="ubuntu"></span><span id="debian"></span>
 
 === Debian and Ubuntu ===
+
+'''Note:''' If using a newer ''Debian'' or ''Ubuntu'' version than listed, please use a [https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage AppImage] for current ''UltraGrid'' version.
 
 UltraGrid is packaged using the SITOLA repository and default packaging systems. The latest release is usually packaged within a month following official release. In order to install it you need to:
 
