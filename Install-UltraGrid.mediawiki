@@ -100,7 +100,7 @@ If you see something like this:
 
 That means that you don't have a distribution new enough - if so, please let us know.
 
-Image is '''compatible''' (tested) with:
+Continuous image is '''compatible''' (tested) with:
 * current ''Arch Linux'' (except of OpenGL display, SDL2 works; requires ''fuse2'')
 * ''Debian'' 9, 10
 * ''Fedora 28''
@@ -108,7 +108,7 @@ Image is '''compatible''' (tested) with:
 * ''Ubuntu'' 16.04, 18.04, 20.04
 
 '''Doesn't''' work with:
-* ''CentOS'' 6, 7
+* ''CentOS'' 6, 7 (release 1.5 works for CentOS 7)
 
 == Windows binaries ==
 
