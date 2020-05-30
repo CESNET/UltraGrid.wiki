@@ -103,7 +103,7 @@ That means that you don't have a distribution new enough - if so, please let us 
 Continuous image is '''compatible''' (tested) with:
 * current ''Arch Linux'' (except of OpenGL display, SDL2 works; requires ''fuse2'')
 * ''Debian'' 9, 10
-* ''Fedora 28''
+* ''Fedora'' 28, 32 (except of OpenGL display)
 * ''OpenSUSE Leap 15'' (SDL may be broken)
 * ''Ubuntu'' 16.04, 18.04, 20.04
 
