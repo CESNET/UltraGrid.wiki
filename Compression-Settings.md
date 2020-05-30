@@ -19,6 +19,7 @@
   * [Comprimato J2K](#comprimato-j2k)
     + [J2K encode](#j2k-encode)
     + [J2K decode](#j2k-decode)
+  * [Cineform](#cineform)
 - [Audio compression settings](#audio-compression-settings)
 
 # Video compression settings
@@ -250,7 +251,7 @@ force-lavd-decoder=`<name>.
 ### J2K encode
 Examples:
 
-`uv -c cmpto_j2k[optional_parameters] [--cuda-device <first>[<second>]]`
+`uv -c cmpto_j2k[optional_parameters] [--cuda-device <first>[,<second>]]`
 
 Parameters:
 - **rate** - target bitrate
@@ -271,6 +272,13 @@ Following options are available:
 - **j2k-queue-len** - maximal number of frames waiting for decompress (default 2)
 - **j2k-dec-encoder-queue** - same as for encoder
 - **cuda-device** - CUDA device(s) to use
+
+# Cineform
+Usage:
+
+`uv -c cineform[:opts]`
+
+use `-c cineform:help` to see available options.
 
 # Audio compression settings
 
