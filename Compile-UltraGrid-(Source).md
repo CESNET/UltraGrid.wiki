@@ -158,6 +158,10 @@ This section lists dependencies for **optional** UltraGrid modules and instructi
 yourself.
 
 ## AJA
+Following subsections apply for compiling UltraGrid from sources and require
+a developer registration from AJA. For drivers only just visit
+[this page](https://www.aja.com/support) and download drivers for your card and
+platform directly without registration.
 
 ### Linux
 
