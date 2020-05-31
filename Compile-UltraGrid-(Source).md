@@ -115,7 +115,7 @@ This section lists dependencies for **optional** UltraGrid modules and instructi
 
 | Module | Required libraries¹ | Ubuntu packages | Fedora packages | Notes | Non-free² |
 | ------ | ------------------ | --------------- | --------------- | ----- | ---------- |
-| [AJA](#aja) | AJA SDK       |                 |                 |       | yes        |
+| [AJA](#aja) | AJA SDK       |                 |                 | [drivers](https://www.aja.com/support) | yes        |
 | ALSA | alsa | libasound-dev | alsa-lib-devel | | |
 | avfoundation | AV Foundation Kit Framework (preinstalled in OS X) | | | | |
 | [BitFlow](#bitflow) | BitFlow SDK | | | | yes        |
