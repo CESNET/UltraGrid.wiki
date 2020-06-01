@@ -162,7 +162,7 @@ yourself.
 ### Drivers
 
 Following subsections apply for compiling UltraGrid from sources and require
-a obtaining SDK from AJA. For drivers only just visit
+a SDK from AJA. To obtain drivers only just visit
 [this page](https://www.aja.com/support) and download drivers for your card and
 platform directly without registration.
 
