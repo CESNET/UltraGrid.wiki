@@ -263,7 +263,7 @@ UltraGrid needs header files to be present in source directory as
 bitflow, so you just need to copy them. Libraries should be located
 somewhere UltraGrid can find them (eg. /usr/local/lib):
 
-`cp -r /bitflow/inc `<path_with_ug_sources>`/bitflow`  
+`cp -r /bitflow/inc <path_with_ug_sources>/bitflow`  
 `cp /bitflow/64b/lib/* /usr/local/lib`
 
 If all of above is done, you should be able to build and run UltraGrid
