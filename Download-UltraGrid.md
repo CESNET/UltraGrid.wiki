@@ -5,13 +5,13 @@ Please note that the source installation requires you to compile UltraGrid manua
 <table>
 <tr>
 <td>
-<a href="Install-UltraGrid#fedora"><img src="Media/Fedora.jpeg" alt="Fedora" width="160"></a>
-</td>
-<td>
 <a href="Install-UltraGrid#debian-and-ubuntu"><img src="Media/Ubuntu.jpeg" alt="Ubuntu" width="160"></a>
 </td>
 <td>
 <a href="Install-UltraGrid#debian-and-ubuntu"><img src="Media/Debian.jpeg" alt="Debian" width="160"></a>
+</td>
+<td>
+<a href="https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage"><img src="Media/AppImageTool.png" alt="AppImage" width="160"></a>
 </td>
 </tr>
 <tr>
@@ -26,9 +26,6 @@ Please note that the source installation requires you to compile UltraGrid manua
 </td>
 </tr>
 <tr>
-<td>
-<a href="https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage"><img src="Media/AppImageTool.png" alt="AppImage" width="160"></a>
-</td>
 <td>
 <a href="https://github.com/CESNET/UltraGrid"><img src="Media/Git.png" alt="GIT repository" width="160"></a>
 </td>
