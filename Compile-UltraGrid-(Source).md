@@ -161,47 +161,42 @@ yourself.
 
 ### Drivers
 
-Following subsections apply for compiling UltraGrid from sources and require
+The subsections below apply for compiling UltraGrid from sources and require
 a SDK from AJA. To obtain drivers only just visit
 [this page](https://www.aja.com/support) and download drivers for your card and
 platform directly without registration.
 
-### Linux
+#### Linux
+When you have downloaded the driver package, on Ubuntu run the following (for **RHEL**/**CentOS**, use *rpm* instead of *dpkg*):
+
+    unzip AJA-Software-Installer_Linux-*.zip
+    sudo dpkg -i aja*deb                 # (both packages need to be installed)
+
+If some dependencies are not satisfied, run:
+
+`sudo apt-get install -f`
+
+#### macOS and Windows
+Use the downloaded and extracted GUI installer and follow instructions in a usual way.
+
+### Compile
+#### Linux
 
 In order to use AJA cards with native API, you have to have obtained SDK
 from AJA called NTV2. More specific, file **libajantv2.a** need to be
 compiled. Also, set environment variable AJA\_DIRECTORY to path to SDK
 location:
 
-`cd ~/ntv2sdklinux_14.2.0.6/ajalibraries/ajantv2`  
+`cd ~/ntv2sdklinux_15.5.3.1/ajalibraries/ajantv2`  
 `make`
-
-You may want to also build a driver:
-
-`cd ~/ntv2sdklinux_14.2.0.6/ajadriver/linux`  
-`make`
-
-Kernel object is not installed into the kernel tree by default, so you
-may want to load the driver prior its use:
-
-`cd ~/ntv2sdklinux_14.2.0.6/bin && ./load_ajantv2`
-
-**Note:** You should use the same C++ ABI for compilation of AJA
-libraries and UltraGrid itself (clang++ sometimes adds C++ 11 ABI
-version info into mangled symbol while GCC does not indicate ABI version
-explicitly).
 
 Then, define AJA\_DIRECTORY environment variable pointing to path to the
 SDK to tell UltraGrid configure, where to find the SDK, eg.:
 
 `export AJA_DIRECTORY=${HOME}/ntv2sdklinux`
 
-### macOS
-
-Following is not needed with current NTV2, you can skip to xcodebuild.
-
------
-
+#### macOS
+<!--
 Go to *\<ntv2\_dir\>/ajalibraries/ajantv2/build*. In
 *ajantv2.xcodeproj/project.pbxproj* replace (all occurences) of
 
@@ -211,9 +206,9 @@ to
 
 `CLANG_CXX_LIBRARY = "libc++";`
 
------
+-->
 
-Then
+Run:
 
 `xcodebuild -project ajantv2.xcodeproj`  
 `sudo rm -f /usr/local/lib/libajantv2.dylib`  
@@ -222,14 +217,16 @@ Then
 
 And set *AJA\_DIRECTORY* to your *NTV2SDK*, eg.:
 
-`export AJA_DIRECTORY=/Users/toor/ntv2sdkmac_13.0.0.79b79`
+`export AJA_DIRECTORY=/Users/toor/ntv2sdkmac_15.5.3.10`
 
 Then you should be able to configure and compile UltraGrid with AJA
 support:
 
 `./autogen.sh --enable-aja`
 
-### Windows
+(--enable-aja is not necessary but ensures that AJA will be either compiled-in or configure script fails)
+
+#### Windows
 
   - download [AJA SDK](http://sdksupport.aja.com) for Windows
   - compile NTV2 lib with the MSVS project in SDK root (x86, Release) if
