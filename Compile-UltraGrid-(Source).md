@@ -115,7 +115,7 @@ This section lists dependencies for **optional** UltraGrid modules and instructi
 
 | Module | Required libraries¹ | Ubuntu packages | Fedora packages | Notes | Non-free² |
 | ------ | ------------------ | --------------- | --------------- | ----- | ---------- |
-| [AJA](#aja) | AJA SDK       |                 |                 | [drivers](https://www.aja.com/support) | yes        |
+| [AJA](#aja) | AJA SDK       |                 |                 |       | yes        |
 | ALSA | alsa | libasound-dev | alsa-lib-devel | | |
 | avfoundation | AV Foundation Kit Framework (preinstalled in OS X) | | | | |
 | [BitFlow](#bitflow) | BitFlow SDK | | | | yes        |
@@ -159,31 +159,11 @@ yourself.
 
 ## AJA
 
-### Drivers
+In order to compile support for AJA cards with native API, you have to have obtained SDK
+from AJA called NTV2.
 
-The subsections below apply for compiling UltraGrid from sources and require
-a SDK from AJA. To obtain drivers only just visit
-[this page](https://www.aja.com/support) and download drivers for your card and
-platform directly without registration.
-
-#### Linux
-When you have downloaded the driver package, on Ubuntu run the following (for **RHEL**/**CentOS**, use *rpm* instead of *dpkg*):
-
-    unzip AJA-Software-Installer_Linux-*.zip
-    sudo dpkg -i aja*deb                 # (both packages need to be installed)
-
-If some dependencies are not satisfied, run:
-
-`sudo apt-get install -f`
-
-#### macOS and Windows
-Use the downloaded and extracted GUI installer and follow instructions in a usual way.
-
-### Compile
-#### Linux
-
-In order to use AJA cards with native API, you have to have obtained SDK
-from AJA called NTV2. More specific, file **libajantv2.a** need to be
+### Linux
+For Linux, the library **libajantv2.a** need to be
 compiled. Also, set environment variable AJA\_DIRECTORY to path to SDK
 location:
 
@@ -195,10 +175,11 @@ SDK to tell UltraGrid configure, where to find the SDK, eg.:
 
 `export AJA_DIRECTORY=${HOME}/ntv2sdklinux`
 
-#### macOS
+### macOS
+
+Go to *\<ntv2\_dir\>/ajalibraries/ajantv2/build*.
 <!--
-Go to *\<ntv2\_dir\>/ajalibraries/ajantv2/build*. In
-*ajantv2.xcodeproj/project.pbxproj* replace (all occurences) of
+In *ajantv2.xcodeproj/project.pbxproj* replace (all occurences) of
 
 `CLANG_CXX_LIBRARY = "libstdc++";`
 
@@ -226,7 +207,7 @@ support:
 
 (--enable-aja is not necessary but ensures that AJA will be either compiled-in or configure script fails)
 
-#### Windows
+### Windows
 
   - download [AJA SDK](http://sdksupport.aja.com) for Windows
   - compile NTV2 lib with the MSVS project in SDK root (x86, Release) if
