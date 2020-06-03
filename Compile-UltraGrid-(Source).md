@@ -350,6 +350,7 @@ For CUDA-accelerated OpenCV build, follow instructions
 `done`
 
   - install drivers:
+**Note:** Drivers for Windows can be freely obtained from [here](https://www.deltacast.tv/support/download-center) without need of SDK.
 
 `# for HDMI devices and newer SDI devices`  
 `make -C $HOME/VideoMasterHD/Drivers/X300/x64`  
