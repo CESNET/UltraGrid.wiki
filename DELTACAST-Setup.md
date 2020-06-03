@@ -4,4 +4,4 @@ Download the drivers freely from [DELTACAST download page](https://www.deltacast
 
 Linux
 -----
-For Linux, the driver is distribute as a part of SDK only, so you'd need to obtain it according to NDA and then install it according to instructions described [here](./Compile-UltraGrid-(Source)#deltacast)
+For Linux, the driver is distribute as a part of SDK only, so you'd need to obtain it according to NDA and then install it according to instructions described [here](./Compile-UltraGrid-(Source)#deltacast).
