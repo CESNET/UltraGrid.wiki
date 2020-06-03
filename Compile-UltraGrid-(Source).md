@@ -765,7 +765,7 @@ differ in different versions). In order to avoid problems I'd recommend
 to symlink it to a name without spaces, eg. by replacing them by
 underscores:
 
-`sudo ln -s "/Library/NDI\ SDK\ for\ Apple/" /Library/NDI`
+`sudo ln -s "/Library/NDI SDK for Apple" /Library/NDI`
 
 Sometimes links are not created, if so, run:
 
