@@ -778,6 +778,7 @@ Then you need to add headers/libs to your paths:
 `export CPATH=${CPATH:+"$CPATH:"}/Library/NDI/include`  
 `export LIBRARY_PATH=${LIBRARY_PATH:+"$LIBRARY_PATH:"}/Library/NDI/lib/x64`  
 `export DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH:+"$DYLD_LIBRARY_PATH:"}/Library/NDI/lib/x64`
+`export DYLIBBUNDLER_FLAGS="${DYLIBBUNDLER_FLAGS:+$DYLIBBUNDLER_FLAGS }-s /Library/NDI/lib/x64" # for dylib bunlder v2`
 
 UltraGrid then detects NDI automatically.
 
