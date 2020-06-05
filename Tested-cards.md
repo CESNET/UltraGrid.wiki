@@ -2,8 +2,9 @@ We have successfully tested and used following I/O devices:
 
 ### SDI/DVI/HDMI capture/monitor cards
 
--   AJA Kona 3/3G/4 (Linux and Mac<sup>\[1\]</sup>, currently capture only)
--   AJA Corvid 88 (Linux and Mac<sup>\[1\]</sup>, currently capture only)
+-   AJA Corvid 88
+-   AJA Io 4K Plus
+-   AJA Kona 3/3G/4/5
 
 <!-- -->
 
