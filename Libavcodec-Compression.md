@@ -14,7 +14,7 @@
     + [Checking available pixel formats](#checking-available-pixel-formats)
     + [Checking supported pixel formats](#checking-supported-pixel-formats)
       - [NVENC/NVDEC](#nvencnvdec)
-
+      - [VDPAU/VAAPI](#vdpauvaapi)
 ## Basics
 
 H.264/HEVC compression is provided via **libavcodec** (both Libav or
@@ -168,3 +168,6 @@ To see capabilities of a graphic card, you can download and compile [this tool](
     ./nvencinfo
 
 Also [this matrix](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix) may be useful.
+
+##### VDPAU/VAAPI
+For *VDPAU* and *VAAPI* there exist functions **vdpauinfo** and **vainfo** to check capabilities
