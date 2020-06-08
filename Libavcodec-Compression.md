@@ -32,7 +32,7 @@ Using **NVENC** encoding (NVIDIA only):
 
 `uv -t deltacast -c`<b>`libavcodec:encoder=h264_nvenc`</b>` <address>`
 
-Use **CUVID** (HW accelerated) *decoder*:
+Use **CUVID** (HW accelerated) *decoder* (see [below](#nvencnvdec)):
 
 `uv -d gl --param`<b>`force-lavd-decoder=h264_cuvid`</b>
 
@@ -90,20 +90,33 @@ uv -t deltacast -c libavcodec:help <addr>        # prints available codecs/encod
 ## HW accelerations
 
 ### Linux
-
-- **VAAPI/VDPAU** accelerated *decoding* (if supported) can be toggled
-with following command:
-   
-   `uv -d decklink --param`<b>`use-hw-accel`</b>
-
-- **CUVID** *decoder* (se also  above, section H.264/HEVC).
-
-   `uv -d gl --param force-lavd-decoder=hevc_cuvid`
+#### Encode
 
 HW accelerated *encoding* is toggled by selecting appropriate encoder,
 eg. **hevc\_vaapi** or **hevc\_nvenc**:
 
 `uv -t testcard -c libavcodec:encoder=hevc_vaapi <receiver>`
+
+#### Decode
+There are actually 2 possiblities how to use HW accelerated decoding with libavcodec:
+
+1. use a *hwaccel* infrastructure
+
+   Eg. **VAAPI/VDPAU** accelerated *decoding* (if supported) can be toggled with following command:
+   
+   `uv -d decklink --param`<b>`use-hw-accel`</b>
+
+2. using a regular, HW-accelerated decoder (can be listed with `-c libavcodec:help`)
+
+   Using **CUVID** *decoder* (see also section H.264/HEVC above) would be:
+
+   `uv -d gl --param force-lavd-decoder=hevc_cuvid`
+
+   or if unsure which codec will arrive:
+
+   `uv -d gl --param force-lavd-decoder=hevc_cuvid:h264_cuvid`
+
+   **Note:** Using a **cuvid** may introduce additional latency.
 
 ### macOS
 
