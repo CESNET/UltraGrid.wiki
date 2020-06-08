@@ -2,6 +2,7 @@
 (but not all) may be used with UltraGrid.
 
 ## Table of Contents
+
 - [Basics](#basics)
   * [MJPEG](#mjpeg)
   * [H.264](#h264)
@@ -9,13 +10,17 @@
   * [Other compressions](#other-compressions)
 - [HW accelerations](#hw-accelerations)
   * [Linux](#linux)
+    + [Encode](#encode)
+    + [Decode](#decode)
   * [macOS](#macos)
   * [Windows](#windows)
-  * [Advanced](#advanced)
+- [Advanced](#advanced)
+  * [Specifying lavc/lavd pixel format](#specifying-lavclavd-pixel-format)
     + [Checking available pixel formats](#checking-available-pixel-formats)
     + [Checking supported pixel formats](#checking-supported-pixel-formats)
       - [NVENC/NVDEC](#nvencnvdec)
       - [VDPAU/VAAPI](#vdpauvaapi)
+
 ## Basics
 
 H.264/HEVC compression is provided via **libavcodec** (both Libav or
@@ -156,14 +161,17 @@ Remember that to enable HW-accelerated **decoding** you need to provide
 name of the decoder with a parameter `--param
 force-lavd-decoder=`<name>.
 
-### Advanced
-UltraGrid parameters allow more fine-grained selecting of parameters, eg. converting R12L to 4:4:4 YCbCr (automatic would be to convert to RGB if compression doesn't allow higher bit depth RGB).
+## Advanced
 
-Eg. at encoder:
+### Specifying lavc/lavd pixel format
+
+UltraGrid parameters allow more fine-grained selecting of parameters, eg. converting **R12L** to **10** or **12-bit 4:4:4 YCbCr** to keep bit depth instead of keeping color space (default)
+
+Then use option `lavc-use-codec` at encoder:
    
     uv -t decklink:codec=R12L --param lavc-use-codec=yuv444p16le -c libavcodec:encoder=hevc_nvenc <recv>
 
-Than at decoder, you can toggle the counterpart, eg.:
+And at the decoder, you can toggle the counterpart, option `decoder-use-codec`:
 
     uv -d decklink --param decoder-use-codec=R12L <sender>
 
@@ -181,6 +189,8 @@ You can also check what codec would go from decoder. This is only informative, U
 **Note:** the available output pixel formats may differ according to input stream properties, thus pass the parameters to encoder exactly.
 
 #### Checking supported pixel formats
+Sometimes is easier to get an *overview* of device capabilities first.
+
 ##### NVENC/NVDEC
 To see capabilities of a graphic card, you can download and compile [this tool](https://github.com/philipl/nv-video-info) (requires [nv-codec-headers](https://github.com/FFmpeg/nv-codec-headers)) and see output of **nvencinfo** and **nvdecinfo** for an list of HW supported features
 
