@@ -3,6 +3,7 @@
 
 ## Table of Contents
 - [Basics](#basics)
+  * [MJPEG](#mjpeg)
   * [H.264](#h264)
   * [HEVC](#hevc)
   * [Other compressions](#other-compressions)
@@ -19,6 +20,14 @@
 
 H.264/HEVC compression is provided via **libavcodec** (both Libav or
 FFPEG supported). Some other lavc codecs are supported as well.
+
+### MJPEG
+
+Basic, but still useful and computationally decent compression is *MJPEG* which can be used if invoked in a followng way:
+
+    uv -t testcard -c libavcodec:codec=MJPEG
+    uv -t testcard -c libavcodec:codec=MJPEG:bitrate=20M
+    uv -t testcard -c libavcodec  # MJPEG is a default compression
 
 ### H.264
 
@@ -77,8 +86,8 @@ demanding).
 Besides H.264/HEVC, UltraGrid supports also few other codecs that may be
 used, eg.:
 
-- **MJPEG**
 - **VP8/VP9**
+- **AV1**
 - **J2K** - FFMPEG's implementation of J2K is however very slow
 
 ```
@@ -112,7 +121,7 @@ There are actually 2 possiblities how to use HW accelerated decoding with libavc
 
    `uv -d gl --param force-lavd-decoder=hevc_cuvid`
 
-   or if unsure which codec will arrive:
+   or if unsure which codec arives, you can list more decoders:
 
    `uv -d gl --param force-lavd-decoder=hevc_cuvid:h264_cuvid`
 
