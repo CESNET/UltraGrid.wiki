@@ -241,3 +241,9 @@ Due to performance issues, ffmpeg may suffer RTP missed packets. If it's the cas
 To reduce FFmpeg *input* latency, an option `-probesize` may be considered, see [here](https://obsproject.com/forum/threads/0-delay-stream-to-ffplay-ffmpeg-required.106048/) for more details.
 
 If more troubleshooting is of interest to be added don't hesitate on contacting us.
+
+## Transcoding
+You may also want to disable video transcoding and keep UltraGrid stream (using `-c:v copy`) or use at least *zero-latency* tunle (`-tune zerolatency`).
+
+## Buffering
+Also option that might be evaluated is `-buffer_size`. A good starting value is something like *5000*.
