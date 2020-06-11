@@ -242,8 +242,8 @@ To reduce FFmpeg *input* latency, an option `-probesize` may be considered, see 
 
 If more troubleshooting is of interest to be added don't hesitate on contacting us.
 
-## Transcoding
+### Transcoding
 You may also want to disable video transcoding and keep UltraGrid stream (using `-c:v copy`) or use at least *zero-latency* tunle (`-tune zerolatency`).
 
-## Buffering
+### Buffering
 Also option that might be evaluated is `-buffer_size`. A good starting value is something like *5000*.
