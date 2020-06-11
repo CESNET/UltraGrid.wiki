@@ -214,7 +214,7 @@ Start UltraGrid process with audio and video compression supported for standard 
 Notes:
 
 1.  To use ffmpeg with SDP source it is required to specify the destination port and IP to transmit to.
-2.  If RTSP protocol is used as input, then destination port ant IP are not required.
+2.  If RTSP protocol is used as input, then destination port and IP is not required.
 3.  It is important to use a 420 subsampling in order to achieve maximum device compatibility when decoding video.
 4.  SDP protocol and *--protocol* keyword are available in newer UG, use *--audio-protocol* and *--video-protocol* in earlier versions.
 
@@ -243,7 +243,7 @@ To reduce FFmpeg *input* latency, an option `-probesize` may be considered, see 
 If more troubleshooting is of interest to be added don't hesitate on contacting us.
 
 ### Transcoding
-You may also want to disable video transcoding and keep UltraGrid stream (using `-c:v copy`) or use at least *zero-latency* tunle (`-tune zerolatency`).
+You may also want to disable video transcoding and keep UltraGrid stream (using `-c:v copy`) or use at least *zero-latency* tune (`-tune zerolatency`).
 
 ### Buffering
 Also option that might be set is a `-buffer_size` for the transcoding FFmpeg. A good starting value is something like *50000*.
