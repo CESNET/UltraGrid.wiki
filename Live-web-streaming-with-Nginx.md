@@ -94,7 +94,7 @@ This example of nginx configuration file shows how to enable HTTP, RTMP and HLS 
                 hls_variant _low  BANDWIDTH=640000;
                 hls_variant _hi  BANDWIDTH=2140000;
                 # ffmpeg static execution
-                exec_static /usr/local/bin/ffmpeg -protocol_whitelist file,rtp,udp -i SOURCE -c:v libx264 -g 50 -preset fast -b:v 4096k -c:a libfdk_aac -ar 44100 -f flv rtmp://127.0.0.1/media_server/stream_hi -c:v libx264 -g 50 -preset fast -b:v 1024k -c:a libfdk_aac -ar 44100 -flv rtmp://127.0.0.1/media_server/stream_low;
+                exec_static ffmpeg -protocol_whitelist tcp,udp,http,rtp,file -i SOURCE -c:v libx264 -g 50 -preset fast -b:v 4096k -c:a libfdk_aac -ar 44100 -f flv rtmp://127.0.0.1/media_server/stream_hi -c:v libx264 -g 50 -preset fast -b:v 1024k -c:a libfdk_aac -ar 44100 -flv rtmp://127.0.0.1/media_server/stream_low;
             }
         }
      }
@@ -223,7 +223,7 @@ FFMPEG
 
 In order to use ffmpeg as a transcoder tool to reach RTMP and HLS support the recommended command is as follows (similar as shown previously inside nginx.conf example file):
 
-     ffmpeg -protocol_whitelist file,rtp,udp -i SOURCE
+     ffmpeg -protocol_whitelist tcp,udp,http,rtp,file -i SOURCE
      -c:v libx264 -g 25 -preset fast -b:v 4096k -c:a libfdk_aac -ar 44100 -f flv rtmp://127.0.0.1/media_server/stream_hi
      -c:v libx264 -g 50 -preset fast -b:v 1024k -c:a libfdk_aac -ar 44100 -f flv rtmp://127.0.0.1/media_server/stream_low
 
