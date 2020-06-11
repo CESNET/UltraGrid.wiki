@@ -16,3 +16,12 @@ If some dependencies are not satisfied, run:
 
 ### macOS and Windows
 Use the downloaded and extracted GUI installer and follow instructions in a usual way.
+
+## Firmware
+In order to card to work correctly, it is needed to have sufficiently new firmware. An indication that firmware needs to be updated may be a similar sentence like this in UltraGrid output:
+
+    ## ERROR:  Cannot open:  Driver version 0 older than SDK version 14
+
+In this case, run **AJA Control Panel** (usually located in `/opt/aja/bin/controlpanel` in Linux) and check the tab *Firmwire* for available updates.
+
+**Note:** Even if the firmware update is not required because the device firmware is relatively new, it is still advisable doing the update if there is newer one. The newest firmware may contain additional features or bug fixes not present in an older one.
