@@ -18,7 +18,7 @@ If some dependencies are not satisfied, run:
 Use the downloaded and extracted GUI installer and follow instructions in a usual way.
 
 ## Firmware
-In order to card to work correctly, it is needed to have sufficiently new firmware. An indication that firmware needs to be updated may be a similar sentence like this in UltraGrid output:
+In order to card to work correctly, it is needed to have a sufficiently new firmware. An indication that firmware needs to be updated may be a sentence similar to this in UltraGrid output:
 
     ## ERROR:  Cannot open:  Driver version 0 older than SDK version 14
 
