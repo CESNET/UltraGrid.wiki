@@ -35,12 +35,18 @@ Nginx
 
 [Nginx](http://nginx.org/) requires [nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module#nginx-based-media-streaming-server) to work as a media streaming server. Follow the [steps to build nginx](https://github.com/arut/nginx-rtmp-module#build) as a media streaming server.
 
+Alternatively, you may just install distribution packages, eg. for Ubuntu:
+
+    sudo apt install nginx-core libnginx-mod-rtmp
+    sudo ln -s /usr/share/nginx/modules-available/mod-rtmp.conf /etc/nginx/modules-enabled/50-mod-rtmp.conf
+
 Once you have build your environment, before starting nginx server it is required to configure nginx.conf file properly:
 
 ### nginx.conf
 
 This example of nginx configuration file shows how to enable HTTP, RTMP and HLS at same time, in order to be able to present RTMP and HLS protocols:
 
+     include /etc/nginx/modules-enabled/*.conf;
      worker_processes  1;
      events {
         worker_connections  1024;
@@ -48,7 +54,7 @@ This example of nginx configuration file shows how to enable HTTP, RTMP and HLS 
      # HTTP server
      http {
         include       mime.types;
-     application/octet-stream;
+        default_type application/octet-stream;
         sendfile        on;
         keepalive_timeout  65;
         server {
@@ -64,7 +70,7 @@ This example of nginx configuration file shows how to enable HTTP, RTMP and HLS 
                     application/vnd.apple.mpegurl m3u8;
                     video/mp2t ts;
                 }
-                root /home/user/tmp;
+                root /tmp/rtmp;
                 add_header Cache-Control no-cache;
             }
             # redirect server error pages to the static page /50x.html
@@ -83,7 +89,7 @@ This example of nginx configuration file shows how to enable HTTP, RTMP and HLS 
             application media_server {
                 live on;
                 hls on;
-                hls_path /home/user/tmp/media_server;
+                hls_path /tmp/rtmp/media_server;
                 hls_nested on;
                 hls_variant _low  BANDWIDTH=640000;
                 hls_variant _hi  BANDWIDTH=2140000;
@@ -97,7 +103,12 @@ This example of nginx configuration file shows how to enable HTTP, RTMP and HLS 
 Notes:
 1.  to check path and permissions to properly serve from and use temporary folder
 2.  more and different quality outputs can be defined
-3.  ffmpeg can be executed inside nginx or externally as shown next:
+3.  once finished restart nginx
+       
+        sudo systemctl restart nginx # or for systems without systemctl
+        sudo nginx -s reload
+
+4.  ffmpeg can be executed inside nginx or externally as shown next:
 
 FFMPEG
 ------
@@ -187,6 +198,9 @@ HTML
      </body>
     </html>
 
+Notes:
+1. **RTMP** stream has an address *rtmp://\<ffmpeg_with_nginx_server_IP\>/media_server/stream_hi*
+
 Streaming
 =========
 
@@ -207,7 +221,7 @@ Notes:
 FFMPEG
 ------
 
-In order to use ffmpeg as a transcoder tool to reach RTMP and HLS support the recommended command is as follows (similar as showed previously inside nginx.conf example file):
+In order to use ffmpeg as a transcoder tool to reach RTMP and HLS support the recommended command is as follows (similar as shown previously inside nginx.conf example file):
 
      ffmpeg -protocol_whitelist file,rtp,udp -i SOURCE
      -c:v libx264 -g 25 -preset fast -b:v 4096k -c:a libfdk_aac -ar 44100 -f flv rtmp://127.0.0.1/media_server/stream_hi
