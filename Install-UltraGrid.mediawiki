@@ -39,7 +39,7 @@ If you want to use CUDA accelerated parts (eg. GPUJPEG), install CUDA. <!--
 
 === Debian and Ubuntu ===
 
-'''Note:''' If using a newer ''Debian'' or ''Ubuntu'' version than listed, please use a [https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage AppImage] for current ''UltraGrid'' version.
+'''Note:''' If using a newer ''Ubuntu'' version than listed, please use a [https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage AppImage] for current ''UltraGrid'' version.
 
 UltraGrid is packaged using the SITOLA repository and default packaging systems. The latest release is usually packaged within a month following official release. In order to install it you need to:
 
@@ -53,6 +53,12 @@ sudo dpkg -i sitola-repo_*.deb</pre>
 
 <pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_90/all/'
 sudo dpkg -i sitola-repo_*.deb</pre>
+
+==== Debian 10 Buster ====
+
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_10.0/all'
+sudo dpkg -i sitola-repo_*.deb</pre>
+
 ==== Ubuntu 14.04 ====
 
 <pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1404/all/'
