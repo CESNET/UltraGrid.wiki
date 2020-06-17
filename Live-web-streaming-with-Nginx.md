@@ -246,4 +246,4 @@ If more troubleshooting is of interest to be added don't hesitate on contacting 
 You may also want to disable video transcoding and keep UltraGrid stream (using `-c:v copy`) or use at least *zero-latency* tune (`-tune zerolatency`).
 
 ### Buffering
-Also option that might be set is a `-buffer_size` for the transcoding FFmpeg. A good starting value is something like *50000*.
+Also option that might be set is a `-buffer_size` for the transcoding FFmpeg. A good starting value is something like *100000*.
