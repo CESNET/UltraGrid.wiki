@@ -15,12 +15,13 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems,
 * Install the RPMFusion repository for the dependencies. To do so, follow the documentation at https://rpmfusion.org/Configuration.
 * Install the SITOLA repository. To do this, download the latest '''sitola-repo''' package available for your distribution and install it (can be found in the ''&lt;your-distro-name&gt;/noarch'' subdir):
 
-==== Fedora 26 ====
- wget -r -nd -nH -np -A 'sitola-repo-*.rpm' http://obs.fi.muni.cz:82/sitola/Fedora_26/noarch/
- sudo yum localinstall sitola-repo-*.rpm
 
 ==== Fedora 27 ====
  wget -r -nd -nH -np -A 'sitola-repo-*.rpm' http://obs.fi.muni.cz:82/sitola/Fedora_27/noarch/
+ sudo yum localinstall sitola-repo-*.rpm
+
+==== Fedora 26 ====
+ wget -r -nd -nH -np -A 'sitola-repo-*.rpm' http://obs.fi.muni.cz:82/sitola/Fedora_26/noarch/
  sudo yum localinstall sitola-repo-*.rpm
 
 * After the installation run <code>yum clean all</code>. The repository becomes available with first yum operation that requires metadata download (eg. yum list ultragrid*). For example:
@@ -45,32 +46,35 @@ UltraGrid is packaged using the SITOLA repository and default packaging systems.
 
 * Install the SITOLA repository. To do this, download the latest sitola-repo package available for your distribution and install it:
 
-==== Debian 8 Jessie ====
-
-<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_80/all/'
-sudo dpkg -i sitola-repo_*.deb</pre>
-==== Debian 9 Stretch ====
-
-<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_90/all/'
-sudo dpkg -i sitola-repo_*.deb</pre>
-
 ==== Debian 10 Buster ====
 
 <pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_10.0/all'
 sudo dpkg -i sitola-repo_*.deb</pre>
 
-==== Ubuntu 14.04 ====
+==== Debian 9 Stretch ====
 
-<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1404/all/'
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_90/all/'
 sudo dpkg -i sitola-repo_*.deb</pre>
-==== Ubuntu 16.04 ====
+
+==== Debian 8 Jessie ====
+
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_80/all/'
+sudo dpkg -i sitola-repo_*.deb</pre>
+
+==== Ubuntu 18.04 Bionic Beaver ====
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1804/all/'
+sudo dpkg -i sitola-repo_*.deb</pre>
+
+==== Ubuntu 16.04 Xenial Xerus  ====
 
 <pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1604/all/'
 sudo dpkg -i sitola-repo_*.deb</pre>
-==== Ubuntu 18.04 ====
 
-<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1804/all/'
+==== Ubuntu 14.04 Trusty Tahr ====
+
+<pre>wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1404/all/'
 sudo dpkg -i sitola-repo_*.deb</pre>
+
 * After the installation run ''apt-get update'' to update the package cache.
 
 <code>sudo apt-get update</code>
