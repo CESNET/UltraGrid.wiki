@@ -1,6 +1,15 @@
-UltraGrid is bundled with a packet reflector. There are 2 flavors of reflector - first is **hd-rum** (located in directory hd-rum-multi), which a simple packet reflector that retransmits a received flow to multiple recepients. Second is **hd-rum-transcode** which is capable of transcoding data flows and changing other parameters of flow.
+UltraGrid is bundled with a packet reflector. There are 2 flavors of reflector - first is **hd-rum**, which a simple packet reflector that retransmits a received flow to multiple recepients. Second is **hd-rum-transcode** which is capable of transcoding data flows and changing other parameters of flow.
 
-### Hd-rum
+**Hd-rum-transcode** is a superset of hd-rum in terms of features (it supports packet retransmit as well) but has extensive dependencies (basically the same as UltraGrid). **Hd-rum** on the other hand has only minimal compile and run-time dependencies but cannot be compiled in *Windows*.
+
+## Table of Contents
+- [Hd-rum](#hd-rum)
+- [Hd-rum-transcode](#hd-rum-transcode)
+- [See also](#see-also)
+
+## Hd-rum
+
+**Hd-rum** is a simple packet reflector which is located in directory *hd-rum-multi* (comes with own Makefile, doesn't support Windows).
 
 Syntax is as following:
 
@@ -10,9 +19,11 @@ where 8M is buffer size and 5004 port (default UltraGrid video port). For audio 
 
 `hd-rum 8M 5006 receiver1 receiver2 ...`
 
-### Hd-rum-transcode
+## Hd-rum-transcode
 
-The other reflector, called **hd-rum-transcode**, is more powerful. It is capable of transcoding the received _video_ as well as simply retransmitting packets (in a similar way as hd-rum does). Transcoding occurs when **-c** parameter (compression) is specified in host options. Usage is:
+The other reflector, called **hd-rum-transcode**, is more powerful. It is capable of transcoding the received _video_ as well as simply retransmitting packets (in a similar way as hd-rum does). It is compiled automatically alongside UltraGrid.
+
+Transcoding occurs when **-c** parameter (compression) is specified in host options. Usage is:
 
     hd-rum-transcode <global_opts> 8M 5004 <host1_opts> <host1> <host2_opts> <host2> ... <hostn_opts> <hostn>
 
@@ -22,7 +33,7 @@ The other reflector, called **hd-rum-transcode**, is more powerful. It is capabl
 
 Sample usage is:
 
-    hd-rum-ranscode 8M 5004 -c libavcodec:codec=H.264 receiver1 receiver2 -m 9000 -c jpeg receiver3 # video
+    hd-rum-ranscode 8M 5004 -c libavcodec:codec=H.264 receiver1 receiver2 -m 9000 -c GPUJPEG receiver3 # video
     hd-rum-transcode 8M 5006 receiver1 receiver2 receiver3    # audio
 
 In this setup, first two arguments are mandatory with following meaning:
@@ -50,7 +61,7 @@ Following options will be used only if '-c' parameter is set:
 
 For more info refer to [[this page|Transcoding-reflector]].
 
-### See also
+## See also
 - [[Multipoint Setup]]
 - [[Transcoding reflector]]
 - [[Videoconferencing Mode]]
