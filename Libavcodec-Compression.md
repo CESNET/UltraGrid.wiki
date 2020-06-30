@@ -175,7 +175,7 @@ And at the decoder, you can toggle the counterpart, option `decoder-use-codec`:
 
     uv -d decklink --param decoder-use-codec=R12L <sender>
 
-Here the codec is one that is supported by the display. If you enter an unsupported one, decoder writes you available options.
+Here the codec is one that is supported by the display. If you enter an unsupported one, decoder writes you available options. Or you can use a keyword `help` to see display supported codecs.
 
 #### Checking available pixel formats
 It is sometimes tricky to know which pixel formats are available and provided by the decoder. Fortunately it can be probed with UltraGrid, just run (for example for **x264**; don't forgot to press *Ctrl-C* to exit UltraGrid):
