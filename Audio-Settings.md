@@ -2,10 +2,11 @@
 
 Currently you can choose following capture/playback devices:
 
-  - **portaudio** - use system sound via PortAudio
+  - **portaudio** - use system sound via PortAudio (multiplatform)
   - **jack** - use JACK Audio Connection Kit
   - **alsa** - use Advanced Linux Sound Architecture (ALSA)
-  - **coreaudio** - use Core Audio (OS X)
+  - **coreaudio** - use Core Audio (macOS)
+  - **wasapi** - use WASAPI (Windows)
 
 Further 3 devices are used to capture/playback audio with device
 currently used for video. Therefore, **-d \<device\>** option always
@@ -13,8 +14,7 @@ needs to be present and indicates which HW device to use sound from.
 
   - **embedded** - grab/play audio embedded in SDI
   - **analog** - grab/play analog audio connected to capture card
-  - **AESEBU** - grab/play AES/EBU (digital) audio connected to capture
-    card
+  - **AESEBU** - grab/play AES/EBU (digital) audio connected to capture     card
 
 ## Table of Contents
 - [Audio Devices](#audio-devices)
