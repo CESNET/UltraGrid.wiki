@@ -1,3 +1,17 @@
+## Table of Contents
+- [Audio Devices](#audio-devices)
+- [Sending](#sending)
+- [Receiving](#receiving)
+- [Codecs](#codecs)
+- [Other examples](#other-examples)
+- [Using echo-cancelling microphones (Chat 150)](#using-echo-cancelling-microphones-chat-150)
+- [Multi-channel setup](#multi-channel-setup)
+- [JACK transport](#jack-transport)
+- [Echo cancellation](#echo-cancellation)
+  * [Echo cancellation through Pulseaudio](#echo-cancellation-through-pulseaudio)
+- [Notes](#notes)
+  * [ALSA](#alsa)
+
 ## Audio Devices
 
 Currently you can choose following capture/playback devices:
@@ -15,20 +29,6 @@ needs to be present and indicates which HW device to use sound from.
   - **embedded** - grab/play audio embedded in SDI
   - **analog** - grab/play analog audio connected to capture card
   - **AESEBU** - grab/play AES/EBU (digital) audio connected to capture     card
-
-## Table of Contents
-- [Audio Devices](#audio-devices)
-- [Sending](#sending)
-- [Receiving](#receiving)
-- [Codecs](#codecs)
-- [Other examples](#other-examples)
-- [Using echo-cancelling microphones (Chat 150)](#using-echo-cancelling-microphones-chat-150)
-- [Multi-channel setup](#multi-channel-setup)
-- [JACK transport](#jack-transport)
-- [Echo cancellation](#echo-cancellation)
-  * [Echo cancellation through Pulseaudio](#echo-cancellation-through-pulseaudio)
-- [Notes](#notes)
-  * [ALSA](#alsa)
 
 ## Sending
 
