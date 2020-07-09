@@ -109,7 +109,7 @@ uv -t deltacast -c libavcodec:help <addr>        # prints available codecs/encod
 HW accelerated *encoding* is toggled by selecting appropriate encoder,
 eg. **hevc\_vaapi** or **hevc\_nvenc**:
 
-`uv -t testcard -c libavcodec:encoder=hevc_vaapi <receiver>`
+<code>uv -t testcard -c libavcodec:<b>encoder=hevc_nvenc</b> <receiver></code>
 
 #### Decode
 There are actually 2 possiblities how to use HW accelerated decoding with libavcodec:
@@ -131,6 +131,8 @@ There are actually 2 possiblities how to use HW accelerated decoding with libavc
    <code>uv -d gl --param force-lavd-decoder=<b>hevc_cuvid:h264_cuvid</b></code>
 
    **Note:** Using a **cuvid** may introduce additional latency.
+
+Prefer **CUVID** decoders for higher bit depths because current UltraGrid **VAAPI**/**VDPAU** implementation supports only 8-bits decoding.
 
 ### macOS
 
