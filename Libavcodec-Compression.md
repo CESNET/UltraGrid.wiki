@@ -44,11 +44,11 @@ Usage:
 
 Using **NVENC** encoding (NVIDIA only):
 
-`uv -t deltacast -c`<b>`libavcodec:encoder=h264_nvenc`</b>` <address>`
+<code>uv -t deltacast -c <b>libavcodec:encoder=h264_nvenc</b> <address></code>
 
 Use **CUVID** (HW accelerated) *decoder* (see [below](#nvencnvdec)):
 
-`uv -d gl --param`<b>`force-lavd-decoder=h264_cuvid`</b>
+<code>uv -d gl --param <b>force-lavd-decoder=h264_cuvid</b></code>
 
 ### HEVC
 
@@ -61,30 +61,30 @@ and **hevc\_nvenc** (and also **hevc\_qsv** if available). While
 encoding HEVC is still a bit demanding, it is advisable to use the NVENC
 encoder (or QSV) to encode the stream:
 
-`uv -t deltacast -c libavcodec:encoder=hevc_nvenc <address>`
+<code>uv -t deltacast -c libavcodec:<b>encoder=hevc_nvenc</b> <address></code>
 
 Currently, the stream encoded by NVENC encoder isn’t much parallelizable
-by decoder, so you may want to force hardware decoder *(please note that
+by decoder, so you may want to **force hardware decoder** *(please note that
 the decoder currently adds some 4 frames of latency\!)*:
 
-`uv -d gl --param force-lavd-decoder=hevc_cuvid`
+<code>uv -d gl <b>--param force-lavd-decoder=hevc_cuvid</b></code>
 
-Alternatively, you may reduce the bit rate, 10 or 15 Mbps is a way
-easier to decode:
+Alternatively, you may *reduce the bit rate*, 10 or 15 Mbps is a way
+*easier to decode*:
 
-`uv -t deltacast -c libavcodec:encoder=hevc_nvenc:bitrate=15M <address>`
+<code>uv -t deltacast -c libavcodec:encoder=hevc_nvenc:<b>bitrate=15M</b> <address></code>
 
 You can use also software encoder, which can be a bit slowish, however
 decoder parallelizes easily.
 
-`uv -t deltacast -c libavcodec:encoder=libx265 <address>`
+<code>uv -t deltacast -c libavcodec:<b>encoder=libx265</b> <address></code>
 
 Once you have both hardware encoder and decoder, you can turn on spatial
 AQ to improve the image quality (of course it can be used also along
 with SW decoder, however decoding is then a bit more computationally
 demanding).
 
-`uv -t deltacast -c libavcodec:encoder=hevc_nvenc:spatial_aq=1 <address>`
+<code>uv -t deltacast -c libavcodec:<b>encoder=hevc_nvenc:spatial_aq=1</b> <address></code>
 
 ### Other compressions
 
@@ -118,17 +118,17 @@ There are actually 2 possiblities how to use HW accelerated decoding with libavc
 
    Eg. **VAAPI/VDPAU** accelerated *decoding* (if supported) can be toggled with following command:
    
-   `uv -d decklink --param`<b>`use-hw-accel`</b>
+   <code>uv -d decklink --param <b>use-hw-accel</b></code>
 
 2. using a regular, HW-accelerated decoder (can be listed with `-c libavcodec:help`)
 
    Using **CUVID** *decoder* (see also section H.264/HEVC above) would be:
 
-   `uv -d gl --param force-lavd-decoder=hevc_cuvid`
+   <code>uv -d gl <b>--param force-lavd-decoder=hevc_cuvid</b></code>
 
-   or if unsure which codec arives, you can list more decoders:
+   or if unsure which codec arrives, you can *list more decoders*:
 
-   `uv -d gl --param force-lavd-decoder=hevc_cuvid:h264_cuvid`
+   <code>uv -d gl --param force-lavd-decoder=<b>hevc_cuvid:h264_cuvid</b></code>
 
    **Note:** Using a **cuvid** may introduce additional latency.
 
@@ -136,9 +136,11 @@ There are actually 2 possiblities how to use HW accelerated decoding with libavc
 
 In macOS, you can use:
 
-1.  **videotoolbox** encoder: `uv -c
-    libavcodec:encoder=h264_videotoolbox` (or *hevc\_videotoolbox*)
-2.  for NVIDIA cards - **NVENC** *encoder*, **CUVID** *decoder* (similar
+1.  **videotoolbox** encoder:
+
+    <code>uv -c libavcodec:<b>encoder=h264_videotoolbox</b> # (or <b>hevc_videotoolbox</b>)</code>
+
+2.  for NVIDIA cards (on macOSes still supporting NVIDIA, i. e. up to *High Sierra*) - **NVENC** *encoder*, **CUVID** *decoder* (similar
     to Linux, described above)
 
 ### Windows
