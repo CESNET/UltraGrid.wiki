@@ -52,7 +52,7 @@ to autoconf run smoothly. Place it to
 
 Following command is recommended to install needed dependencies inside *MSYS2*:
 
-    pacman -Sy autoconf automake pkg-config mingw-w64-x86_64-toolchain
+    pacman -Sy autoconf automake make mingw-w64-x86_64-toolchain pkg-config
 
 ### Building libraries
 
@@ -746,7 +746,7 @@ by setting environment variables:
     export LIBRARY_PATH=${LIBRARY_PATH:+"$LIBRARY_PATH:"}$NDI_D/Lib/x64
     export PATH=${PATH:+"$PATH:"}$NDI_D/Bin/x64
 
-**Note:** If the environment variable *NDI_SDK_DIR* is set, `autogen.sh` will try to add those paths automatically.
+**Note:** If the environment variable *NDI_SDK_DIR* is set, `configure` will try to add those paths automatically.
 
 # Compiling UltraGrid
 
