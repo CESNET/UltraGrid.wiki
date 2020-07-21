@@ -117,6 +117,8 @@ and of course if you are cloning from GIT:
 
 This section lists dependencies for **optional** UltraGrid modules and instructions how to install that dependencies and configure UltraGrid. When content with the selection, continue to [Compile section](#compiling-ultragrid).
 
+It is recommended that whenever you modify an environment variable, you may add the appropriate `export` command also to your shell initializiton file (eg. *.bashrc*) to make it persist for further shell sessions.
+
 | Module | Required libraries¹ | Ubuntu packages | Fedora packages | Notes | Non-free² |
 | ------ | ------------------ | --------------- | --------------- | ----- | ---------- |
 | [AJA](#aja) | AJA SDK       |                 |                 |       | yes        |
@@ -736,7 +738,13 @@ NDI library located in a non-standard path.
 
 Make sure that configure is able to find the library
 *Processing.NDI.Lib.x64* and headers (by default installed to
-"C:\\Program Files\\NewTek\\NewTek NDI X.Y SDK").
+"C:\\Program Files\\NewTek\\NewTek NDI X.Y SDK"). This is possible 
+by setting environment variables:
+
+    NDI_D=$(ls -d /c/Program\ Files/NewTek/*SDK | tail -n 1)
+    export CPATH=${CPATH:+"$CPATH:"}$NDI_D/Include
+    export LIBRARY_PATH=${LIBRARY_PATH:+"$LIBRARY_PATH:"}$NDI_D/Lib
+    export PATH=${PATH:+"$PATH:"}$NDI_D/Bin/x64
 
 # Compiling UltraGrid
 
