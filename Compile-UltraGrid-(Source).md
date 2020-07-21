@@ -743,8 +743,10 @@ by setting environment variables:
 
     NDI_D=$(ls -d /c/Program\ Files/NewTek/*SDK | tail -n 1)
     export CPATH=${CPATH:+"$CPATH:"}$NDI_D/Include
-    export LIBRARY_PATH=${LIBRARY_PATH:+"$LIBRARY_PATH:"}$NDI_D/Lib
+    export LIBRARY_PATH=${LIBRARY_PATH:+"$LIBRARY_PATH:"}$NDI_D/Lib/x64
     export PATH=${PATH:+"$PATH:"}$NDI_D/Bin/x64
+
+**Note:** If the environment variable *NDI_SDK_DIR* is set, `autogen.sh` will try to add those paths automatically.
 
 # Compiling UltraGrid
 
