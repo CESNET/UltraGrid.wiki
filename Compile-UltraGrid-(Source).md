@@ -50,6 +50,10 @@ will need at least pkg.m4 macro (can be grabbed from pkg-config sources)
 to autoconf run smoothly. Place it to
 *\<path\_to\_aclocal\_binary\>/../share/aclocal/*'.
 
+Following command is recommended to install needed dependencies inside *MSYS2*:
+
+    pacman -Sy autoconf automake pkg-config
+
 ### Building libraries
 
 In following sections, we assume that you install libraries into
