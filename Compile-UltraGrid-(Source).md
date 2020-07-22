@@ -73,7 +73,7 @@ variables adjusted:
 
 ### CUDA
 
-You will need to add path to your Visual Studio installation to your
+For CUDA, you will also need to have **Microsoft Visual Studio** installed and to have the **MSVC** compiler (cl.exe) in 
 path, eg. something like the following (VS 2019):
 
     PATH=$PATH:/C/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/2019/Community/VC/Tools/MSVC/14.24.28314/bin/Hostx64/x64/
