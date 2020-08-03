@@ -83,6 +83,14 @@ Continuous image is '''compatible''' (tested) with:
 '''Doesn't''' work with:
 * ''CentOS'' 6, 7 (release 1.5 works for CentOS 7)
 
+==== ARM ====
+There are 2 ''experimental'' AppImages for ARM Linux distributions:
+
+* '''continuous ARMHF''' - [https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-latest-armhf.AppImage UltraGrid-latest-armhf.AppImage] - based on '''Raspberry Pi OS''', recommended for '''Raspberry Pi''' (requires version '''2019-06-20''')
+* '''continuous ARM64''' - [https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-latest-arm64.AppImage UltraGrid-latest-arm64.AppImage] - based on '''Debian 10'''
+
+For instructions how to run the AppImage please look at the parent section.
+
 == Windows binaries ==
 
 * '''continuous build''' - https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-win64.zip
