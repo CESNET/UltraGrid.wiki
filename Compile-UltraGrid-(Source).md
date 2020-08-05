@@ -143,7 +143,6 @@ It is recommended that whenever you modify an environment variable, you may add 
 | OpenSSL | crypto (OpenSSL) | libssl-dev | openssl-devel | | |
 | [Portaudio](#portaudio) | portaudio-2.0 | portaudio19-dev | portaudio-devel | | |
 | Qt GUI | Qt5 | qtbase5-dev | | | |
-| [QuickTime](#quicktime) | QuickTime Framework (preinstalled in OS X) | | | disabled by default, use AV Foundation if possible (Quicktime can be enabled only in 32-bit builds) | |
 | resize | opencv | libopencv-dev | opencv-devel | | |
 | RTDXT | gl | libgl1-mesa-dev | | | |
 | [RTSP](#rtsp-client-linux) | glib-2.0 \>= 2.24.1 libcurl | libglib2.0-dev libcurl4-nss-dev | libcurl-devel glib2-devel | | |
@@ -593,22 +592,6 @@ To assure PortAudio compilation, run UltraGrid configure script with
 argument *–enable-portaudio*:
 
 `./configure --enable-portaudio`
-
-## QuickTime
-
-QuickTime capture/display module is disabled in 64-bit UltraGrid builds
-(default in UltraGrid 1.3 and further). To enable it use following
-commands:
-
-`export CFLAGS='-m32'`  
-`export CXXFLAGS='-m32'`  
-`export NVCCFLAGS='-m32'`  
-`export LDFLAGS='-m32'`  
-`./configure --enable-quicktime`
-
-**Note:** Some features may be unavailable in 32-bit UltraGrid builds,
-eg. CUDA Toolkit is available only in 64-bit flavor (you can disable
-explicitly UltraGrid CUDA code with –disable-cuda configure option).
 
 ## RTSP client/server
 
