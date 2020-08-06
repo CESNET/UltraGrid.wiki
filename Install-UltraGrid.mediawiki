@@ -52,17 +52,17 @@ If you want to get the most fresh version of UltraGrid you can install it with
 <code>sudo apt-get install ultragrid-nightly</code>
 
 === AppImage ===
-AppImage is a format of SW distribution of a portable Linux application without needing a superuser permissions. Available versions:
+AppImage is a format of SW distribution of a portable Linux application without needing a superuser permissions. Available versions for '''x86_64''' (for '''ARM''' scroll below):
 * '''continuous''' - [https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage UltraGrid-continuous-x86_64.AppImage]
 * version '''1.6''' - [https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6-x86_64.AppImage UltraGrid-1.6-x86_64.AppImage]
 * version '''1.5''' - [https://github.com/CESNET/UltraGrid/releases/download/v1.5/UltraGrid-1.5.glibc2.17-x86_64.AppImage UltraGrid-1.5.glibc2.17-x86_64.AppImage]
 
 AppImage can be run without installing but there may occur small incompatibilities. '''Download''' it:
- wget $(curl -X GET https://api.github.com/repos/CESNET/UltraGrid/releases/4347706/assets | grep -o 'https://[^[:space:]]*UltraGrid-[0-9]\{8\}.*x86_64.AppImage')
- chmod a+x UltraGrid-*.AppImage
+ wget https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage
+ chmod a+x UltraGrid-continuous-x86_64.AppImage
 
 Then, you can directly '''run UltraGrid''':
- ./UltraGrid-*.AppImage -v
+ ./UltraGrid-continuous-x86_64.AppImage -v
 
 You may also need install and load a ''FUSE'' module prior to running the AppImage:
  apt-get -y install fuse
@@ -86,10 +86,10 @@ Continuous image is '''compatible''' (tested) with:
 ==== ARM ====
 There are 2 ''experimental'' AppImages for ARM Linux distributions:
 
-* '''continuous ARMHF''' - [https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-latest-armhf.AppImage UltraGrid-latest-armhf.AppImage] - based on '''Raspberry Pi OS''', recommended for '''Raspberry Pi''' (requires version '''2019-06-20''')
-* '''continuous ARM64''' - [https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-latest-arm64.AppImage UltraGrid-latest-arm64.AppImage] - based on '''Debian 10'''
+* '''continuous ARM HF''' - [https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-latest-armhf.AppImage UltraGrid-latest-armhf.AppImage] - based on '''Raspberry Pi OS''', recommended for '''Raspberry Pi''' (requires version '''2019-06-20''')
+* '''continuous ARM 64''' - [https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-latest-arm64.AppImage UltraGrid-latest-arm64.AppImage] - based on '''Debian 10'''
 
-For instructions how to run the AppImage please look at the parent section.
+For instructions how to run the AppImage please look in the parent section.
 
 == Windows binaries ==
 
