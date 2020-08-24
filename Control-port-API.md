@@ -166,16 +166,29 @@ When you do not want to use any video postprocessor, use following command
 ### Other - (currently in-)complete reference
 
 #### Sender only
+* pauses sending:
 
-Following commands will work on sender only and should not be send to receiver or combined sender/receiver:
+    `pause`
 
-`sender-port <TXport> | <videoRXport>:<videoTXport>|<videoRXport>:<videoTXport>:<audioRXport>:<audioTXport>`
+* resumes sending:
 
-Sets requested destination port (optionally specifying source port and ports for audio).
+    `play`
 
-`receiver <address>`
+* restart stream SSRC:
 
-Sets requested receiver address.
+    `reset-ssrc`
+
+Further commands will work on sender only and should not be send to receiver or combined sender/receiver:
+    
+*  set requested destination port (optionally specifying source port and ports for audio):
+    
+    `sender-port <TXport> | <videoRXport>:<videoTXport>|<videoRXport>:<videoTXport>:<audioRXport>:<audioTXport>`
+
+*  set requested receiver address:
+    
+    `receiver <address>`
+
+
 
 #### Receiver only
 
