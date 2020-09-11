@@ -13,7 +13,6 @@ Table of Contents
  * [Which is the most suitable option for HD over Gigabit Ethernet links?](#which-is-the-most-suitable-option-for-hd-over-gigabit-ethernet-links)
  * [I cannot see any video](#i-cannot-see-any-video)
  * [I am experiencing problems with image quality or it seems to I do not receive video at all (although data comes)](#i-am-experiencing-problems-with-image-quality-or-it-seems-to-i-do-not-receive-video-at-all-although-data-comes)
- * [I cannot increase network buffers size to a bigger value on Mac X OS Snow Leopard or later](#i-cannot-increase-network-buffers-size-to-a-bigger-value-on-mac-x-os-snow-leopard-or-later)
  * [Windows - bind returns WSAEACCES error](#windows---bind-returns-wsaeacces-error)
 
 **[Video problems](#video-problems)**
@@ -129,10 +128,6 @@ There is also possibility to test video via local loop to check if there are you
 -   **Network setup**
     -   are jumbos enabled along the whole path?
         Works for both Linux and MacOS X: `ping -M do -s 8500 `*`target_ip`*
-
-### I cannot increase network buffers size to a bigger value on Mac X OS Snow Leopard or later
-
-See [this page](http://www.myricom.com/kb/index.php?title=How_can_I_restore_the_socket_buffer_sizes_in_MacOSX_10.6%3F).
 
 ### Windows - bind returns WSAEACCES error
 
