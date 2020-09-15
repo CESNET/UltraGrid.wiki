@@ -32,6 +32,8 @@ There is also a extra section dedicated [GUI compilation](#gui).
 
 # Prerequisites
 
+In general, a working _build environment_ including a **C** and **C++** compiler is requested. **POSIX shell** is also required to run the _configure_ script. Also _autotools_ (autoconf, automake) are strongly recommended to be able to generate the _configure_ script if not present (only in releases). _C99_ C compiler and _C++17_-capable C++ compiler is required (currently at least with the feature set offered by **GCC 6**). **Pthread** library is also needed.
+
 ## Windows
 
 For compilation under Windows, you will need to use **MinGW** or
