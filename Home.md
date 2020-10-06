@@ -18,6 +18,7 @@ Features
 -   **Syphon**, **SPOUT**, **NDI** and **SAGE** support
 -   Support for various [[SDI and HDMI cards|Tested-cards]] (**AJA**, **BlackMagic**, **BlueFish444**, **Deltacast**, **DVS**, **XIMEA**), generic capture APIs (**DirectShow**, **AVFoundation**, **V4L2**), and computer screen capture
 -   Support for **system audio**, **JACK** or **SDI**-embedded sound
+-   uncompressed (PCM) or compressed audio transmission - subset of **FFmpeg**-backed compressions available - i.a. _OPUS_, _FLAC_, _A/u-law_ or _MP3_
 -   **3D** support, **encryption** support, **10/12 bit** depth video support (including *RGB* and *4:4:4* subsampling)
 -   Flexible [RTP-based format](http://www.sitola.cz/files/4K-packet-format.pdf) for up to 8K video or standard **SDP**/**RTSP** source
 -   Support for **multicast**, included **packet reflectors** for application-level multi-point distribution
