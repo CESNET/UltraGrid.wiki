@@ -18,7 +18,19 @@ Right now, SRT cannot be used directly, but UltraGrid packets can be encapsulate
 
 Thanks Alan Latteri for this setup!
 
-### Native SRT transport
+### Audio
+
+If using audio, _srt-live-transmit_ instances need to be doubled:
+
+* to step 2 add
+
+       srt-live-transmit udp://:5502 srt://recieverIP:5602
+
+* step 3
+
+       srt-live-transmit srt://:5602 udp://:5006
+
+## Native SRT transport
 The implementation of native SRT transport is on the way, it can be tested from UltraGrid branch [**wip-srt**](https://github.com/CESNET/UltraGrid/tree/wip-srt). Currently, only message mode is supported (which means it won't interoperate with different SRT software), video is only available. It also needs compressed video (performance is poor for uncompressed). Usage:
 
     sender$   uv -t testcard -c libavcodec --video-protocol srt <receiver>
