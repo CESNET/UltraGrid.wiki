@@ -2,7 +2,7 @@ Right now, SRT cannot be used directly, but UltraGrid packets can be encapsulate
 
 1. generate video signal
 
-       uv -t testcard -P 5050
+       uv -t testcard -P 5500
 
 2. encapsulate outbound UltraGrid packets inside SRT (on _sender_)
 
