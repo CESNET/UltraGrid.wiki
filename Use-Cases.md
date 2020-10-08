@@ -10,3 +10,4 @@ Other
 =====
 
 -   [[NAT traversal]]
+-   [[SRT encapsulation]]
