@@ -1,4 +1,4 @@
-Right now, SRT cannot be used directly, but UltraGrid packets can be encapsulated inside srt packets, setup utilizing _srt-live-transmit_ is following:
+Right now, SRT cannot be used directly, but UltraGrid packets can be encapsulated inside srt packets. A setup utilizing _srt-live-transmit_ is following:
 
 1. generate video signal
 
