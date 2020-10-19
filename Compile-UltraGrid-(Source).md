@@ -714,11 +714,6 @@ Then you need to add headers/libs to your paths:
 
 UltraGrid then detects NDI automatically.
 
-**Note:** If you are making a bundle (**make bundle** or **make
-gui-bundle**) it you may want to set **EXTRA\_LIB\_PATH** to same
-content as DYLD\_LIBRARY\_PATH for *dylibbundler* to find and bundle the
-NDI library located in a non-standard path.
-
 ### Windows
 
 Make sure that configure is able to find the library
