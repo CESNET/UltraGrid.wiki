@@ -6,7 +6,7 @@ If you want to use UltraGrid only locally, after the [Compilation step](#compili
 
 There is also a extra section dedicated [GUI compilation](#gui).
 
-# TOC
+# Table of Contents
 - [Prerequisites](#prerequisites)
   * [Windows](#windows)
     + [Build environment](#build-environment)
