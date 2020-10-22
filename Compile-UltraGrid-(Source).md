@@ -693,6 +693,10 @@ After that, UltraGrid should detect installed NDI.
 
 ### macOS
 
+You can install the NDI package with GUI installer or by running:
+
+`sudo installer -pkg InstallNDISDK_v4_Apple.pkg -target /`
+
 NDI installes itself usually to "/Library/NDI SDK for Apple/" (may
 differ in different versions). In order to avoid problems I'd recommend
 to symlink it to a name without spaces, eg. by replacing them by
