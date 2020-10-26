@@ -5,9 +5,9 @@ You can extend maximal network buffer sizes by doing following steps:
 ````
 # Extended network buffers for UltraGrid
 net.core.wmem_max = 8388608
-net.core.wmem_default = 8388608
-net.core.rmem_max = 19123840
-net.core.rmem_default = 19123840
+net.core.rmem_max = 72990720   # for uncompressed 8K
 ````
 
--   After the file is edited, run `sysctl -p` to apply the changes
+-   After the file is edited, run `sudo sysctl -p` to apply the changes
+
+**Note:** The above values are recommended for _8K_ uncompressed video. For lower resolution video it can be proportionally lower.
