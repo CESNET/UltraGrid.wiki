@@ -69,8 +69,8 @@ You may also care about:
   - [audio](Audio_Settings "wikilink")
   - [traffic shaping](Traffic_shaping "wikilink") **-l**
   - [FEC](FEC_Settings "wikilink") **-f**
-  - jumbo frames **-m**
-  - port usage **-P**
+  - MTU size **-m** (Jumbo frames; see also [OS Setup](OS_Setup_UltraGrid "wikilink"))
+  - port number **-P**
 
 # Sending/receiving
 
@@ -167,29 +167,30 @@ You should now be able to establish a basic non-HD connection. For
 Audio, HD, 4K, Stereoscopic 3D and other features, please consult the
 corresponding sections:
 
-  - [4K Video Settings](4K_Video_Settings "wikilink")
-  - [Audio Settings](Audio_Settings "wikilink")
-  - [Capture filters](Capture_filters "wikilink")
-  - [Compression Settings](Compression_Settings "wikilink")
-  - [FEC Settings](FEC_Settings "wikilink")
+  - [4K Video Settings](4K-Video-Settings "wikilink")
+  - [Audio Settings](Audio-Settings "wikilink")
+  - [Capture filters](Capture-filters "wikilink")
+  - [Compression Settings](Compression-Settings "wikilink")
+    * [Libavcodec Compression](Libavcodec-Compression "wikilink")
+  - [FEC Settings](FEC-Settings "wikilink")
   - [Encryption](Encryption "wikilink")
-  - [iHDTV Settings](iHDTV_Settings "wikilink")
-  - [Interlaced Input](Interlaced_Input "wikilink")
+  - [iHDTV Settings](iHDTV-Settings "wikilink")
+  - [Interlaced Input](Interlaced-Input "wikilink")
   - [IPv6](IPv6 "wikilink")
-  - [Multipoint Setup](Multipoint_Setup "wikilink")
-  - [Recording and Playback](Recording_and_Playback "wikilink")
-  - [Reflector settings](Reflector_settings "wikilink")
-  - [RTSP Server, SDP](RTSP_Server,_SDP "wikilink")
-  - [SAGE Settings](SAGE_Settings "wikilink")
-  - [Screen Capture](Screen_Capture "wikilink")
+  - [Multipoint Setup](Multipoint-Setup "wikilink")
+  - [Recording and Playback](Recording-and-Playback "wikilink")
+  - [Reflector settings](Reflector-settings "wikilink")
+  - [RTSP Server, SDP](RTSP-Server,-SDP "wikilink")
+  - [SAGE Settings](SAGE-Settings "wikilink")
+  - [Screen Capture](Screen-Capture "wikilink")
   - [Stereoscopic 3D Video
-    Settings](Stereoscopic_3D_Video_Settings "wikilink")
-  - [SW Video Mix](SW_Video_Mix "wikilink")
-  - [Syphon, Spout and NDI](Syphon,_Spout_and_NDI "wikilink")
-  - [Traffic shaping](Traffic_shaping "wikilink")
-  - [Video Postprocessors](Video_Postprocessors "wikilink")
-  - [Video Switcher](Video_Switcher "wikilink")
-  - [Videoconferencing Mode](Videoconferencing_Mode "wikilink")
+    Settings](Stereoscopic-3D-Video-Settings "wikilink")
+  - [SW Video Mix](SW-Video-Mix "wikilink")
+  - [Syphon, Spout and NDI](Syphon,-Spout-and-NDI "wikilink")
+  - [Traffic shaping](Traffic-shaping "wikilink")
+  - [Video Postprocessors](Video-Postprocessors "wikilink")
+  - [Video Switcher](Video-Switcher "wikilink")
+  - [Videoconferencing Mode](Videoconferencing-Mode "wikilink")
 
 # GUI
 
