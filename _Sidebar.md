@@ -10,7 +10,7 @@ Table of Contents
    * [Install UltraGrid](Install-UltraGrid "wikilink")
    * [Compile UltraGrid (Source)](Compile-UltraGrid-\(Source\) "wikilink")
  - [Running UltraGrid](Running-UltraGrid "wikilink")
-    * [Running-UltraGrid#Advanced-Settings](Advanced-Settings "wikilink") 
+    * [Advanced Settings](Running-UltraGrid#Advanced-Settings "wikilink") 
     * [Device Settings](Device-Settings "wikilink")
     * [Use Cases](Use-Cases "wikilink")
  - [UltraGrid FAQ](UltraGrid-FAQ "wikilink")
