@@ -2,7 +2,25 @@
 for UltraGrid by Janet that can be used as a good starting point.
 
 **UltraGrid** is a command line application which is run by a command
-called **uv** (from "***U**ltraGrid* ***v**ideo*"). If it is not in
+called **uv** (from "***U**ltraGrid* ***v**ideo*").
+
+## Table of Contents
+- [Invoking](#invoking)
+- [Basics](#basics)
+- [Sending/receiving](#sendingreceiving)
+  * [Sender settings](#sender-settings)
+  * [Reciever settings](#reciever-settings)
+- [Advanced sender/reciever settings](#advanced-senderreciever-settings)
+  * [Duplex](#duplex)
+  * [Bidirectional simplex](#bidirectional-simplex)
+- [Advanced Settings](#advanced-settings)
+- [GUI](#gui)
+  * [Invoking the GUI](#invoking-the-gui)
+  * [UltraGrid GUI Usage](#ultragrid-gui-usage)
+
+## Invoking
+
+If it is not in
 system paths, you may need to use a *relative* path inside the UltraGrid
 folder:
 
@@ -29,7 +47,7 @@ executable](Install-UltraGrid#AppImage "wikilink"). Then you can run it:
 Last but not least option is to use the [UltraGrid
 GUI](Running-UltraGrid#GUI "wikilink").
 
-# Basics
+## Basics
 
 Any specific sender-receiver connection can be established by appending
 parameters to the ./uv command.
@@ -72,9 +90,9 @@ You may also care about:
   - MTU size **-m** (Jumbo frames; see also [OS Setup](OS_Setup_UltraGrid "wikilink"))
   - port number **-P**
 
-# Sending/receiving
+## Sending/receiving
 
-## Sender settings
+### Sender settings
 
 A command to start the sender version of ultragrid should look something
 like this:
@@ -99,7 +117,7 @@ You can now fill the rest of the information according to the list
 received. Note that different cards require different numbers of
 parameters.
 
-## Reciever settings
+### Reciever settings
 
 You can now apply almost the same procedure to set the receiver, the
 difference is that you use **-d** (**D**isplay) parameter instead of
@@ -113,9 +131,9 @@ If you want to use *gl*, run this command
 
     ./uv -d gl <sourceIP>
 
-# Advanced sender/reciever settings
+## Advanced sender/reciever settings
 
-## Duplex
+### Duplex
 
 It is also possible to use one machine for both sending and receiving
 via UltraGrid. This is viable either for synchronous communication
@@ -143,7 +161,7 @@ remote IP:
 
     ./uv -d gl -t somecard:0:4:RGB <this_machine_IP>
 
-## Bidirectional simplex
+### Bidirectional simplex
 
 In this setup, you will use two Ultragrid instances, one for
 transmission, second for receiving. You can start UltraGrid simply by
@@ -161,7 +179,7 @@ Please notice the ports 5104 and 5106 are substitutes for the default
 ones, the syntax is
 \<video\_rx\>:\<video\_tx\>:\<audio\_rx\>:\<audio\_tx\>.
 
-# Advanced Settings
+## Advanced Settings
 
 You should now be able to establish a basic non-HD connection. For
 Audio, HD, 4K, Stereoscopic 3D and other features, please consult the
@@ -192,9 +210,9 @@ corresponding sections:
   - [Video Switcher](Video-Switcher "wikilink")
   - [Videoconferencing Mode](Videoconferencing-Mode "wikilink")
 
-# GUI
+## GUI
 
-## Invoking the GUI
+### Invoking the GUI
 
 First step is to invoke the **UltraGrid GUI**. This differs whether or
 not you are running it from a *command prompt* or a OS GUI (usually a
@@ -222,6 +240,6 @@ either officially distributed UltraGrid, or refer to
 [bundling](Compile-UltraGrid-\(Source\)#bundling "wikilink") for
 homemade builds.
 
-## UltraGrid GUI Usage
+### UltraGrid GUI Usage
 
 See [UltraGrid GUI Usage](UltraGrid_GUI_Usage "wikilink").
