@@ -14,6 +14,7 @@
     + [Decode](#decode)
   * [macOS](#macos)
   * [Windows](#windows)
+  * [Compatibility table](#compatibility-table)
 - [Advanced](#advanced)
   * [Specifying lavc/lavd pixel format](#specifying-lavclavd-pixel-format)
     + [Checking available pixel formats](#checking-available-pixel-formats)
@@ -164,6 +165,24 @@ other platforms, eg.:
 Remember that to enable HW-accelerated **decoding** you need to provide
 name of the decoder with a parameter `--param
 force-lavd-decoder=`<name>.
+
+### Compatibility table
+|  API         | Encode          | Decode |
+| -----        | ------          | ------ |
+| NVENC        | Win/Linux       | Win/Linux (CUVID) |
+| QuickSync    | Win/Linux **¹** | Win/Linux **¹** |
+| VideoToolbox | Mac             | no |
+| VA API **²** | Linux           | Linux |
+| VDPAU **²**  | Linux           | Linux |
+
+* **¹** recent Linux distributions are required (aka Ubuntu 20.10 or Debian 11)
+* **²** see also [Hw. acceleration support](Hw.-acceleration-support "wikilink")
+
+See also:
+
+* https://trac.ffmpeg.org/wiki/HWAccelIntro
+* https://en.wikipedia.org/wiki/Quicksync
+* https://en.wikipedia.org/wiki/Nvidia_NVENC
 
 ## Advanced
 
