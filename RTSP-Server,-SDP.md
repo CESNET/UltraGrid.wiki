@@ -9,6 +9,7 @@ When using _network protocol_ **SDP** or **RTSP**, UltraGrid uses _RTP_ as norma
 - [RTSP](#rtsp)
 - [SDP](#sdp)
   * [Multicast](#multicast)
+  * [Autorun](#autorun)
 - [Supported formats](#supported-formats)
   * [Audio](#audio)
   * [Video](#video)
@@ -38,6 +39,15 @@ UltraGrid can also use a multicast address as a receiver. In that case all recei
     uv -t <video_capture> -s <audio_capture> --protocol sdp 224.0.0.20 # sender IPv4
     uv -t <video_capture> -s <audio_capture> --protocol sdp ff02::20 # sender IPv6
     mplayer http://93.184.216.34:8554/ug.sdp # receivers IPv4
+
+### Autorun
+
+There is also an **autorun** option allows setting the _receiver_ IP address automatically, eg.:
+
+    uv -t <video_capture> -s <audio_capture> --protocol sdp:autorun
+    mplayer http://93.184.216.34:8554/ug.sdp # receivers IPv4
+
+**Note:** Avoid sending the link over services (eg. Facebook) that deliberately open the sent links.
 
 ## Supported formats
 ### Audio
