@@ -76,4 +76,4 @@ _JPEG_ encapsulation is quite rigid according to RFC 2435. Only interleaved, YUV
 
     -c GPUJPEG:interleaved
     # or
-    -c libavcodec:encoder=mpjpeg:subsampling=420
+    -c libavcodec:encoder=mpjpeg:subsampling=420   # libavcodec uses RFC-incompatible component order for 422, thus only 420 can be used
