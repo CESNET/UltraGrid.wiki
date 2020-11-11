@@ -68,11 +68,11 @@ may be working:
 ### Video
 **H.264** and **JPEG** are currently supported for video. H.264 is set automatically if no compression is explicitly given.
 
-For best compatibility it is recommended to turn of Intra Frame Refresh and possibly reduce the bitrate for H.264:
+For best compatibility it is recommended to turn of Intra Frame Refresh and possibly reduce the bitrate for _H.264_:
 
    -c libavcodec:encoder=libx265:subsampling=420:disable_intra_refresh:bpp=0.15
 
-JPEG recommended settings:
+_JPEG_ encapsulation is quite rigid according to RFC 2435. Only interleaved, YUV 4:2:2 and 4:2:0 with default Huffman tables is supported. Therefore recommended settings for GPUJPEG and libavcodec are:
 
     -c GPUJPEG:interleaved
     # or
