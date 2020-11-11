@@ -74,6 +74,6 @@ For best compatibility it is recommended to turn of Intra Frame Refresh and poss
 
 JPEG recommended settings:
 
-   -c GPUJPEG:interleaved
-   # or
-   -c libavcodec:encoder=mpjpeg:subsampling=420
+    -c GPUJPEG:interleaved
+    # or
+    -c libavcodec:encoder=mpjpeg:subsampling=420
