@@ -47,6 +47,8 @@ There is also an **autorun** option allows setting the _receiver_ IP address aut
     uv -t <video_capture> -s <audio_capture> --protocol sdp:autorun
     mplayer http://93.184.216.34:8554/ug.sdp # receivers IPv4
 
+It works as a very simple _session management_ - UltraGrid will send data to the client that requests the _SDP_ file over HTTP.
+
 **Note:** Avoid sending the link over services (eg. Facebook) that deliberately open the sent links.
 
 ## Supported formats
