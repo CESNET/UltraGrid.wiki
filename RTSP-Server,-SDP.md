@@ -2,7 +2,8 @@ When using _network protocol_ **SDP** or **RTSP**, UltraGrid uses _RTP_ as norma
 1. codecs are packed according to the RFCs (that however limits available codecs that can be used - _H.264_ for video and _OPUS_ or _PCMU_ for audio)
 2. descriptive SDP file is produced - depending on the protocol used it is provided either as a file (or with a HTTP server) or utilized within a RTSP session
 
-**Note:** Current implementation is able to handle *only one* receiver at the same time. To process multiple receivers, check [Use Cases](Use-cases).
+**Note 1:** Current implementation is able to handle *only one* receiver at the same time. To process multiple receivers, check [Use Cases](Use-cases).<br/>
+**Note 2:** This setup doesn't provide neither _NAT_ traversal nor _firewall_ passthrough. Traffic from sender must pass to receiver UDP ports 5004 and 5006.
 
 ## Table of Contents
 
@@ -13,6 +14,7 @@ When using _network protocol_ **SDP** or **RTSP**, UltraGrid uses _RTP_ as norma
 - [Supported formats](#supported-formats)
   * [Audio](#audio)
   * [Video](#video)
+- [Latency considerations](#latency-considerations)
 
 ## RTSP
 
@@ -31,25 +33,27 @@ If you omit audio/video compression, some suitable will be chosen.
 
 In this case, default compression will be chosen (can be changed similarly to RTSP, eg. also A-law or OPUS for audio). SDP file **ug.sdp** will be created which can then be played by the receiver given on command-line. Alternatively, the receiver can use (play) the **URL** provided by sender on terminal, eg.:
 
-`mplayer http://93.184.216.34:8554/ug.sdp`
+`mpv http://93.184.216.34:8554/ug.sdp`
 
 ### Multicast
 UltraGrid can also use a multicast address as a receiver. In that case all receivers that are able to receive multicast can join the multicast group:
 
-    uv -t <video_capture> -s <audio_capture> --protocol sdp 224.0.0.20 # sender IPv4
-    uv -t <video_capture> -s <audio_capture> --protocol sdp ff02::20 # sender IPv6
-    mplayer http://93.184.216.34:8554/ug.sdp # receivers IPv4
+    sender$ uv -t <video_capture> -s <audio_capture> --protocol sdp 224.0.0.20 # send IPv4
+    # or
+    sender$ uv -t <video_capture> -s <audio_capture> --protocol sdp ff02::20 # send IPv6
+    
+    receiver$ mpv http://93.184.216.34:8554/ug.sdp # receivers IPv4
 
 ### Autorun
 
-There is also an **autorun** option allows setting the _receiver_ IP address automatically, eg.:
+There is also an **autorun** option **without** _receiver_ IP address, which is obtained automatically automatically, eg.:
 
-    uv -4 -t <video_capture> -s <audio_capture> --protocol sdp:autorun
-    mplayer http://93.184.216.34:8554/ug.sdp
+    sender$ uv -4 -t <video_capture> -s <audio_capture> --protocol sdp:autorun
+    receiver$ mpv http://93.184.216.34:8554/ug.sdp
 
 It works as a very simple _session management_ - UltraGrid will send data to the client that requests the _SDP_ file over HTTP.
 
-**Note:** Avoid sending the link over services (eg. Facebook) that deliberately open the sent links.
+**Note:** Avoid sending the URL over services (eg. Facebook) that deliberately open the sent links.
 
 ## Supported formats
 ### Audio
@@ -77,3 +81,5 @@ _JPEG_ encapsulation is quite rigid according to RFC 2435. Only interleaved, YUV
     -c GPUJPEG:interleaved
     # or
     -c libavcodec:encoder=mpjpeg:subsampling=420   # libavcodec uses RFC-incompatible component order for 422, thus only 420 can be used
+
+### Latency considerations
