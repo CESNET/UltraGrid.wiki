@@ -44,8 +44,8 @@ UltraGrid can also use a multicast address as a receiver. In that case all recei
 
 There is also an **autorun** option allows setting the _receiver_ IP address automatically, eg.:
 
-    uv -t <video_capture> -s <audio_capture> --protocol sdp:autorun
-    mplayer http://93.184.216.34:8554/ug.sdp # receivers IPv4
+    uv -4 -t <video_capture> -s <audio_capture> --protocol sdp:autorun
+    mplayer http://93.184.216.34:8554/ug.sdp
 
 It works as a very simple _session management_ - UltraGrid will send data to the client that requests the _SDP_ file over HTTP.
 
