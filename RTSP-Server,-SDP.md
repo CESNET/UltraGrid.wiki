@@ -4,6 +4,15 @@ When using _network protocol_ **SDP** or **RTSP**, UltraGrid uses _RTP_ as norma
 
 **Note:** Current implementation is able to handle *only one* receiver at the same time. To process multiple receivers, check [Use Cases](Use-cases).
 
+## Table of Contents
+
+- [RTSP](#rtsp)
+- [SDP](#sdp)
+  * [Multicast](#multicast)
+- [Supported formats](#supported-formats)
+  * [Audio](#audio)
+  * [Video](#video)
+
 ## RTSP
 
 RTSP server can be run with following commands:
