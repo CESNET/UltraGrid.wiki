@@ -66,4 +66,14 @@ may be working:
 - multi-channel PCMA/PCMU with various sample rates
 
 ### Video
-Only H.264 is currently supported. For best compatibility it is recommended to turn of Intra Frame Refresh and possibly reduce the bitrate.
+**H.264** and **JPEG** are currently supported for video. H.264 is set automatically if no compression is explicitly given.
+
+For best compatibility it is recommended to turn of Intra Frame Refresh and possibly reduce the bitrate for H.264:
+
+   -c libavcodec:encoder=libx265:subsampling=420:disable_intra_refresh:bpp=0.15
+
+JPEG recommended settings:
+
+   -c GPUJPEG:interleaved
+   # or
+   -c libavcodec:encoder=mpjpeg:subsampling=420
