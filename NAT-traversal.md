@@ -1,5 +1,5 @@
-# One side behind NAT
-In this scenario, we assume one host has a public IP while the other doesn't. Obviously we are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround.
+## One side behind NAT
+In this scenario, we assume one host has a public IP while the other doesn't. _We are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround._
 
 The idea behind the approach described below is that the computer behind NAT initializes the connection. It is analogous to TCP in a sense that the NAT keeps track of the "connection" state even for UDP. Client behind the NAT is required to send keepalive data to keep the UDP hole open the whole time (even if it acts as a receiver only).
 
@@ -14,7 +14,7 @@ A IP (pub)      NAT IP (pub)   B IP (private)
 
 This approach utilizes a concept of [UDP hole punching](https://en.wikipedia.org/wiki/UDP_hole_punching). Follows the setup of both machines.
 
-## Behind NAT
+### Behind NAT
 If we act in a **full-duplex** way (both sender and receiver), you can use simply:
 
 `uv -t decklink -c JPEG -d gl A`
@@ -27,7 +27,7 @@ If you want to **receive only**, use something like:
 
 to generate a dummy keepalive traffic (to keep the connection open).
 
-## Outside NAT
+### Outside NAT
 In easiest case you can run UltraGrid as usual (assuming you now B's NAT IP address):
 
 `uv -t decklink -d gl NAT`
@@ -48,7 +48,7 @@ With this knowledge, you can send to B using the NAT address and port:
 
 `uv -t decklink -P 5004:NAT_RX NAT_IP`
 
-## Audio
+### Audio
 Audio setup is not described to details for simplicity but is analogous to video - we need *always* send data from inside the NAT (host B) to keep the UDP hole opened.
 
 If the NAT changes port numbers you will also need to obtain the audio source port used by NAT (can be done by jnettop - see above). Full commands may look like:
