@@ -60,3 +60,9 @@ If the NAT changes port numbers you will also need to obtain the audio source po
 or simply (if NAT keeps port numbers):
 
 `A$ uv -t decklink -s alsa NAT_IP`
+
+## STUN
+**Note:** Not tested 
+
+## UPnP
+**TODO**
