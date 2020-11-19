@@ -1,4 +1,4 @@
-## One side behind NAT
+## UDP hole punching
 In this scenario, we assume one host has a public IP while the other doesn't. _We are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround._
 
 The idea behind the approach described below is that the computer behind NAT initializes the connection. It is analogous to TCP in a sense that the NAT keeps track of the "connection" state even for UDP. Client behind the NAT is required to send keepalive data to keep the UDP hole open the whole time (even if it acts as a receiver only).
@@ -60,6 +60,11 @@ If the NAT changes port numbers you will also need to obtain the audio source po
 or simply (if NAT keeps port numbers):
 
 `A$ uv -t decklink -s alsa NAT_IP`
+
+### Both hosts private address
+In this setup either one of techniques bellow may be used.
+
+Another option is to host a relay/translator on some third party host with public IP address. To realize such a scenario, you can use [reflectors](Reflector-settings "wikilink").
 
 ## STUN
 **Note:** Not tested 
