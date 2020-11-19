@@ -1,3 +1,13 @@
+## Table of contents
+- [UDP hole punching](#udp-hole-punching)
+  * [Behind NAT](#behind-nat)
+  * [Outside NAT](#outside-nat)
+  * [Audio](#audio)
+  * [Both hosts private address](#both-hosts-private-address)
+- [STUN](#stun)
+- [UPnP](#upnp)
+  * [NAT PMP](#nat-pmp)
+
 ## UDP hole punching
 In this scenario, we assume one host has a public IP while the other doesn't. _We are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround._
 
