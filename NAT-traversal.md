@@ -81,6 +81,17 @@ Another option is to host a relay/translator on some third party host with publi
 ## STUN
 **Note:** Not tested 
 
+With STUN you can traverse several NAT types. First you need to check your NAT type, you can issue:
+
+    hostA$ stun -p 5004 stun.sonetel.net
+    STUN client version 0.97
+    Primary: Independent Mapping, Port Dependent Filter, preserves ports, no hairpin
+    Return value is 0x000017
+
+Then match your NAT type according to [this page](http://wiki.snom.com/Networking/NAT). If your NAT is (address-) restricted cone NAT or full cone NAT (see also [here](https://en.wikipedia.org/wiki/Network_address_translation#Methods_of_translation) and [here](https://doc-kurento.readthedocs.io/en/6.11.0/knowledge/nat.html), you should be able to send to port opend by STUN:
+
+    hostB$ uv -t testcard -c libavcodec -P 3478:5004 <hostA_external_IP>
+
 ## UPnP
 ### NAT PMP
 [NAT PMP](https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol) is a signalization technique to instruct gateway to forward ports, sample usage using [libnatpmp](http://miniupnp.free.fr/libnatpmp.html):
