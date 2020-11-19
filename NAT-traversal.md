@@ -65,4 +65,12 @@ or simply (if NAT keeps port numbers):
 **Note:** Not tested 
 
 ## UPnP
+### NAT PMP
+NAT PMP is a signalization technique to instruct gateway to forward ports, sample usage:
+
+    natpmpc -a 5004 5004 UDP 7200
+    natpmpc -a 5006 5006 UDP 7200
+
+adds forwarding of UDP ports 5004 and 5006 to current host for 7200 seconds.
+
 **TODO**
