@@ -7,9 +7,11 @@
 - [STUN](#stun)
 - [UPnP](#upnp)
   * [NAT PMP](#nat-pmp)
+  * [UPnP IGP](#upnp-igp)
+  * [PCP](#pcp)
 
 ## UDP hole punching
-In this scenario, we assume one host has a public IP while the other doesn't. _We are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround._
+In this scenario, we assume **one host has a public IP** while the other doesn't. _We are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround._
 
 The idea behind the approach described below is that the computer behind NAT initializes the connection. It is analogous to TCP in a sense that the NAT keeps track of the "connection" state even for UDP. Client behind the NAT is required to send keepalive data to keep the UDP hole open the whole time (even if it acts as a receiver only).
 
@@ -81,11 +83,22 @@ Another option is to host a relay/translator on some third party host with publi
 
 ## UPnP
 ### NAT PMP
-NAT PMP is a signalization technique to instruct gateway to forward ports, sample usage:
+[NAT PMP](https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol) is a signalization technique to instruct gateway to forward ports, sample usage using [libnatpmp](http://miniupnp.free.fr/libnatpmp.html):
 
     natpmpc -a 5004 5004 UDP 7200
     natpmpc -a 5006 5006 UDP 7200
 
 adds forwarding of UDP ports 5004 and 5006 to current host for 7200 seconds.
 
-**TODO**
+### UPnP IGP
+You can use [MiniUPnP](http://miniupnp.free.fr/) tool, first check status:
+
+    upnpc -s
+
+If your router accepts IGP, you can set forwarding:
+
+    upnpc -a <IP> 5004 5004 UDP [duration]
+    upnpc -a <IP> 5006 5006 UDP [duration]
+
+### PCP
+[PCP](https://en.wikipedia.org/wiki/Port_Control_Protocol) is another way to set communicate with NAT translator.
