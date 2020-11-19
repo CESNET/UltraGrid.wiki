@@ -1,4 +1,7 @@
+There are multiple options how to traverse NAT depending on NAT type and whether or not one of endpoint has public IP address. Some of the techniques is implemented in UltraGrid (see [below](#ultragrid-options)) but most aren't and need to be handled manually. The list below is incomplete, feel free to contact us for details.
+
 ## Table of contents
+- [UltraGrid options](#ultragrid-options)
 - [UDP hole punching](#udp-hole-punching)
   * [Behind NAT](#behind-nat)
   * [Outside NAT](#outside-nat)
@@ -9,6 +12,15 @@
   * [NAT PMP](#nat-pmp)
   * [UPnP IGP](#upnp-igp)
   * [PCP](#pcp)
+
+## UltraGrid options
+UltraGrid currently implements [NAT PMP](#nat-pmp) which can be triggered by `-N` option. If you see something like this:
+
+    $ uv -N -d gl
+    [NAT PMP] Public IP address: 93.184.216.34
+    Successfully set NAT traversal with NAT PMP. Sender can send to external IP address.
+
+It means that UltraGrid ports (UDP 5004 and 5006 by default) are forwarded. Remote peer may send to the external IP address.
 
 ## UDP hole punching
 In this scenario, we assume **one host has a public IP** while the other doesn't. _We are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround._
@@ -88,7 +100,7 @@ With STUN you can traverse several NAT types. First you need to check your NAT t
     Primary: Independent Mapping, Port Dependent Filter, preserves ports, no hairpin
     Return value is 0x000017
 
-Then match your NAT type according to [this page](http://wiki.snom.com/Networking/NAT). If your NAT is (address-) restricted cone NAT or full cone NAT (see also [here](https://en.wikipedia.org/wiki/Network_address_translation#Methods_of_translation) and [here](https://doc-kurento.readthedocs.io/en/6.11.0/knowledge/nat.html), you should be able to send to port opend by STUN:
+Then match your NAT type according to [this page](http://wiki.snom.com/Networking/NAT). If your NAT is (address-) restricted cone NAT or full cone NAT (see also [here](https://en.wikipedia.org/wiki/Network_address_translation#Methods_of_translation) and [here](https://doc-kurento.readthedocs.io/en/6.11.0/knowledge/nat.html)), you may be able to send to port opend by STUN:
 
     hostB$ uv -t testcard -c libavcodec -P 3478:5004 <hostA_external_IP>
 
@@ -100,6 +112,8 @@ Then match your NAT type according to [this page](http://wiki.snom.com/Networkin
     natpmpc -a 5006 5006 UDP 7200
 
 adds forwarding of UDP ports 5004 and 5006 to current host for 7200 seconds.
+
+**Note:** NAT PMP is supported natively by UltraGrid.
 
 ### UPnP IGP
 You can use [MiniUPnP](http://miniupnp.free.fr/) tool, first check status:
