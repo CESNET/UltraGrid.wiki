@@ -13,7 +13,7 @@
 ## UDP hole punching
 In this scenario, we assume **one host has a public IP** while the other doesn't. _We are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround._
 
-The idea behind the approach described below is that the computer behind NAT initializes the connection. It is analogous to TCP in a sense that the NAT keeps track of the "connection" state even for UDP. Client behind the NAT is required to send keepalive data to keep the UDP hole open the whole time (even if it acts as a receiver only).
+The idea behind the approach described below is that the computer behind NAT initializes the connection. It is analogous to TCP in a sense that the NAT keeps track of the "connection" state even for UDP. Client behind the NAT is required to send keepalive data to keep the [UDP hole](https://en.wikipedia.org/wiki/UDP_hole_punching) open the whole time (even if it acts as a receiver only).
 
 In easiest scenario, we create an UDP hole from inside and send to it from outside. We are assuming use of default ports (5004 for video, 5006 for audio). Assuming that **A** has public IP while **B** is behind NAT (doesn't have a public IP address).
 
