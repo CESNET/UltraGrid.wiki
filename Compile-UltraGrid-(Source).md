@@ -128,7 +128,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | avfoundation | AV Foundation Kit Framework (preinstalled in OS X) | | | | |
 | [BitFlow](#bitflow) | BitFlow SDK | | | | yes        |
 | [Bluefish444](#bluefish-444) | bluefish444 SDK | | | | yes        |
-| [Cineform](#cineform) | Cineform SDK  | uuid-dev (dependency) |              | Requires cmake | no |
+| [Cineform](#cineform) | Cineform SDK  | uuid-dev (dependency) |              | Requires cmake, ossp-uuid (Mac, Homebrew)  | no |
 | Comprimato J2K | [UltraJ2K](https://comprimato.com/products/comprimato-jpeg2000) | | | expects libs/headers in common path | yes |
 | [Conference](#conference) | OpenCV | libopencv-dev | opencl-devel |     | no         |
 | CUDA DXT | CUDA | nvidia-cuda-toolkit | | | |
