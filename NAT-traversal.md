@@ -3,8 +3,8 @@ There are multiple options how to traverse NAT depending on NAT type and whether
 ## Table of contents
 - [UltraGrid options](#ultragrid-options)
 - [UDP hole punching](#udp-hole-punching)
-  * [Behind NAT](#behind-nat)
-  * [Outside NAT](#outside-nat)
+  * [Behind NAT (host B)](#behind-nat-host-b)
+  * [Outside NAT (host A)](#outside-nat--host-a)
   * [Audio](#audio)
   * [Both hosts private address](#both-hosts-private-address)
 - [STUN](#stun)
@@ -38,7 +38,7 @@ A IP (pub)      NAT IP (pub)   B IP (private)
 
 This approach utilizes a concept of [UDP hole punching](https://en.wikipedia.org/wiki/UDP_hole_punching). Follows the setup of both machines.
 
-### Behind NAT
+### Behind NAT (host B)
 If we act in a **full-duplex** way (both sender and receiver), you can use simply:
 
 `uv -t decklink -c JPEG -d gl A`
@@ -51,7 +51,7 @@ If you want to **receive only**, use something like:
 
 to generate a dummy keepalive traffic (to keep the connection open).
 
-### Outside NAT
+### Outside NAT  (host A)
 In easiest case you can run UltraGrid as usual (assuming you now B's NAT IP address):
 
 `uv -t decklink -d gl NAT`
