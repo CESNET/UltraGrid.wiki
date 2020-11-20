@@ -285,8 +285,12 @@ First you need to init and update git submodules
 
 ### Linux & MacOS
 
-Before building Ultragrid you need to build the static Cineform library.
-You may need to install uuid-dev package for this to work.
+You may need to install uuid-dev package as a Cineform dependency:
+
+    macOS$ brew install ossp-uuid     # or
+    Ubuntu$ sudo apt install uuid-dev
+
+Then you need to build the static Cineform library:
 
 `cd cineform-sdk && cmake . && make CFHDCodecStatic`
 
