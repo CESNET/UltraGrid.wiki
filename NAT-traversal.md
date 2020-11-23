@@ -126,4 +126,9 @@ If your router accepts IGP, you can set forwarding:
     upnpc -a <IP> 5006 5006 UDP [duration]
 
 ## PCP
-[PCP](https://en.wikipedia.org/wiki/Port_Control_Protocol) is a evolution of [NAT PMP](#nat-pmp). A working implementation can be found [here](https://github.com/libpcp/pcp). Its use is similar to those NAT traversal protocols listed above.
+[PCP](https://en.wikipedia.org/wiki/Port_Control_Protocol) is a evolution of [NAT PMP](#nat-pmp). A working implementation can be found [here](https://github.com/libpcp/pcp). Simple use for UltraGrid would be:
+
+    pcp -u -i <IP>:5004
+    pcp -u -i <IP>:5006
+
+where `<IP>` is machine LAN IP address.
