@@ -126,4 +126,4 @@ If your router accepts IGP, you can set forwarding:
     upnpc -a <IP> 5006 5006 UDP [duration]
 
 ## PCP
-[PCP](https://en.wikipedia.org/wiki/Port_Control_Protocol) is another way to set communicate with NAT translator.
+[PCP](https://en.wikipedia.org/wiki/Port_Control_Protocol) is a evolution of [NAT PMP](#nat-pmp). A working implementation can be found [here](https://github.com/libpcp/pcp). Its use is similar to those NAT traversal protocols listed above.
