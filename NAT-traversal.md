@@ -8,10 +8,9 @@ There are multiple options how to traverse NAT depending on NAT type and whether
   * [Audio](#audio)
   * [Both hosts private address](#both-hosts-private-address)
 - [STUN](#stun)
-- [UPnP](#upnp)
-  * [NAT PMP](#nat-pmp)
-  * [UPnP IGP](#upnp-igp)
-  * [PCP](#pcp)
+- [NAT PMP](#nat-pmp)
+- [UPnP IGP](#upnp-igp)
+- [PCP](#pcp)
 
 ## UltraGrid options
 UltraGrid currently implements [NAT PMP](#nat-pmp) which can be triggered by `-N` option. If you see something like this:
@@ -93,6 +92,8 @@ Another option is to host a relay/translator on some third party host with publi
 ## STUN
 **Note:** Not tested 
 
+STUN can be used to discover external address and port mapping that can be subsequently used by other side to send to.
+
 With STUN you can traverse several NAT types. First you need to check your NAT type, you can issue:
 
     hostA$ stun -p 5004 stun.sonetel.net
@@ -104,8 +105,7 @@ Then match your NAT type according to [this page](http://wiki.snom.com/Networkin
 
     hostB$ uv -t testcard -c libavcodec -P 3478:5004 <hostA_external_IP>
 
-## UPnP
-### NAT PMP
+## NAT PMP
 [NAT PMP](https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol) is a signalization technique to instruct gateway to forward ports, sample usage using [libnatpmp](http://miniupnp.free.fr/libnatpmp.html):
 
     natpmpc -a 5004 5004 UDP 7200
@@ -115,7 +115,7 @@ adds forwarding of UDP ports 5004 and 5006 to current host for 7200 seconds.
 
 **Note:** NAT PMP is supported natively by UltraGrid.
 
-### UPnP IGP
+## UPnP IGP
 You can use [MiniUPnP](http://miniupnp.free.fr/) tool, first check status:
 
     upnpc -s
@@ -125,5 +125,5 @@ If your router accepts IGP, you can set forwarding:
     upnpc -a <IP> 5004 5004 UDP [duration]
     upnpc -a <IP> 5006 5006 UDP [duration]
 
-### PCP
+## PCP
 [PCP](https://en.wikipedia.org/wiki/Port_Control_Protocol) is another way to set communicate with NAT translator.
