@@ -660,23 +660,12 @@ configured with following option:
 
 ## SPOUT
 
-For SPOUT you will need [SPOUT](https://spout.zeal.co/download-spout/)
-(SpoutSDK is located in the SPOUT installation) and installed headers
-(subdirectory **SpoutSDK** visible to compiler), dtto for LIB and DLL
-file.
+For SPOUT you will need [SPOUT](https://spout.zeal.co/), ideally from
+[GitHub repo](https://github.com/leadedge/Spout2). UltraGrid expects headers to be
+inside `SpoutSDK` subdirectory.
 
-Then you need to build the actual SPOUT library with MSVC (can be found
-with vswhere) because the prebuilt one is for VS 2012 only:
-
-`MSBUILD=/c/Program\ Files\ \(x86\) /Microsoft\ Visual\ Studio/Installer/vswhere.exe -latest -requires Microsoft.Component.MSBuild -find 'MSBuild\**\Bin\MSBuild.exe'`  
-`$MSBUILD -p:PlatformToolset=v142  -p:Configuration=Release -p:Platform=x64 SpoutSDK/VS2012`
-
-And finally the UltraGrid wrapper with MSVC (which also install it to
-MSYS2 /usr/local paths):
-
-`data/scripts/build_spout64.sh [path to SPOUT build]`
-
-if optional path is omitted, SDK in **src/SpoutSDK** is supposed.
+Recommended instructions how to build and install SPOUT library for UltraGrid build with MSYS can be found
+[in this UltraGrid GitHub CI recipe](https://github.com/CESNET/UltraGrid/blob/13364faa5f8db8add5fc4f0a2742bd73e97e6c5e/.github/scripts/Windows/prepare_msys.sh#L67-L77).
 
 ## NDI
 
