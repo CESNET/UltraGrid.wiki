@@ -665,7 +665,7 @@ For SPOUT you will need [SPOUT](https://spout.zeal.co/), ideally from
 inside `SpoutSDK` subdirectory.
 
 Recommended instructions how to build and install SPOUT library for UltraGrid build with MSYS can be found
-[in this UltraGrid GitHub CI recipe](https://github.com/CESNET/UltraGrid/blob/13364faa5f8db8add5fc4f0a2742bd73e97e6c5e/.github/scripts/Windows/prepare_msys.sh#L67-L77).
+[in this UltraGrid GitHub CI script](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/Windows/install_spout.sh).
 
 ## NDI
 
