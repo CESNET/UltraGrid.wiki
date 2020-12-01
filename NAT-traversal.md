@@ -132,3 +132,5 @@ If your router accepts IGP, you can set forwarding:
     pcp -u -i <IP>:5006
 
 where `<IP>` is machine LAN IP address.
+
+**Note:** PCP is supported natively by UltraGrid.
