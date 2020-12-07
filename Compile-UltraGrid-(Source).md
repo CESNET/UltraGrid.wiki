@@ -916,9 +916,9 @@ with a _gui-bundle_ target.
 To use static QT, it is needed to be compiled from source (see
 [Building static QT](https://wohlsoft.ru/pgewiki/Building_static_Qt_5)):
 
-    wget https://download.qt.io/archive/qt/5.11/5.11.2/single/qt-everywhere-src-5.11.2.tar.xz # or use a newer version
-    tar xJf qt-everywhere-src-5.11.2.tar.xz
-    cd qt-everywhere-src-5.11.2
+    wget https://download.qt.io/archive/qt/5.15/5.15.2/single/qt-everywhere-src-5.15.2.tar.xz # or use a newer version
+    tar xJf qt-everywhere-src-*.tar.xz
+    cd qt-everywhere-src-*/
     ./configure -static -release -nomake examples -opensource -confirm-license -opengl
     make -j 6
     sudo make install
