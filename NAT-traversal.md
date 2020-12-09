@@ -13,13 +13,13 @@ There are multiple options how to traverse NAT depending on NAT type and whether
 - [PCP](#pcp)
 
 ## UltraGrid options
-UltraGrid currently implements [NAT PMP](#nat-pmp) which can be triggered by `-N` option. If you see something like this:
+UltraGrid currently implements [PCP](#pcp) and [NAT PMP](#nat-pmp) which can be triggered by `-N` option for the host _behind NAT_. If you see something like this:
 
-    $ uv -N -d gl
+    $ uv -N -d gl -r portaudio
     [NAT PMP] Public IP address: 93.184.216.34
     Successfully set NAT traversal with NAT PMP. Sender can send to external IP address.
 
-It means that UltraGrid ports (UDP 5004 and 5006 by default) are forwarded. Remote peer may send to the external IP address.
+It means that UltraGrid ports (UDP 5004 and 5006 by default) are forwarded. Remote peer may send to the external IP address. The `-N`/`--nat-traversal` parameter also accepts some options, see `uv -Nhelp`.
 
 ## UDP hole punching
 In this scenario, we assume **one host has a public IP** while the other doesn't. _We are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround._
