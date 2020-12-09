@@ -101,8 +101,11 @@ like this:
 
 Now this command can be split into three parts. **-t** is a parameter
 that tells ultragrid you are setting the sender (cap**T**ure).
-**example.com** here represents the IP of the receiver. Finally, the
-cryptic colon separated command is the sender card setting.
+**example.com** here represents the IP of the receiver.
+
+Finally, the cryptic colon separated command is the sender card setting.
+Currently it is not mandatory for most capture devices - if unset, the values
+are detected from input format.
 
 To determine your sender card setting, first use:
 
@@ -116,6 +119,9 @@ further device options by:
 You can now fill the rest of the information according to the list
 received. Note that different cards require different numbers of
 parameters.
+
+**Note:** The above command will send uncompressed video which will result 
+in a huge stream. If not desired, look at [Compression Settings](Compression-Settings "wikilink").
 
 ### Reciever settings
 
