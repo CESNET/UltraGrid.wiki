@@ -12,17 +12,16 @@ There is also a extra section dedicated [GUI compilation](#gui).
     + [Build environment](#build-environment)
     + [Building libraries](#building-libraries)
     + [CUDA](#cuda)
-  * [macOS](#macos)
-  * [Linux](#linux)
+  * [macOS](#macos)](#linux)
 - [Modules](#modules)
 - [Compiling UltraGrid](#compiling-ultragrid)
   * [Cross-compile (for Windows on Linux)](#cross-compile-for-windows-on-linux)
 - [Bundling](#bundling)
-  * [Linux](#linux-6)
-  * [macOS](#macos-3)
+  * [Bundling in Linux](#bundling-in-linux)
+  * [Bundling in macOS](#bundling-in-macos)
+    + [Bundling macOS GUI](#bundling-macos-gui)
+  * [Bundling in Windows](#bundling-in-windows)
     + [GUI](#gui)
-  * [Windows](#windows-8)
-    + [GUI](#gui-1)
 - [GUI](#gui-2)
   * [QT](#qt)
     + [macOS](#macos-4)
@@ -766,7 +765,7 @@ Distributions in *macOS*, *Linux* and *Windows* usually includes adding
 because of missing dependencies. For *Linux*, another option is to use a distribution
 package, which will, however, not be described here.
 
-## Linux
+## Bundling in Linux
 
 **Note:** further text describes creation of an **AppImage**. If you do
 not intend to create that package, you may ignore this part.
@@ -810,7 +809,7 @@ At last, call *appimagetool* from
 2. https://gitlab.com/probono/platformissues
 3. https://github.com/CESNET/UltraGrid/blob/master/data/scripts/Linux-AppImage/create-appimage.sh
 
-## macOS
+## Bundling in macOS
 
 On Mac systems, we recommend to create UltraGrid application bundle.
 UltraGrid itself doesn’t require this, but some drivers (SDL) do. To
@@ -833,7 +832,7 @@ command-line, use this command:
 
 `<path_to>/uv.app/Contents/MacOS/uv [params]`
 
-### GUI
+### Bundling macOS GUI
 
 If you build UltraGrid with GUI, you can use Makefile target
 **gui-bundle** (UltraGrid needs to be configured to compile the GUI, see
@@ -855,7 +854,7 @@ from the GUI bundle a DMG file.
 **Note:** See also the section GUI if QT was build as a dynamic library
 (Framework).
 
-## Windows
+## Bundling in Windows
 
 For Windows there exists a script *get\_dll\_depends.sh* inside source
 tree that generates dependencies of a executable and prints them on
