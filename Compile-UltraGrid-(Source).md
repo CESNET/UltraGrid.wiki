@@ -863,9 +863,15 @@ commandline. Please note that it is tailored to MSYS2 environment - it
 is a BASH script expecting *objdump* to be present and uses MSYS/cygwin
 paths. Intended use is something like:
 
-    for n in `./get_dll_depends.sh <dir>/uv`;
+    for n in `./get_dll_depends.sh <dir>/uv.exe`; do
         cp "$n" <dir>
     done
+
+The above won't work if some path contains spaces. In that case, something more complicated like following will be required ($DIR contains destination directory):
+
+    SAVED_IFS=$IFS
+    IFS="|"; for exe in $DIR/*exe; do for n in `data/scripts/get_dll_depends.sh "$exe" | tr "\n" "|"`; do cp "$n" $DIR; done; done
+    IFS=$SAVED_IFS
 
 ### GUI
 
