@@ -17,6 +17,7 @@ There is also a extra section dedicated [GUI compilation](#gui).
 - [Modules](#modules)
 - [Compiling UltraGrid](#compiling-ultragrid)
   * [Cross-compile (for Windows on Linux)](#cross-compile-for-windows-on-linux)
+  * [Cross-compile 64-bit ARM macOS](#cross-compile-64-bit-arm-macos)
 - [Bundling](#bundling)
   * [Bundling in Linux](#bundling-in-linux)
   * [Bundling in macOS](#bundling-in-macos)
@@ -757,6 +758,14 @@ Notes:
 2.  CPATH/LIBRARY\_PATH is optional to cancel potential incompatible
     includes/libs from host system
 3.  PKG\_CONFIG\_LIBDIR causes host system packages to be ignored
+
+## Cross-compile 64-bit ARM macOS 
+To compile for 64-bit macOS ARM (M1) on x86_64, you can issue this commands:
+
+    export ARCH='-arch arm64'
+    ./autogen.sh --host=arm64-apple-macos11
+
+**Note:** Appropriate Xcode supporting ARM is required (at least version 12).
 
 # Bundling
 
