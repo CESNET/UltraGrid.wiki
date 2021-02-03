@@ -7,13 +7,14 @@ If you want to use UltraGrid only locally, after the [Compilation step](#compili
 There is also a extra section dedicated [GUI compilation](#gui).
 
 # Table of Contents
+- [Table of Contents](#table-of-contents)
 - [Prerequisites](#prerequisites)
-  * [Windows](#windows)
-    + [Build environment](#build-environment)
+  * [Windows prerequisites](#windows-prerequisites)                                                       
+    + [Build environment](#build-environment)                                                             
     + [Building libraries](#building-libraries)
-    + [CUDA](#cuda)
-  * [macOS](#macos)
-  * [Linux](#linux)
+    + [CUDA](#cuda)  
+  * [macOS prerequisites](#macos-prerequisites)
+  * [Linux prerequisites](#linux-prerequisites)
 - [Modules](#modules)
 - [Compiling UltraGrid](#compiling-ultragrid)
   * [Cross-compile (for Windows on Linux)](#cross-compile-for-windows-on-linux)
@@ -23,19 +24,19 @@ There is also a extra section dedicated [GUI compilation](#gui).
   * [Bundling in macOS](#bundling-in-macos)
     + [Bundling macOS GUI](#bundling-macos-gui)
   * [Bundling in Windows](#bundling-in-windows)
-    + [GUI](#gui)
-- [GUI](#gui-2)
+    + [Bundling Windows GUI](#bundling-windows-gui)
+- [GUI](#gui)
   * [QT](#qt)
-    + [macOS](#macos-4)
+    + [macOS GUI](#macos-gui)
       - [Dynamic Linking](#dynamic-linking)
       - [Static Linking](#static-linking)
-    + [Linux](#linux-7)
+    + [Linux GUI](#linux-gui)
 
 # Prerequisites
 
 In general, a working _build environment_ including a **C** and **C++** compiler is requested. **POSIX shell** is also required to run the _configure_ script. Also _autotools_ (autoconf, automake) are strongly recommended to be able to generate the _configure_ script if not present (only in releases). _C99_ C compiler and _C++17_-capable C++ compiler is required (currently at least with the feature set offered by **GCC 6**). **Pthread** library is also needed.
 
-## Windows
+## Windows prerequisites
 
 For compilation under Windows, you will need to use **MinGW** or
 **MinGW-w64** (the latter one is recommended). Visual Studio with MSVC
@@ -85,7 +86,7 @@ path, eg. something like the following (VS 2019):
 
 Furthermore, you need to have nvcc (CUDA compiler) in your path (usually already so, if not, add it).
 
-## macOS
+## macOS prerequisites
 
 On macOS you need to have Xcode with command line tools (need to be
 installed separately). Recommended is also to install
@@ -100,7 +101,7 @@ For bundling, a tool called **dylibbundler** is recommended. Instead of using th
 
 `git clone https://github.com/SCG82/macdylibbundler.git && cd macdylibbundler && cmake .  && make && sudo cp dylibbundler /usr/local/bin`
 
-## Linux
+## Linux prerequisites
 
 For Linux build you generally need working build environment, eg. for
 Debian/Ubuntu:
@@ -882,7 +883,7 @@ The above won't work if some path contains spaces. In that case, something more 
     IFS="|"; for exe in $DIR/*exe; do for n in `data/scripts/get_dll_depends.sh "$exe" | tr "\n" "|"`; do cp "$n" $DIR; done; done
     IFS=$SAVED_IFS
 
-### GUI
+### Bundling Windows GUI
 
 Use **windeployqt** to add QT assets.
 
@@ -911,7 +912,7 @@ When started, the GUI tries to find UltraGrid (uv) executable in system
 path or application bundle (macOS). Custom location can be provided with
 *--with-uv* parameter.
 
-### macOS
+### macOS GUI
 
 See [QT deployment](https://doc.qt.io/qt-5.11/osx-deployment.html)
 
@@ -943,7 +944,7 @@ correct link flags (otherwise eg. libqtpcre2 may be omitted):
 
 `./configure --enable-qt --enable-qt-static`
 
-### Linux
+### Linux GUI
 
 For portable application it is mostly recommended static Qt build (eg.
 for AppImage) although *linuxdeployqt* also exists. The procedure is
