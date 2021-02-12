@@ -37,7 +37,8 @@ Notes:
 
    for the UltraGrid instance that is part of the conference (**not** the mixer) and use that port with the mixer for this particular host:
    
-       nodeX$ hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M nodeY -P 5008 localhost
+       nodeX$ hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M nodeY \
+           -P 5008 localhost
 
 ## Audio Mixer
 
@@ -46,7 +47,6 @@ To start the audio mixer run:
 `uv -r mixer:algo=linear`
 
 The general usage of the audio mixer is as follows:
-
 
     uv -r mixer[:codec=<codec>][:algo={linear|logarithmic}]
     
@@ -64,7 +64,7 @@ Notes:
 2.	Mixer uses default port for receiving, therefore if you want to use it
 	on machine that is a part of the conference, you must **change** the default audio **RX port**, eg. to 5010:
 
-	`uv -s <your_capture> -r <playback> -P 5004:5004:`**`5010`**`:5006`
+	`uv -s <your_capture> -r <playback> -P 5004:5004:5010:5006
 
 	for the UltraGrid instance that is part of the conference (**not** the mixer!).
 
