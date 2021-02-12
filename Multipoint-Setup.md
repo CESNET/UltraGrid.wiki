@@ -51,6 +51,6 @@ reflector (you may also use *hd-rum*, doesn't work on MSW):
 
 ## See also
 
-  - [Reflector settings](Reflector_settings "wikilink")
-  - [Transcoding reflector](Transcoding_reflector "wikilink")
-  - [Videoconferencing Mode](Videoconferencing_Mode "wikilink")
+  - [[Reflector settings]]
+  - [[Transcoding reflector]]
+  - [[Videoconferencing Mode]]
