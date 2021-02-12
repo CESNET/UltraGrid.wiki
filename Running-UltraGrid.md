@@ -14,6 +14,7 @@ called **uv** (from "***U**ltraGrid* ***v**ideo*").
   * [Duplex](#duplex)
   * [Bidirectional simplex](#bidirectional-simplex)
 - [Advanced Settings](#advanced-settings)
+- [Use Cases](#use-cases)
 - [GUI](#gui)
   * [Invoking the GUI](#invoking-the-gui)
   * [UltraGrid GUI Usage](#ultragrid-gui-usage)
@@ -215,6 +216,12 @@ corresponding sections:
   - [Video Postprocessors](Video-Postprocessors "wikilink")
   - [Video Switcher](Video-Switcher "wikilink")
   - [Videoconferencing Mode](Videoconferencing-Mode "wikilink")
+
+## Use Cases
+
+Page [[Use Cases]] presents some useful Use Cases, including:
+- [[Live web streaming with Nginx]]
+- [[NAT traversal]]
 
 ## GUI
 
