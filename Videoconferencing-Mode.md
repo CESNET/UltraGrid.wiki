@@ -6,29 +6,38 @@ For the **video** UltraGrid scales and composes the incoming video streams in a 
 
 See also [[Multipoint Setup]] if you want to omit mixing and run the multipoint directly. This is usually only suitable for few parties (3-4) otherwise it is rather complex to setup provided that it should be a full mesh setup.
 
+## Table of Contents
+
+- [Video Mixer](#video-mixer)
+- [Audio Mixer](#audio-mixer)
+- [Example Use Case](#example-use-case)
+- [See also](#see-also)
+
+## Video Mixer
+
 **Note:** Videoconference must be compiled-in. If not, check [[Compile UltraGrid (Source)#Conference]]. You can verify presence of the module with following command:
 
     uv -d help | grep conference
 
-## Video Mixer
-
 To start the video mixer run:
 
-`hd-rum-transcode --conference <width>:<height>:<fps> 8M 5004 <host1_opts> <host1> <host2_opts> <host2> ... <hostn_opts> <hostn>`
+    hd-rum-transcode --conference <width>:<height>:<fps> 8M 5004 <host1_opts> <host1> \
+        <host2_opts> <host2> ... <hostn_opts> <hostn>
 
 Sample usage is:
 
-`hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M receiver1 receiver2 -c JPEG receiver3`
+    hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M receiver1 \
+        receiver2 -c JPEG receiver3
 
 Notes:
 
-1. If you want to run the mixer on a machine that is part of the conference, change RX video port to eg. 5008:
+1. If you want to run the _mixer_ on a machine that is part of the conference, change RX video _any_ unused port, eg. **5008**:
+   
+       nodeX$ uv -d gl -t <your_capture> -P 5008:5004
 
-	`nodeX$ uv -d gl -t <your_capture> -P `**`5008`**`:5004:5006:5006`
-
-	for the UltraGrid instance that is part of the conference (**not** the mixer) and use that port with the mixer for this particular host:
-
-	`nodeX$ hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M nodeY `**`-P 5008 `**` localhost`
+   for the UltraGrid instance that is part of the conference (**not** the mixer) and use that port with the mixer for this particular host:
+   
+       nodeX$ hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M nodeY -P 5008 localhost
 
 ## Audio Mixer
 
