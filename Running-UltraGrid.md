@@ -43,7 +43,7 @@ path to the bundle (_Disk Images_ are usually mounted in `Volumes`) .
 To run an **AppImage** on Linux, make sure you [make it
 executable](Install-UltraGrid#AppImage "wikilink"). Then you can run it:
 
-    ./UltraGrid-latest-armhf.AppImage [args] <receiver>
+    ./UltraGrid-continuous-x86_64.AppImage [args] <receiver>
 
 Last but not least option is to use the [UltraGrid
 GUI](Running-UltraGrid#GUI "wikilink").
