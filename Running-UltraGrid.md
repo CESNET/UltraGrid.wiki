@@ -58,7 +58,7 @@ analogous to running the actual _UltraGrid_ executable, eg.:
     .\hd-rum-transcode.exe                                           # Windows (PowerShell)
 
 There is only a slight difference in case of **AppImage** where the actual file is all-in-one binary
-and individual executables are hidden inside. Therefor you need to use slightly different form:
+and individual executables are hidden inside. Therefore you need to use slightly different form:
 
     ./UltraGrid-continuous-x86_64.AppImage --tool hd-rum-transcode [args]
     # Available tools can be listed in help:
