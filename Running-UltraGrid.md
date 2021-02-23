@@ -51,7 +51,7 @@ GUI](Running-UltraGrid#GUI "wikilink").
 
 ### Other tools
 
-You may also want to run other executables distributed with UltraGrid, like _reflectors_. This is usually quite
+You may also want to run other executables distributed with UltraGrid, like **reflectors**. This is usually quite
 analogous to running the actual _UltraGrid_ executable, eg.:
 
     /Volumes/ULTRAGRID/uv-qt.app/Contents/MacOS/hd-rum-transcode     # macOS
