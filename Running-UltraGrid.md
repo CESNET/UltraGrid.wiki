@@ -6,6 +6,7 @@ called **uv** (from "***U**ltraGrid* ***v**ideo*").
 
 ## Table of Contents
 - [Invoking](#invoking)
+  * [Other tools](#other-tools)
 - [Basics](#basics)
 - [Sending/receiving](#sendingreceiving)
   * [Sender settings](#sender-settings)
@@ -48,6 +49,20 @@ executable](Install-UltraGrid#AppImage "wikilink"). Then you can run it:
 Last but not least option is to use the [UltraGrid
 GUI](Running-UltraGrid#GUI "wikilink").
 
+### Other tools
+
+You may also want to run other executables distributed with UltraGrid, like _reflectors_. This is usually quite
+analogous to running the actual _UltraGrid_ executable, eg.:
+
+    /Volumes/ULTRAGRID/uv-qt.app/Contents/MacOS/hd-rum-transcode     # macOS
+    .\hd-rum-transcode.exe                                           # Windows (PowerShell)
+
+There is only a slight difference in case of **AppImage** where the actual file is all-in-one binary
+and individual executables are hidden inside. Therefor you need to use slightly different form:
+
+    ./UltraGrid-continuous-x86_64.AppImage --tool hd-rum-transcode [args]
+    # Available tools can be listed in help:
+    ./UltraGrid-continuous-x86_64.AppImage -h
 ## Basics
 
 Any specific sender-receiver connection can be established by appending
