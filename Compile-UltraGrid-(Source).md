@@ -56,7 +56,7 @@ to autoconf run smoothly. Place it to
 
 Following command is recommended to install needed dependencies inside *MSYS2*:
 
-    pacman -Sy autoconf automake make mingw-w64-x86_64-toolchain pkg-config
+    pacman -Sy autoconf automake libtool make mingw-w64-x86_64-toolchain pkg-config
 
 ### Building libraries
 
