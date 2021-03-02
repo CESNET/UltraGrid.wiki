@@ -783,39 +783,18 @@ package, which will, however, not be described here.
 **Note:** further text describes creation of an **AppImage**. If you do
 not intend to create that package, you may ignore this part.
 
-First, compile UltraGrid. Although not necessary, it is recommended to
+First, configure UltraGrid with required configuration. Although not necessary, it is recommended to
 use plugins:
 
 `./autogen.sh --enable-plugins`
 
-Then make a directory (we will use _AppDir_ below). Use it as a dest dir of make:
+you may also add Qt GUI:
 
-`make DESTDIR=AppDir install`
+`./autogen.sh --enable-plugins --enable-qt`
 
-Copy libraries to _AppDir/lib_ (eg. using ldd on **uv** executable).
-**Do not bundle** glibc libraries (eg. listed
-[here](https://gitlab.com/probono/platformissues#glibc)) except
-*libnsl.so.1* (which Fedora 28 doesn't distribute by default). You may
-also consider removing other libraries mentioned at that page.
+Then use a script [create-appimage.sh](https://github.com/CESNET/UltraGrid/blob/master/data/scripts/Linux-AppImage/create-appimage.sh) to create an AppImage:
 
-Create *AppDir/AppRun*, eg.:
-
-    #!/bin/sh
-    DIR=`dirname $0
-    export LD_LIBRARY_PATH=$DIR/lib${LD_LIBRARY_PATH:+":$LD_LIBRARY_PATH"}
-    $DIR/bin/uv "$@"
-
-Supply *icon* and *.desktop* file (can be taken from UltraGrid *data*
-directory):
-
-`cp data/ultragrid.png AppDir/ultragrid.png`  
-`cp data/uv-qt.desktop AppDir/ultragrid.desktop`
-
-At last, call *appimagetool* from
-[AppImageKit](https://github.com/AppImage/AppImageKit/) to the
-*AppDir*:
-
-`appimagetool AppDir UltraGrid.AppImage`
+`./data/scripts/Linux-AppImage/create-appimage.sh`
 
 **References:**
 1. https://github.com/AppImage/AppImageKit/wiki/Creating-AppImages
