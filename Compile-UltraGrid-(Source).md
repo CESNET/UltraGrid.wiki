@@ -155,11 +155,13 @@ It is recommended that whenever you modify an environment variable, you may add 
 | scale | gl | libgl1-mesa-dev | | | |
 | screen | none (OSX) x11 (Linux) | libx11-dev | | | |
 | SDL | sdl2 \| sdl \>= 1.2.14 | libsdl2-dev \| libsdl1.2-dev | SDL2-devel \| SDL-devel | | |
+| SpeexDSP | speexdsp | libspeexdsp-dev | speexdsp-devel | SpeexDSP is very **recommended** if using audio (otherwise resampling won't work) | no |
 | [SPOUT](#spout) | | | | | |
 | [Syphon](#syphon) | | | | | |
 | swmix | gl | libgl1-mesa-dev | | | |
 | UYVY | CUDA | nvidia-cuda-toolkit | | | |
 | V4L2 | libv4l2 libv4lconvert | libv4l-dev | libv4l-devel | | |
+| zfec (Reed-Solomon) | - | (python3-zfec contains zfec) | - | initialize `ext-dep/zfec` submodule | no |
 
 **¹** If applicable, requirements are in pkg-config compatible format.
 
