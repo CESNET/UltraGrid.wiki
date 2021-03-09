@@ -138,7 +138,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | DeckLink | DesktopVideo | | | DesktopVideo is not needed for UltraGrid compilation (only for drivers) | |
 | [DELTACAST](#deltacast) | VideoMasterHD SDK | | | | yes        |
 | [GL](#gl-display) | glew GLUT gl | libglew-dev freeglut3-dev libgl1-mesa-dev                             | mesa-libGL-devel freeglut-devel glew-devel | | |
-| [GPUJPEG](#gpujpeg) | libgpujpeg | (submodule of UltraGrid, see below) | | | |
+| [GPUJPEG](#gpujpeg) | libgpujpeg | | | | |
 | JACK audio driver | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
 | JACK transport | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
 | JPEG to DXT | CUDA libgpujpeg | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories) | | | |
@@ -428,42 +428,16 @@ pages](http://developer.nvidia.com/cuda-downloads) or with distro
 packages/
 
 ### Obtaining GPUJPEG library
+Easiest way to obtain GPUJPEG for use with UltraGrid is to run a script `bootstrap_gpujpeg.sh` from within UltraGrid sources:
 
-GPUJPEG sources are distributed as a submodule within UltraGrid GIT, run
-following command to fetch current version:
+`./bootstrap_gpujpeg.sh [-d|-f|-h|-s|-u]`
 
-`git submodule update --init`
-
-The same command can be then use to update GPUJPEG to latest version
-referenced by UltraGrid.
-
-Official repository of GPUJPEG can be found here
-[here](https://github.com/CESNET/GPUJPEG). (UltraGrid submodule is
-tracked from there.)
-
-#### Compile
-
-Enter the GPUJPEG directory and compile the library.
-
-    cd gpujpeg
-    ./autogen.sh
-    make
-    make install
-
-You may wish to also run *ldconfig*. Then you can configure UltraGrid as
-usual.
-
-More information on compilation can be found [here](https://github.com/CESNET/GPUJPEG#compile).
+By default it downloads and compiles GPUJPEG statically and locally so that UltraGrid can find it. Other options for the script can be seen if you enter `-h`.
 
 ### Configuring UltraGrid
+Issue following command to ensure that GPUJPEG is enabled:
 
-UltraGrid configuration script expects that CUDA Toolkit installation is
-located either in /usr/local/cuda or in system default paths. If so, no
-other action is required. If it is located in other place, you can pass
-its directory to UltraGrid configuration script with
-*–with-cuda=\<dir\>* parameter. Eg.:
-
-`./autogen.sh --with-cuda=/opt/cuda/`
+`./autogen.sh --enable-gpujpeg`
 
 You should verify if GPUJPEG is going to be compiled from the script
 output. Look for line like this:
