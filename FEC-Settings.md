@@ -2,9 +2,9 @@
 recognized automatically with receiver. All schemes can be used for
 video while first one (multiplied stream) is eligible also for audio.
 
-For high-bitrate video (uncompressed, JPEG, DXT) it is usually a good
-idea to use *LDGM*. For lower bitrate video (H.264/HEVC) it is advisable
-to use *Reed-Solomon*. In other words, in the range 50-100 Mbps, both options
+For _high-bitrate video_ (**uncompressed**, **JPEG**, **DXT**) it is usually a good
+idea to use **LDGM**. For lower bitrate video (**H.264/HEVC**) it is advisable
+to use **Reed-Solomon**. In other words, in the range _50-100_ Mbps, both options
 can be considered, for less Reed-Solomon while for more LDGM would be suitable.
 
 # Table of Contents
@@ -28,14 +28,14 @@ where:
   - **\<fec\>** - one of FEC schemes introduced below. For audio only
     suitable scheme is **mult** (interleaved multipiled stream).
 
-If unsure which scheme to use, follow these rules:
+Following rules are _recommended_ for _FEC_ selection:
 
-1.  for audio, if FEC is needed, use always interleaved multiplied
-    stream
-2.  for high bandwidth video (JPEG, uncompressed) use LDGM. In case of
+1.  for **audio**, if FEC is needed, use always interleaved multiplied
+    stream (others are not supported)
+2.  for **high bandwidth video** (JPEG, uncompressed) use **LDGM**. In case of
     higher bitrates (uncompressed) use GPU for both encoding and
     decoding.
-3.  for lower-bitrate video (HEVC/H.264) use a Reed-Solomon scheme
+3.  for **lower-bitrate** video (HEVC/H.264) use a **Reed-Solomon** scheme
 
 # Interleaved multiplied stream
 
