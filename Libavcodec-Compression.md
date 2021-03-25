@@ -41,7 +41,7 @@ Usage:
 
     uv -t deltacast -c libavcodec:codec=H.264 <address>                 # use H.264
     uv -t deltacast -c libavcodec:codec=H.264:bitrate=20M <address>     # specifies requested bitrate
-    uv -t deltacast -c libavcodec:codec=H.264:subsampling=420 <address> # use subsampling 420 (default 422 for interlaced, 420 for progressive)
+    uv -t deltacast -c libavcodec:codec=H.264:subsampling=420 <address> # enforce 4:2:0 subsampling (may be needed for the stream to be decodable with VAAPI)
 
 Using **NVENC** encoding (NVIDIA only):
 
@@ -134,6 +134,10 @@ There are actually 2 possiblities how to use HW accelerated decoding with libavc
    **Note:** Using a **cuvid** may introduce additional latency.
 
 Prefer **CUVID** decoders for higher bit depths because current UltraGrid **VAAPI**/**VDPAU** implementation supports only 8-bits decoding.
+
+**Note:** If using **VAAPI** for decoding, set _4:2:0_ subsampling on the encoder, otherwise decoding won't work, eg.:
+
+`uv -t testcard -c libavcodec:encoder=libx264:subsampling=420 <receiver>`
 
 ### macOS
 
