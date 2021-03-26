@@ -26,3 +26,8 @@ VDPAU decoding for H.264 works, but only in copy mode. It looks like the GL-VDPA
 ### AMF
 
 Windows _encode_ acceleration with **AMF** works but doesn't support _intra-refresh_ which means that there will be required larger bandwidth to avoid packet loss due to excessive I-frames.
+
+#### Tweaks
+
+* enable intra refresh: https://ffmpeg.org/doxygen/trunk/amfenc__h264_8c_source.html (currently /26th Mar 21/, however, not in upstream)
+* use quality constrain parameter, eg. `:qp_i=36`. This on one hand solves bitrate variance, on the other causes artifacts on the _I-frames_
