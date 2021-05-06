@@ -338,10 +338,12 @@ command-line shell (Command Prompt or PowerShell) only by substituting
 path separators.
 
     CMAKE=`/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/Installer/vswhere.exe -latest -find **\\Bin\\CMake.exe`
+    $CMAKE -DBUILD_STATIC=false -G 'Visual Studio 16 2019' -A x64 .
+    $CMAKE --build . --config Release
+<!-- MSBuild is an alternative, but more straightforward is to use cmke
     MSBUILD=`/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/Installer/vswhere.exe -latest -requires Microsoft.Component.MSBuild -find MSBuild\\**\\Bin\\MSBuild.exe`
-    $CMAKE -DBUILD_STATIC=false -A x64 .
     $MSBUILD CineFormSDK.sln -property:Configuration=Release`
-
+-->
 ## Conference
 
 For video-conferencing mode you need to have **OpenCV** installed.
