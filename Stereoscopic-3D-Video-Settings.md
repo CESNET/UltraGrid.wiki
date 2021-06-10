@@ -47,11 +47,15 @@ uv -d decklink:fullhelp # to see full list of packings
 
 -   dual-head HW - DeckLink Quad or 2x Intensity HDMI
     
-    `uv -d decklink:0,1 -M 3D <senderIP> # (supposing 0 and 1 are indices of Quad's output ports or Intensities' indices)`
+    `uv -d decklink:0,1 -M 3D <senderIP>`
+    
+    (supposing 0 and 1 are indices of Quad's output ports or Intensities' indices)
 
 -   dual-head HW - DeckLink HD Extreme 3D
     
-    `uv -d decklink:0:3D -M 3D <senderIP # (supposing 0 is index of DeckLink HD Extreme 3D card)`
+    `uv -d decklink:0:3D -M 3D <senderIP`
+    
+    (0 is index of DeckLink HD Extreme 3D card)
 
 -   interlaced scanline video using GL (scaling is not currently supported). SDL (or another device) should be analogous:
     
