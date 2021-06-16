@@ -19,3 +19,5 @@ Current RTP packet types used by UltraGrid are following:
 </dl>
 
 Other packet types may be also used by UltraGrid in compatible mode - 0, 8, 26 (defined by RFC 3551), 96 (for H.264) and 97 (audio), both defined by SDP.
+
+Definition in UltraGrid code can be found in [rtp_type.h](https://github.com/CESNET/UltraGrid/blob/master/src/rtp/rtp_types.h).
