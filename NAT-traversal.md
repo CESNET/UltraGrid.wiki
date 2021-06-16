@@ -53,7 +53,7 @@ to generate a dummy keepalive traffic (to keep the connection open).
 ### Outside NAT  (host A)
 In easiest case you can run UltraGrid as usual (assuming you now B's NAT IP address):
 
-`uv -t decklink -d gl NAT`
+`uv -t decklink -d gl B_NAT`
 
 This is sufficient if you send and receive, if outside UltraGrid is **sender** only, use:
 
@@ -61,15 +61,17 @@ This is sufficient if you send and receive, if outside UltraGrid is **sender** o
 
 This is because if UltraGrid acts as a sender only, it uses random source port which may confuse NAT.
 
-This works as long as you know the NAT address and NAT keeps port numbers unchanged. If not, you may obtain the address of the B's NAT and source port by runnig:
+This works as long as you know the NAT address and NAT keeps port numbers unchanged. If not, you may obtain the address of the B's NAT and source port by running:
 
-`sudo jnettop -i eth0 -x 'udp port 5004'`
+<!--`sudo jnettop -i eth0 -x 'udp port 5004'`-->
+    sudo tcpdump udp port 5004 2>/dev/null | head -n 1
+    16:24:25.346523 IP receiver_ip.57278 > sender_ip.5004: UDP, length 68
 
-There you should see address and src port (in jnettop the column right next to address) of the NAT.
+There you should see address and src port of the NAT.
 
 With this knowledge, you can send to B using the NAT address and port:
 
-`uv -t decklink -P 5004:NAT_RX NAT_IP`
+`uv -t decklink -P 5004:57278 receiver_ip`
 
 ### Audio
 Audio setup is not described to details for simplicity but is analogous to video - we need *always* send data from inside the NAT (host B) to keep the UDP hole opened.
