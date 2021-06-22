@@ -7,10 +7,12 @@ either source release or binary packages suitable for your system.
 - [Binaries](#binaries)
   * [Linux binaries](#linux-binaries)
     + [Debian and Ubuntu](#debian-and-ubuntu)
+      <!--
       - [Debian 10 Buster](#debian-10-buster)
       - [Debian 9 Stretch](#debian-9-stretch)
       - [Ubuntu 20.04 Focal Fossa](#ubuntu-2004-focal-fossa)
       - [Ubuntu 18.04 Bionic Beaver](#ubuntu-1804-bionic-beaver)
+      -->
     + [AppImage](#appimage)
       - [ARM](#arm)
   * [Windows binaries](#windows-binaries)
@@ -32,8 +34,14 @@ repositories. If you encounter a problem with unmet dependencies, please
 refer to repository installation instruction on repository homepage.
 
 ### Debian and Ubuntu
+**Note:**: *Debian* and *Ubuntu* package build is temporarily disabled, please use an
+[AppImage](https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage) instead.
 
-**Note:** If using a newer *Ubuntu* version than listed, please use a
+<!--
+
+EDITOR TODO: uncomment also TOC
+
+**Note:** If using a newer *Ubuntu* version than listed, please use an
 [AppImage](https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage)
 for current *UltraGrid* version.
 
@@ -80,6 +88,7 @@ If you want to get the most fresh version of UltraGrid you can install
 it with:
 
 `sudo apt-get install ultragrid-nightly`
+-->
 
 ### AppImage
 
