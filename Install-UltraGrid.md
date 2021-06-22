@@ -1,0 +1,209 @@
+Here you can download the **UltraGrid** for your computer. You can use
+either source release or binary packages suitable for your system.
+
+# Table of contents
+
+- [Table of contents](#table-of-contents)
+- [Binaries](#binaries)
+  * [Linux binaries](#linux-binaries)
+    + [Debian and Ubuntu](#debian-and-ubuntu)
+      - [Debian 10 Buster](#debian-10-buster)
+      - [Debian 9 Stretch](#debian-9-stretch)
+      - [Ubuntu 20.04 Focal Fossa](#ubuntu-2004-focal-fossa)
+      - [Ubuntu 18.04 Bionic Beaver](#ubuntu-1804-bionic-beaver)
+    + [AppImage](#appimage)
+      - [ARM](#arm)
+  * [Windows binaries](#windows-binaries)
+  * [macOS binaries](#macos-binaries)
+- [Source](#source)
+  * [Latest stable release](#latest-stable-release)
+  * [Older versions](#older-versions)
+  * [Sources](#sources)
+
+# Binaries
+
+## Linux binaries
+
+The Linux binaries are hosted in the repository of [Laboratory of
+Advanced Network
+Technologies](https://www.sitola.cz/wordpress/repository/en/). This
+repository holds certain 3rd party dependencies, namely CUDA
+repositories. If you encounter a problem with unmet dependencies, please
+refer to repository installation instruction on repository homepage.
+
+### Debian and Ubuntu
+
+**Note:** If using a newer *Ubuntu* version than listed, please use a
+[AppImage](https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage)
+for current *UltraGrid* version.
+
+UltraGrid is packaged using the SITOLA repository and default packaging
+systems. The latest release is usually packaged within a month following
+official release. In order to install it you need to:
+
+  - Install the SITOLA repository. To do this, download the latest
+    sitola-repo package available for your distribution and install it:
+
+    #### Debian 10 Buster
+    
+        wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_10.0/all'
+        sudo dpkg -i sitola-repo_*.deb
+
+    #### Debian 9 Stretch
+
+        wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Debian_90/all/'
+        sudo dpkg -i sitola-repo_*.deb
+
+    #### Ubuntu 20.04 Focal Fossa
+
+        wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_2004/all/'
+        sudo dpkg -i sitola-repo_*.deb
+
+    #### Ubuntu 18.04 Bionic Beaver
+
+        wget -r -nd -nH -np -A 'sitola-repo*.deb' 'http://obs.fi.muni.cz:82/sitola/Ubuntu_1804/all/'
+        sudo dpkg -i sitola-repo_*.deb
+
+  - After the installation run *apt-get update* to update the package
+    cache.
+
+    `sudo apt-get update`
+
+  - Install UltraGrid
+
+    `sudo apt-get install ultragrid`
+
+Consider updating your system configuration (follow [OS
+Setup](OS-Setup-UltraGrid "wikilink")).
+
+If you want to get the most fresh version of UltraGrid you can install
+it with:
+
+`sudo apt-get install ultragrid-nightly`
+
+### AppImage
+
+AppImage is a format of SW distribution of a portable Linux application
+without needing a superuser permissions. Available versions for
+**x86\_64** (for **ARM** scroll below):
+
+  - **continuous** -
+    [UltraGrid-continuous-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage)
+  - version **1.6** -
+    [UltraGrid-1.6-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6-x86_64.AppImage)
+  - version **1.5** -
+    [UltraGrid-1.5.glibc2.17-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.5/UltraGrid-1.5.glibc2.17-x86_64.AppImage)
+
+AppImage can be run without installing but there may occur small
+incompatibilities. **Download** it:
+
+    wget https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage
+    chmod a+x UltraGrid-continuous-x86_64.AppImage
+
+Then, you can directly **run UltraGrid**:
+
+`./UltraGrid-continuous-x86_64.AppImage -v`
+
+You may also need install and load a *FUSE* module prior to running the
+AppImage:
+
+    apt-get -y install fuse
+    modprobe fuse # the module may be also added to /etc/modules
+
+If you see something like this:
+
+``/tmp/.mount_UltraGk8iU7S/bin/uv: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.17' not found (required by /tmp/.mount_UltraGk8iU7S/bin/uv)``
+
+That means that you don't have a distribution new enough - if so, please
+let us know.
+
+Continuous image is **compatible** (tested) with:
+
+  - current *Arch Linux* (except of OpenGL display, SDL2 works; requires
+    *fuse2*)
+  - *Debian* 9, 10
+  - *Fedora* 28, 32 (except of OpenGL display)
+  - *OpenSUSE Leap 15* (SDL may be broken)
+  - *Ubuntu* 16.04, 18.04, 20.04
+
+**Doesn't** work with:
+
+  - *CentOS* 6, 7 (release 1.5 works for CentOS 7)
+
+#### ARM
+
+There are 2 *experimental* AppImages for ARM Linux distributions:
+
+  - **continuous ARM HF** -
+    [UltraGrid-latest-armhf.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-latest-armhf.AppImage)
+    - based on **Raspberry Pi OS**, recommended for **Raspberry Pi**
+    (requires version **2019-06-20**)
+  - **continuous ARM 64** -
+    [UltraGrid-latest-arm64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-latest-arm64.AppImage)
+    - based on **Debian 10**
+
+For instructions how to run the AppImage please look in the parent
+section.
+
+## Windows binaries
+
+  - **continuous build** -
+    <https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-win64.zip>
+  - version **1.6** -
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6-win64.zip>
+  - version **1.5** -
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.5/UltraGrid-1.5-win64.zip>
+  - version **1.4** -
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4-win32.zip>
+  - version **1.3** -
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-win32.zip>
+
+## macOS binaries
+
+For version 1.5 and below, it is necessary to allow to open apps from
+unidentified developers on macOS. This requires additional steps on
+macOS 10.15 Catalina. See
+<https://www.geekrar.com/how-to-allow-third-party-apps-install-on-macos-catalina/>
+for more details and tutorial.
+
+  - **continuous build**
+    [UltraGrid-continuous.dmg](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous.dmg)
+    - most recent build, intended for macOS **10.15**
+  - **alternative build**
+    [UltraGrid-nightly-alt.dmg](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-nightly-alt.dmg)
+    - also current build, intended systems with older macOS versions
+    (**10.11+**)
+  - version **1.6** (30 Jun 2020)
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6.dmg>
+  - version **1.5** (8 Oct 2018)
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.5/UltraGrid-1.5.dmg>
+  - version **1.4** (31 Mar 2017)
+    [UltraGrid-1.4.dmg](https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4.dmg)
+  - version **1.3** (23 Dec 2014)
+    [UltraGrid-1.3-OSX.dmg](https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-OSX.dmg)
+
+# Source
+
+## Latest stable release
+
+  - version **1.6** (released 30 Jun 2020)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.6.tar.gz),
+    [zip](https://github.com/CESNET/UltraGrid/archive/v1.6.zip))
+
+## Older versions
+
+  - version **1.5** (released 8 Oct 2018)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.5.tar.gz),
+    [zip](https://github.com/CESNET/UltraGrid/archive/v1.5.zip))
+  - version **1.4** (released 31 Mar 2017)
+    ([ultragrid-1.4.tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.4.tar.gz))
+  - version **1.3** (released 23 Dec 2014)
+    ([ultragrid-1.3.tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.3.tar.gz))
+  - version **1.2**
+    ([ultragrid-1.2.tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.2.tar.gz))
+
+## Sources 
+
+  - [GIT Repository (most recent, but may be unstable)](https://github.com/CESNET/UltraGrid.git)
+  - [GIT Snapshot](https://github.com/CESNET/UltraGrid/archive/continuous.zip)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/continuous.tar.gz))
