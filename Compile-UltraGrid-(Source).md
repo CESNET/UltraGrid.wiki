@@ -161,7 +161,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | swmix | gl | libgl1-mesa-dev | | | |
 | UYVY | CUDA | nvidia-cuda-toolkit | | | |
 | V4L2 | libv4l2 libv4lconvert | libv4l-dev | libv4l-devel | | |
-| zfec (Reed-Solomon) | - | (python3-zfec contains zfec) | - | compiled if `ext-dep/zfec` submodule initialized | no |
+| zfec (Reed-Solomon) | - | python3-zfec or a submodule | - | compiled if `ext-dep/zfec` submodule initialized or python-zfec installed | no |
 
 **¹** If applicable, requirements are in pkg-config compatible format.
 
