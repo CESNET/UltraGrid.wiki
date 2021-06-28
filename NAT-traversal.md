@@ -7,10 +7,11 @@ There are multiple options how to traverse NAT depending on NAT type and whether
   * [Outside NAT (host A)](#outside-nat--host-a)
   * [Audio](#audio)
   * [Both hosts private address](#both-hosts-private-address)
-- [STUN](#stun)
-- [NAT PMP](#nat-pmp)
-- [UPnP IGP](#upnp-igp)
-- [PCP](#pcp)
+- [External tools](#external-tools)
+  * [STUN](#stun)
+  * [NAT PMP](#nat-pmp)
+  * [UPnP IGP](#upnp-igp)
+  * [PCP](#pcp)
 
 ## UltraGrid options
 UltraGrid currently implements [PCP](#pcp) and [NAT PMP](#nat-pmp) which can be triggered by `-N` option for the host _behind NAT_. If you see something like this:
@@ -91,7 +92,10 @@ In this setup either one of techniques bellow may be used.
 
 Another option is to host a relay/translator on some third party host with public IP address. To realize such a scenario, you can use [reflectors](Reflector-settings "wikilink").
 
-## STUN
+## External tools
+Tools/protocol listed below can facilitate NAT traversal for UltraGrid stream using external tools. Its applicability depends on NAT type and its setting.
+
+### STUN
 **Note:** Not tested 
 
 STUN can be used to discover external address and port mapping that can be subsequently used by other side to send to.
@@ -107,7 +111,7 @@ Then match your NAT type according to [this page](http://wiki.snom.com/Networkin
 
     hostB$ uv -t testcard -c libavcodec -P 3478:5004 <hostA_external_IP>
 
-## NAT PMP
+### NAT PMP
 [NAT PMP](https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol) is a signalization technique to instruct gateway to forward ports, sample usage using [libnatpmp](http://miniupnp.free.fr/libnatpmp.html):
 
     natpmpc -a 5004 5004 UDP 7200
@@ -117,7 +121,7 @@ adds forwarding of UDP ports 5004 and 5006 to current host for 7200 seconds.
 
 **Note:** NAT PMP is supported natively by UltraGrid.
 
-## UPnP IGP
+### UPnP IGP
 You can use [MiniUPnP](http://miniupnp.free.fr/) tool, first check status:
 
     upnpc -s
@@ -127,7 +131,7 @@ If your router accepts IGP, you can set forwarding:
     upnpc -a <IP> 5004 5004 UDP [duration]
     upnpc -a <IP> 5006 5006 UDP [duration]
 
-## PCP
+### PCP
 [PCP](https://en.wikipedia.org/wiki/Port_Control_Protocol) is a evolution of [NAT PMP](#nat-pmp). A working implementation can be found [here](https://github.com/libpcp/pcp). Simple use for UltraGrid would be:
 
     pcp -u -i <IP>:5004
