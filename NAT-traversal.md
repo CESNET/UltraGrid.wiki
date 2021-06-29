@@ -31,6 +31,8 @@ It means that UltraGrid ports (UDP 5004 and 5006 by default) are being forwarded
 _Advantage of this approach is that both peers can be behind NAT._
 
 ### Server mode
+**Note:** Do not confuse with [RTSP Server or SDP](RTSP-Server,-SDP "wikilink") which is conceptually different (and mostly incompatible) approach solving other problems.
+
 If _one side has a public IP address_, it can act as a server. In this mode it awaits for a connection from a receiver and sends data _in a response_, which should pass through NAT and even a firewall (depending on configuration). This obviously makes sense only if the peer behind NAT wants to receive the stream (otherwise no special handling is needed).
 
 Current limitations:
