@@ -2,6 +2,8 @@ There are multiple options how to traverse NAT depending on NAT type and whether
 
 ## Table of contents
 - [UltraGrid options](#ultragrid-options)
+  * [NAT-PMP/PCP](#nat-pmppcp)
+  * [Server mode](#server-mode)
 - [UDP hole punching](#udp-hole-punching)
   * [Behind NAT (host B)](#behind-nat-host-b)
   * [Outside NAT (host A)](#outside-nat--host-a)
@@ -14,16 +16,47 @@ There are multiple options how to traverse NAT depending on NAT type and whether
   * [PCP](#pcp)
 
 ## UltraGrid options
+
+### NAT-PMP/PCP
 UltraGrid currently implements [PCP](#pcp) and [NAT PMP](#nat-pmp) which can be triggered by `-N` option for the host _behind NAT_. If you see something like this:
 
-    $ uv -N -d gl -r portaudio
+    behind-NAT$ uv -N -d gl -r portaudio
     [NAT PMP] Public IP address: 93.184.216.34
     Successfully set NAT traversal with NAT PMP. Sender can send to external IP address.
+    
+    other-peer$ uv -t testcard -c libavcodec -s testcard 93.184.216.34
 
-It means that UltraGrid ports (UDP 5004 and 5006 by default) are forwarded. Remote peer may send to the external IP address. The `-N`/`--nat-traversal` parameter also accepts some options, see `uv -Nhelp`.
+It means that UltraGrid ports (UDP 5004 and 5006 by default) are being forwarded. Remote peer may send to the external IP address. The `-N`/`--nat-traversal` parameter also accepts some options, see `uv -Nhelp`.
+
+_Advantage of this approach is that both peers can be behind NAT._
+
+### Server mode
+If _one side has a public IP address_, it can act as a server. In this mode it awaits for a connection from a receiver and sends data _in a response_, which should pass through NAT and even a firewall (depending on configuration). This obviously makes sense only if the peer behind NAT wants to receive the stream (otherwise no special handling is needed).
+
+Current limitations:
+1. As soon as the "connection" is established, receiver cannot be changed (the server sends to the receiver until stopped).
+2. Multiple clients are not supported.
+
+Usage:
+
+`uv [-S|--server|-C addr|--client addr]`
+
+Example:
+
+    sender$ uv -t testcard -c libavcodec -s testcard --server
+    client$ uv -d gl -r alsa --client senderIP
+
+There can be also the opposite traffic:
+
+    sender$ uv -t testcard -c libavcodec -s testcard -r alsa -d gl --server 
+    client$ uv -d gl -r alsa -t decklink -s alsa --client senderIP
+
+_If neither of the ends has public IP address, this approach can be combined with [NAT-PMP/PCP](#nat-pmppcp) if one of the ends supports that protocol._
 
 ## UDP hole punching
 In this scenario, we assume **one host has a public IP** while the other doesn't. _We are assuming that the side behind NAT is a receiver. If it were a sender only, the situation is trivial and doesn't need any workaround._
+
+**Note:** This manual approach is conceptually the same as the [server mode](#server-mode) described above is using. You can refer there for a simpler solution.
 
 The idea behind the approach described below is that the computer behind NAT initializes the connection. It is analogous to TCP in a sense that the NAT keeps track of the "connection" state even for UDP. Client behind the NAT is required to send keepalive data to keep the [UDP hole](https://en.wikipedia.org/wiki/UDP_hole_punching) open the whole time (even if it acts as a receiver only).
 
