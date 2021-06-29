@@ -3,7 +3,8 @@ When using _network protocol_ **SDP** or **RTSP**, UltraGrid uses _RTP_ as norma
 2. descriptive SDP file is produced - depending on the protocol used it is provided either as a file (or with a HTTP server) or utilized within a RTSP session
 
 **Note 1:** Current implementation is able to handle *only one* receiver at the same time. To process multiple receivers, check [Use Cases](Use-cases).<br/>
-**Note 2:** This setup doesn't provide neither _NAT_ traversal nor _firewall_ passthrough. Traffic from sender must pass to receiver UDP ports 5004 and 5006.
+**Note 2:** This setup doesn't provide neither _NAT_ traversal nor _firewall_ passthrough. Traffic from sender must pass to receiver UDP ports 5004 and 5006.<br/>
+**Note 3:** Not to be confused with [NAT traversal server mode](NAT-traversal#server-mode "wikilink").<br/>
 
 ## Table of Contents
 
