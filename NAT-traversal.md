@@ -48,7 +48,7 @@ Example:
     sender$ uv -t testcard -c libavcodec -s testcard --server
     client$ uv -d gl -r alsa --client senderIP
 
-There can be also the opposite traffic:
+There can be also the reverse traffic:
 
     sender$ uv -t testcard -c libavcodec -s testcard -r alsa -d gl --server 
     client$ uv -d gl -r alsa -t decklink -s alsa --client senderIP
