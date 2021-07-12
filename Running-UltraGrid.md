@@ -85,7 +85,7 @@ parameters
 
     ./uv -d help
 
-Help for [ compression](Compression_Settings "wikilink") and then e.g.,
+Help for [ compression](Compression-Settings "wikilink") and then e.g.,
 **uv -c libavcodec:help**
 
     ./uv -c help
