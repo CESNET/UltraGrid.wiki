@@ -104,6 +104,10 @@ uv -t deltacast -c libavcodec:help <addr>        # prints available codecs/encod
 
 ## HW accelerations
 
+_UltraGrid_ offers some hardware compression accelerations. _Encoders_ are always standalone, therefore specifying `encoder=<name>` is sufficient. For _decoders_ there are on one hand also standalone decoders that may be used similarly but also so called hardware accelerations (currently implemented in UG only for Linux).
+
+Please note that the HW decoders may not be able to decode arbitrary video. If decoder refuses to decode, it is useful to try to set **encoder** to encode 8-bit 4:2:0 YCbCr video (usually sufficient `-c libavcodec[other_opts]:subsampling=420`).
+
 ### Linux
 #### Encode
 
@@ -130,6 +134,8 @@ There are actually 2 possiblities how to use HW accelerated decoding with libavc
    or if unsure which codec arrives, you can *list more decoders*:
 
    <code>uv -d gl --param force-lavd-decoder=<b>hevc_cuvid:h264_cuvid</b></code>
+
+   _QSV_ encoder works exactly in the same way. On the other hand _VA-API_ doesn't have standalone decoder, thus point **1** must be used.
 
    **Note:** Using a **cuvid** may introduce additional latency.
 
@@ -158,10 +164,10 @@ which may be viewed by:
 `uv -c libavcodec:help`
 
 No FFMPEG hw acceleration is specifically implemented for Windows,
-however, standalone HW-accelerated encoders/decoders may work as with
+however, standalone HW-accelerated encoders/decoders works as on
 other platforms, eg.:
 
-  - **NVENC**, **CUVID**
+  - **NVENC**/**CUVID**
   - **Intel Quick Sync** - currently (2018-09-24) only 4:2:0 subsampling
     works (both decoding and encoding)
   - **AMF** (?)
