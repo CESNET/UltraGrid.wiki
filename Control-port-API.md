@@ -23,8 +23,6 @@
     + [Receiver only](#receiver-only)
 - [Statistics and events](#statistics-and-events)
   * [Statistics](#statistics)
-    + [UltraGrid and transcoding reflector](#ultragrid-and-transcoding-reflector)
-    + [Packet reflector](#packet-reflector)
     + [Audio](#audio)
   * [Events](#events)
 
@@ -211,44 +209,6 @@ and
 
 to disable it.
 
-#### UltraGrid and transcoding reflector
-
-Statistics are reported per frame and **cumulatively**.
-
-Format (sender):    `stats SEND <port_id> bufferId <num> droppedFrames <num> nanoPerFrameActual <num> nanoPerFrameExpected <num> sendBytesTotal <num> timestamp <millis_since_unix_epoch> compressMillis <num>`
-
-where
-<dl>
-<dt>&lt;port_id&gt;</dt>
-<dd>is identifier of output port - *default* for UltraGrid, *<host>:<port>* for every output port of transcoding reflector.</dd>
-<dt>timestamp</dt>
-<dd>timestamp when the statistic was generated (therefore usually the latest timestamp in processing workflow)</dd>
-<dt>TODO</dt>
-<dd>rest of the keywords</dd>
-</dl>
-
-Format (receiver):
-
-`stats RECV bufferId <num> expectedPackets <num> receivedPackets <num> expectedBytes <num> receivedBytes <num> isCorrupted <num> isDisplayed <num> timestamp <millis_since_unix_epoch> nanoPerFrameDecompress <num> nanoPerFrameErrorCorrection <num> nanoPerFrameExpected <num> reportedFrames <num>`
-
-where (excluding keywords explained above):
-<dl>
-<dt>nanoPerFrameErrorCorrection</dt>
-<dd>deFECation time (cumulative)</dd>
-<dt>TODO</dt>
-<dd>the rest of the keywords</dd>
-</dl>
-
-#### Packet reflector
-
-Statistics are reported in 5 second interval.
-
-Format
-
-`stats FWD receivedBytes <num> receivedPackets <num> timestamp <millis_since_unix_epoch>[ portList <port_list>]`
-
-where `<port_list>` is a comma separated list of output ports in format `<host>:<port>`. E.g., *h1.example.org:5004,h2.example.com:8000*. If `<port_list>` is empty (no active output ports), the keyword *portList* is omitted from the line.
-
 #### Audio
 Format (receiver):
 
@@ -256,5 +216,3 @@ Format (receiver):
 
 Reports values for first and second channel. If mono is received, the values of first channel is copied to second channel.
 
-### Events
-TODO
