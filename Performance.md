@@ -71,43 +71,50 @@ Here you can see the performance of individual compression modules (encoding). F
 
 | Encoder (setting) | res   | FPS | Content | HW | Ver |
 | ----------------- | ----- | --- | ------- | -- | --- |
-| libx264           | 2160p | 43  | NZ      | H1 |     |
-| libx264           | 2160p | 32  | NZ      | H2 |     |
-| libvpx            | 2160p | 28  | NZ      | H1 |     |
-| mjpeg             | 2160p | 65  | NZ      | H1 |     |
-| gpujpeg (90)      | 2160p | 150 | NZ2500  | H3 | 1.3 |
-| gpujpeg (90)      | 2160p | 137 | NZ2500  | H4 | 1.3 |
-| gpujpeg (90)      | 2160p | 157 | NZ2500  | H5 | 1.3 |
-| gpujpeg (90)      | 2160p | 201 | NZ2500  | H6 | 1.3 |
-| gpujpeg (90:8)    | 2160p | 207 | NZ2500  | H6 | 1.3 |
-| gpujpeg (90:16)   | 2160p | 200 | NZ2500  | H6 | 1.3 |
-| gpujpeg (90)      | 2160p | 178+146 | NZ2500  | H7 | 1.3 |
-| gpujpeg (90)      | 2160p | 92  | NZ2500  | H8 | 1.3 |
-| gpujpeg (90)      | 2160p | 96+96 | NZ2500  | H9 | 1.3 |
-| gpujpeg (90)      | 2160p | 130 | NZ2500  | H10 | 1.3 |
-| libx264           | 1080p | 4 | NZ      | H11 | 1.5d |
-| mjpeg             | 1080p | 10 | NZ      | H11 | 1.5d |
+| libx264           | 2160p | 43  | NZ      | i7-4960X |     |
+| libx264           | 2160p | 32  | NZ      | i7-980X |     |
+| libvpx            | 2160p | 28  | NZ      | i7-4960X |     |
+| mjpeg             | 2160p | 65  | NZ      | i7-4960X |     |
+| gpujpeg (90)      | 2160p | 150 | NZ2500  | kypo | 1.3 |
+| gpujpeg (90)      | 2160p | 137 | NZ2500  | hd12 | 1.3 |
+| gpujpeg (90)      | 2160p | 157 | NZ2500  | 5960X+9 | 1.3 |
+| gpujpeg (90)      | 2160p | 201 | NZ2500  | 5960X+B | 1.3 |
+| gpujpeg (90:8)    | 2160p | 207 | NZ2500  | 5960X+B | 1.3 |
+| gpujpeg (90:16)   | 2160p | 200 | NZ2500  | 5960X+B | 1.3 |
+| gpujpeg (90)      | 2160p | 178+146 | NZ2500  | 5960X+B9 | 1.3 |
+| gpujpeg (90)      | 2160p | 92  | NZ2500  | bunny | 1.3 |
+| gpujpeg (90)      | 2160p | 96+96 | NZ2500  | bunnyX2 | 1.3 |
+| gpujpeg (90)      | 2160p | 130 | NZ2500  | hdd1 | 1.3 |
+| libx264           | 1080p | 4 | NZ      | VIA Nano | 1.5d |
+| mjpeg             | 1080p | 10 | NZ      | VIA Nano | 1.5d |
 
 Legend:
-<dl>
-<dt>H1</dt><dd>Intel i7-4960X</dd>
-<dt>H2</dt><dd>Intel i7-980X</dd>
-<dt>H3</dt><dd>kypowall0 (i7-4770S, NV GTX 980, 4x8G DDR3@1600)</dd>
-<dt>H4</dt><dd>hd12 (i7-4960X, 32 GB 1866 MHz DDR3, NV GTX 960)</dd>
-<dt>H5</dt><dd>i7-5960X, DDR4@2166, NV GTX 960</dd>
-<dt>H6</dt><dd>i7-5960X, DDR4@2166, GeForce GTX Titan Black</dd>
-<dt>H7</dt><dd>i7-5960X, DDR4@2166, GeForce GTX Titan Black + NV 960</dd>
-<dt>H8</dt><dd>bunny(2x Xeon E5-2660 v2, DDR3@1.6Ghz, GeForce GTX Titan)</dd>
-<dt>H9</dt><dd>bunny(2x Xeon E5-2660 v2, DDR3@1.6Ghz, 2 x GeForce GTX Titan)
-(utilization of both cards around 50%,
-the same in previous case)</dd>
-<dt>H10</dt><dd>hdd1(i7-4930K, 780Ti,2x4GB DDR3@1333)</dd>
-<dt>H11</dt><dd>Via Nano U2250, 1 GB ram</dd>
-<dt>1.3</dt><dd>v1.3-140-g08dba83</dd>
-<dt>1.5d</dt><dd>1.5 (rev 3fa1a0d7)</dd>
-<dt>NZ</dt><dd>New Zealand UYVY</dd>
-<dt>NZ2500</dt><dd>New Zealand frame 2500 UYVY</dd>
-</dl>
+* **kypo**\
+  i7-4770S, NV GTX 980, 4x8G DDR3@1600 (kypowall0)
+* **hd12**\
+  i7-4960X, 32 GB 1866 MHz DDR3, NV GTX 960
+* **5960X+9**\
+  i7-5960X, DDR4@2166, NV GTX 960
+* **5960X+B**\
+  i7-5960X, DDR4@2166, GeForce GTX Titan Black
+* **5960X+B9**\
+  i7-5960X, DDR4@2166, GeForce GTX Titan Black + NV 960
+* **bunny**\
+  2x Xeon E5-2660 v2, DDR3@1.6Ghz, GeForce GTX Titan
+* **bunnyX2**\
+  2x Xeon E5-2660 v2, DDR3@1.6Ghz, 2 x GeForce GTX Titan
+* **hdd1**\
+  i7-4930K, 780Ti,2x4GB DDR3@1333
+* **VIA Nano**\
+  Via Nano U2250, 1 GB ram<
+* **1.3**\
+  v1.3-140-g08dba83
+* **1.5d**\
+  1.5 (rev 3fa1a0d7)
+* **NZ**\
+  New Zealand UYVY
+* **NZ2500**\
+  New Zealand frame 2500 UYVY
 
 ### Latency
 
