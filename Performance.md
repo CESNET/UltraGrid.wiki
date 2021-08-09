@@ -85,6 +85,9 @@ Here you can see the performance of individual compression modules (encoding). F
 | gpujpeg (90)      | 2160p | 92  | NZ2500  | bunny | 1.3 |
 | gpujpeg (90)      | 2160p | 96+96 | NZ2500  | bunnyX2 | 1.3 |
 | gpujpeg (90)      | 2160p | 130 | NZ2500  | hdd1 | 1.3 |
+| cineform          | 2160p | 65 | NZ2500  | i7-4960X | 1.6 |
+| cineform - R10k   | 2160p | 42 | NZ2500  | i7-4960X | 1.6 |
+| cineform - R12L   | 2160p | 25 | NZ2500  | i7-4960X | 1.6 |
 | libx264           | 1080p | 4 | NZ      | VIA Nano | 1.5d |
 | mjpeg             | 1080p | 10 | NZ      | VIA Nano | 1.5d |
 
