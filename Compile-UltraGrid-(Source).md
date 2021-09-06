@@ -58,9 +58,9 @@ Following command is recommended to install needed dependencies inside *MSYS2*:
 
     pacman -Sy autoconf automake libtool make mingw-w64-ucrt-x86_64-toolchain pkg-config
 
-(not all toolchain packages need to be installed, you may come along with only `mingw-w64-clang-x86_64-clang mingw-w64-clang-x86_64-winpthreads-git` for _clang64_)
+*Note*: The whole toolchain is not necessary, you may come along with only "`mingw-w64-clang-x86_64-clang mingw-w64-clang-x86_64-winpthreads-git`" for _clang64_ environment.
 
-Only supported [MSYS2 environment](https://www.msys2.org/docs/environments/) are those using UCRT (either _UCRT64_ or _CLANG64_).
+Only supported [MSYS2 environment](https://www.msys2.org/docs/environments/) is one using UCRT (either _UCRT64_ or _CLANG64_).
 
 ### Building libraries
 
