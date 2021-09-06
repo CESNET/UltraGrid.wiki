@@ -58,24 +58,27 @@ Following command is recommended to install needed dependencies inside *MSYS2*:
 
     pacman -Sy autoconf automake libtool make mingw-w64-ucrt-x86_64-toolchain pkg-config
 
-Only supported [MSYS2 environment](https://www.msys2.org/docs/environments/) are those using UCRT (either UCRT64 or CLANG64).
+(not all toolchain packages need to be installed, you may come along with only `mingw-w64-clang-x86_64-clang mingw-w64-clang-x86_64-winpthreads-git` for _clang64_)
+
+Only supported [MSYS2 environment](https://www.msys2.org/docs/environments/) are those using UCRT (either _UCRT64_ or _CLANG64_).
 
 ### Building libraries
 
 In following sections, we assume that you install libraries into
-*/mingw* or */mingw/i686-w64-mingw32*. This is fine because the
+*/ucrt64*. This is fine because the
 preprocessor/compiler/linker can find it easily there. On the other
 hand, you slightly contaminate your MinGW installation. There is one
-alternative - to install custom packages into */usr/local* as it is on
-Unix-based systems. MSys maps this somewhere to its directory tree and
-takes care of translation to native path when invoking a non-MSys
+alternative - to install custom packages into */usr/local*
+(or even better to */ucrt64/local*) as it is on
+Unix-based systems. MSYS maps this somewhere to its directory tree and
+takes care of translation to native path when invoking a non-MSYS
 command (eg. compiler). Then you can use **–prefix=/usr/local** when
 building packages. You may also need some (or all) of these environment
 variables adjusted:
 
     export PATH=/usr/local/bin${PATH:-:$PATH}
     export CPATH=/usr/local/include${CPATH:-:$CPATH}
-    export LIBRARY_PATH=/usr/local/lib${LIBRARY_PATH":-:$LIBRARY_PATH}
+    export LIBRARY_PATH=/usr/local/lib${LIBRARY_PATH:-:$LIBRARY_PATH}
 
 ### CUDA
 
