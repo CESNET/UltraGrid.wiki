@@ -56,7 +56,9 @@ to autoconf run smoothly. Place it to
 
 Following command is recommended to install needed dependencies inside *MSYS2*:
 
-    pacman -Sy autoconf automake libtool make mingw-w64-x86_64-toolchain pkg-config
+    pacman -Sy autoconf automake libtool make mingw-w64-ucrt-x86_64-toolchain pkg-config
+
+Only supported [MSYS2 environment](https://www.msys2.org/docs/environments/) are those using UCRT (either UCRT64 or CLANG64).
 
 ### Building libraries
 
