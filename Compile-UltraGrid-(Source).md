@@ -48,15 +48,19 @@ environment (although not necessary). **Winpthreads** is also needed (already in
 If you do not have pregenerated “configure” script in you sources (eg.
 in a release), you will need to have **autoconf** and **automake**.
 
+<!--
+TODO: asi obsolete - to je z doby, kdy jsme buildili bez msys2, takze se tam pkg-config
+tezko dostaval, dnes bych to asi nepodporoval. -- M. Pulec
+
 You generally do not need **pkg-config** for Windows. But if you want to
 regenerate a *configure* script (or generate if building from GIT), you
 will need at least pkg.m4 macro (can be grabbed from pkg-config sources)
 to autoconf run smoothly. Place it to
-*\<path\_to\_aclocal\_binary\>/../share/aclocal/*'.
+*\<path\_to\_aclocal\_binary\>/../share/aclocal/*'. -->
 
 Following command is recommended to install needed dependencies inside *MSYS2*:
 
-    pacman -Sy autoconf automake libtool make mingw-w64-ucrt-x86_64-toolchain pkg-config
+    pacman -Sy autoconf automake libtool make mingw-w64-ucrt-x86_64-toolchain pkgconf
 
 *Note*: The whole toolchain is not necessary, you may come along with only "`mingw-w64-clang-x86_64-clang mingw-w64-clang-x86_64-winpthreads-git`" for _clang64_ environment.
 
@@ -116,7 +120,7 @@ Debian/Ubuntu:
 To be able to build from GIT (that doesn't have generated configure
 script), you also need:
 
-`sudo apt install autoconf automake pkg-config libtool # Ubuntu, Debian`
+`sudo apt install autoconf automake libtool pkgconf # Ubuntu, Debian`
 
 and of course if you are cloning from GIT:
 
