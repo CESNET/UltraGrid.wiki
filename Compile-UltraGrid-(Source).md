@@ -542,9 +542,9 @@ Default Windows Portaudio backend is *MME* but *WDM* also works.
 *WASAPI* looks currently (stable build from 2016) defunct for capture
 (although it compiles). See also
 [here](https://en.wikipedia.org/wiki/Windows_legacy_audio_components).
+*DirectSound* and *ASIO* APIs are also available.
 
-*DirectSound* and *ASIO* APIs are also available. You can use multiple
-APIs within one build.
+You can use multiple APIs within one build (separated `--with-winapi` arguments by commas).
 
 Then you can configure and compile UltraGrid as usual. Finally, copy
 PortAudio dll into location where resides UG binary:
