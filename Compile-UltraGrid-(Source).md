@@ -531,12 +531,21 @@ stick with v18 only but they usually provide package for newer version
 
 ### Windows
 
-Download PortAudio, configure it and install:
+Download PortAudi o, configure it and install (see also [here](https://github.com/msys2/MINGW-packages/blob/master/mingw-w64-portaudio/PKGBUILD)):
 
-`cd portaudio`  
-`# you may also use wasapi, which is, however, much less tested`  
-`./configure --prefix=/usr/local --enable-shared --disable-static --with-winapi=wmme `  
+    cd portaudio
+    wget https://raw.githubusercontent.com/msys2/MINGW-packages/master/mingw-w64-portaudio/0001-clang-fix.patch
+    patch -p1 -i 0001-clang-fix.patch 
+    mkdir build
+    cd build
+    cmake -DCMAKE_BUILD_TYPE=Release ..
+    cmake --build .
+    cmake --install .
+
+<!--    
+`./configure --build=x86_64-pc-mingw32 --prefix=/usr/local --enable-shared --disable-static --with-gnu-ld --with-winapi=wmme `  
 `make && make install`
+-->
 
 Default Windows Portaudio backend is *MME* but *WDM* also works.
 *WASAPI* looks currently (stable build from 2016) defunct for capture
@@ -544,12 +553,10 @@ Default Windows Portaudio backend is *MME* but *WDM* also works.
 [here](https://en.wikipedia.org/wiki/Windows_legacy_audio_components).
 *DirectSound* and *ASIO* APIs are also available.
 
-You can use multiple APIs within one build (separated `--with-winapi` arguments by commas).
-
 Then you can configure and compile UltraGrid as usual. Finally, copy
 PortAudio dll into location where resides UG binary:
 
-`cp /usr/local/bin/libportaudio-2.dll bin`
+`cp /usr/local/bin/libportaudio.dll bin`
 
 #### ASIO
 
@@ -564,6 +571,7 @@ directly with the dll, in that case (assuming MSYS build environment):
 3.  modify UltraGrid *configure.ac* not to use pkg-config (or supply
     appropriate *.pc* file by yourself)
 
+<!--
 #### WASAPI
 
 You may need to patch file **src/hostapi/wasapi/pa\_win\_wasapi.c** if
@@ -582,6 +590,7 @@ pa\_stable\_v190600\_20161030):
 `> #include <setupapi.h>`  
 `> #include <initguid.h>`  
 `> #include <Functiondiscoverykeys_devpkey.h>`
+-->
 
 ### Configure UltraGrid
 
