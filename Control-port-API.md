@@ -13,6 +13,7 @@
     + [Adding and removing output ports](#adding-and-removing-output-ports)
   * [Stat lines](#stat-lines)
   * [SSRC reset](#ssrc-reset)
+  * [Compression](#compression)
   * [FEC change](#fec-change)
   * [Volume setting](#volume-setting)
   * [Video Switcher](#video-switcher)
@@ -102,6 +103,16 @@ or
 for transcoding reflector's port <n>
 
 First command resets SSRC both for audio and video stream of the producent (this is not true for distributor by now since it does not support audio yet).
+
+### Compression
+
+Compression can be changed with:
+
+`compresss <new_compression>`
+
+eg.:
+
+`compresss libavcodec:encoder=libx264:bitrate=10M`
 
 ### FEC change
 
