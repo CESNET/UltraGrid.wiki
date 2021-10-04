@@ -5,6 +5,7 @@ UltraGrid is bundled with a packet reflector. There are 2 flavors of reflector -
 ## Table of Contents
 - [Hd-rum](#hd-rum)
 - [Hd-rum-transcode](#hd-rum-transcode)
+- [Port setting](#port-setting)
 - [See also](#see-also)
 
 ## Hd-rum
@@ -18,6 +19,8 @@ Syntax is as following:
 where 8M is buffer size and 5004 port (default UltraGrid video port). For audio you'd need use reflector for UltraGrid audio port as well (default is 5006):
 
 `hd-rum 8M 5006 receiver1 receiver2 ...`
+
+*Note:* If using the reflector on the same machine as UltraGrid _receiver_ see also [Port setting](#port-setting).
 
 ## Hd-rum-transcode
 
@@ -60,6 +63,10 @@ Following options will be used only if '-c' parameter is set:
 -   -f <fec> - FEC that will be used for transmission.
 
 For more info refer to [[this page|Transcoding-reflector]].
+
+*Note:* If using the reflector on the same machine as UltraGrid _receiver_ see also [Port setting](#port-setting).
+
+## Port setting
 
 ## See also
 - [[Multipoint Setup]]
