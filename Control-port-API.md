@@ -48,7 +48,7 @@ For reflector usage, please see [[here|Reflector-settings]].
 ## Control socket usage howto
 ### Reflector
 
-**Note:** In new UltraGrid there can be also identifier in format <host>:<port> instead of numerical IDs.
+**Note:** In new UltraGrid there can be also identifier in format `<host>:<port>` instead of numerical IDs.
 
 #### Receiver change
 
