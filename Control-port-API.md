@@ -15,6 +15,7 @@
   * [SSRC reset](#ssrc-reset)
   * [Compression](#compression)
   * [FEC change](#fec-change)
+  * [Rate limiter](#rate-limiter)
   * [Volume setting](#volume-setting)
   * [Video Switcher](#video-switcher)
   * [Video postprocess change (receiver only)](#video-postprocess-change--receiver-only-)
@@ -123,6 +124,19 @@ FEC can be changed by following command:
 Format of `<new_fec_config_string>` is exactly the same as passed to **-f** commandline argument.
 
 **Note:** To disable FEC, simply use FEC **none**.
+
+### Rate limiter
+
+Rate limiter may be changed with following message"
+
+`sender.transmit TX_msg rate 1M`
+
+You may also use following 2 special values:
+
+    sender.transmit TX_msg rate 0
+    sender.transmit TX_msg rate -1
+
+for _unlimited_ and _auto_.
 
 ### Volume setting
 
