@@ -77,10 +77,12 @@ UltraGrid _receiver_ by default binds to port `5004` for video and `5006` for au
 won't work since both UG receiver and reflectors bind to same ports. Explicit port mapping is then needed:
 
     hostA $ uv -t testcard -d gl -s testcard -r portaudio -P 5004:6004:5006:6006 localhost
+                                                              ^    ^    ^    ^
+                                                           RXvid TXvid RXaud TXaud
     hostA $ hd-rum-transcode 8M 6004 -P 5004 hostB -P 5004 hostC
     hostA $ hd-rum-transcode 8M 6006 -P 5006 hostB -P 5006 hostC
 
-(Transcoding reflector here is selected because it allows port remmaping /6004->5004, 6006->5006.)
+(Transcoding reflector here is selected because it allows port remmaping /6004->5004, 6006->5006/.)
 
 **Note:** The above is needed only if UG **receiver** is on the same machine as **reflector(s)**. If the UltraGrid is sender only or the reflector are on different machine, this is not required.
 
