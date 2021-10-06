@@ -143,7 +143,7 @@ Here you can see the measured bandwidth including overhead with 9000B Ethernet f
 |------------------|---------------------------|----------------------------|----------------------------|
 | **uncompressed** |  980 Mbps |  1504 Mbps |  3489 Mbps |
 | **DXT1**         |  245 Mbps |  376 Mbps  |  870 Mbps  |
-| **DXT5 YCoCg**   |  489 Mbps |  752 Mbps  |  - Mbps    |
+| **DXT5 YCoCg**   |  489 Mbps |  752 Mbps  |            |
 | **JPEG:90**      |  80 Mbps  |  85 Mbps   |  160 Mbps  |
 | **H.264**        |  22 Mbps  |  22 Mbps   |  60 Mbps   |
 | **cineform:quality=4** (default) |           |            |  580 Mbps  |
