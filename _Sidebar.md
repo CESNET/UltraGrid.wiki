@@ -1,7 +1,7 @@
 Table of Contents
 =================
 
- - [Home](Homepage "wikilink")
+ - [Home](.)
  - [Development](Development "wikilink")
  - [Performance](Performance "wikilink")
  - [System requirements](System-requirements "wikilink")
