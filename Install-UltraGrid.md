@@ -199,12 +199,15 @@ for more details and tutorial.
 
 ## Latest stable release
 
-  - version **1.6** (released 30 Jun 2020)
-    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.6.tar.gz),
-    [zip](https://github.com/CESNET/UltraGrid/archive/v1.6.zip))
+  - version **1.7** (released 9 Nov 2021)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.7.tar.gz),
+    [zip](https://github.com/CESNET/UltraGrid/archive/v1.7.zip))
 
 ## Older versions
 
+  - version **1.6** (released 30 Jun 2020)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.6.tar.gz),
+    [zip](https://github.com/CESNET/UltraGrid/archive/v1.6.zip))
   - version **1.5** (released 8 Oct 2018)
     ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.5.tar.gz),
     [zip](https://github.com/CESNET/UltraGrid/archive/v1.5.zip))
