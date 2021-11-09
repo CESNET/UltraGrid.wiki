@@ -160,7 +160,7 @@ section.
 
   - **continuous build** -
     <https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-win64.zip>
-  - version **1.7**
+  - version **1.7** -
     <https://github.com/CESNET/UltraGrid/releases/download/v1.7/UltraGrid-1.7-win64.zip>
   - version **1.6** -
     <https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6-win64.zip>
