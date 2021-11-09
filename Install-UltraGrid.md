@@ -34,7 +34,7 @@ repositories. If you encounter a problem with unmet dependencies, please
 refer to repository installation instruction on repository homepage.
 
 ### Debian and Ubuntu
-**Note:**: *Debian* and *Ubuntu* package build is temporarily disabled, please use an
+**Note:** *Debian* and *Ubuntu* package build is temporarily disabled, please use an
 [AppImage](https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage) instead.
 
 <!--
