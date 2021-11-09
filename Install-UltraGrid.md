@@ -98,6 +98,8 @@ without needing a superuser permissions. Available versions for
 
   - **continuous** -
     [UltraGrid-continuous-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage)
+  - version **1.7**
+    [UltraGrid-1.7-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.7/UltraGrid-1.7-x86_64.AppImage)
   - version **1.6** -
     [UltraGrid-1.6-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6-x86_64.AppImage)
   - version **1.5** -
