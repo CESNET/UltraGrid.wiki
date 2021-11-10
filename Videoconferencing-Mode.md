@@ -33,7 +33,7 @@ Notes:
 
 1. If you want to run the _mixer_ on a machine that is part of the conference, change RX video _any_ unused port, eg. **5008**:
    
-       nodeX$ uv -d gl -t <your_capture> -P 5008:5004
+       nodeX$ uv -d gl -t <vcapture> -P 5008:5004
 
    for the UltraGrid instance that is part of the conference (**not** the mixer) and use that port with the mixer for this particular host:
    
@@ -64,7 +64,7 @@ Notes:
 2.	Mixer uses default port for receiving, therefore if you want to use it
 	on machine that is a part of the conference, you must **change** the default audio **RX port**, eg. to 5010:
 
-	`uv -s <your_capture> -r <playback> -P 5004:5004:5010:5006
+	`uv -s <acapture> -r <aplayback> -P 5004:5004:5010:5006`
 
 	for the UltraGrid instance that is part of the conference (**not** the mixer!).
 
