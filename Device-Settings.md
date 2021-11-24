@@ -284,14 +284,9 @@ performance, SDL is currently slow.
 
 ### Builds
 
-There are 2 AppImage builds suitable for Raspberry Pi - usual 32-bit
-(armhf) and 64-bit (arm64). You will most likely want to use 32-bit (eg.
-with Raspbian). Raspberry Pi 4, however, can run 64-bit system in which
-case you'll need the 64-bit binary (ARMs are unable to run 32-bit on
-64-bit system). The 64-bit build is currently build with stock Debian,
-so the Raspberry specific flags are not enabled in FFMPEG – feel free to
-contact us to do so (the build will be eventually build against 64-bit
-Raspbian if available).
+It is recommended to use **32-bit** AppImage for Rasberry Pi even if the
+platform is 64-capable (_version 4_) because **64-bit** AppImages are built
+without Raspberry-specific extensions.
 
 #### Running AppImage
 
