@@ -42,5 +42,5 @@ References
 ----------
 
 - Related Issues: [33](../issues/33) [129](../issues/129) 
-- [[Device-Settings#Raspberry_Pi]]
+- [[Device-Settings#raspberry-pi]]
 
