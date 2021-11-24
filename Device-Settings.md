@@ -285,7 +285,7 @@ performance, SDL is currently slow.
 ### Builds
 
 It is recommended to use **32-bit** AppImage for Rasberry Pi even if the
-platform is 64-capable (_version 4_) because **64-bit** AppImages are built
+platform is 64-capable because **64-bit** AppImages are built
 without Raspberry-specific extensions.
 
 #### Running AppImage
