@@ -173,7 +173,7 @@ Performance
 The best performance will be achieved if you run UltraGrid on single node because all data will be local for that node, eg. if you
 have NUMA with 4 processors, each with 12 logical cores, run (_Linux_ specific):
 
-    tasksel 0-11 uv [params]
+    taskset -c 0-11 uv [params]
 
 to keep UltraGrid on a single node.
 
