@@ -20,6 +20,9 @@ Table of Contents
  * [Video is "tearing" - top part is a frame ahead of the bottom](#video-is-tearing---top-part-is-a-frame-ahead-of-the-bottom)
  * [Video is not smooth when panning with a camera](#video-is-not-smooth-when-panning-with-a-camera)
 
+**[Performance](#performance)**
+ * [How to optimize performance for a NUMA](#how-to-optimize-performance-for-a-numa)
+
 **[Other](#other)**
  * [Can I start Ultragrid remotelly ? (eg. via ssh)](#can-i-start-ultragrid-remotelly--eg-via-ssh)
 
@@ -120,7 +123,8 @@ There is also possibility to test video via local loop to check if there are you
         `ifconfig `*`eth`<n>*` | fgrep MTU`
     -   Ultragrid uses Jumbo frames (-m 8500) option
     -   is processor affinity set for each UltraGrid thread
-        `taskset -pc `*`proc_n`*` `*`pid_n`* (Linux)
+
+        `taskset -pc `**`<proc_n>`**` `**`<pid_n>`** (Linux)
     -   are capture card and network interface card in appropriate PCIe (or PCI-X) slots?
     -   are PCIe lanes assigned appropriately (MacOS X)?
     -   you can also check output of top command, if UG doesn't use whole processor (except of compression)
@@ -161,6 +165,20 @@ display knows how to deal with interlaced content and the movement is smooth
 `uv -p double-framerate -d gl <senderIP>`
 
 NB that your graphic system needs to be able to process 50/60 frames per sec, which cannot be always true (mainly with SDL).
+
+Performance
+-----------
+### How to optimize performance for a NUMA
+
+The best performance will be achieved if you run UltraGrid on single node because all data will be local for that node, eg. if you
+have NUMA with 4 processors, each with 12 logical cores, run (_Linux_ specific):
+
+    tasksel 0-11 uv [params]
+
+to keep UltraGrid on a single node.
+
+Similar effect can be achieved also [in Windows](https://www.windowscentral.com/assign-specific-processor-cores-apps-windows-10).
+
 
 Other
 -----
