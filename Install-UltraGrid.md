@@ -128,14 +128,14 @@ If you see something like this:
 That means that you don't have a distribution new enough - if so, please
 let us know.
 
-Continuous image is **compatible** (tested) with:
+Continuous image is **compatible** (tested) with (in parenthesis date of last check):
 
-  - current *Arch Linux* (except of OpenGL display, SDL2 works; requires
+<!--  - current *Arch Linux* (except of OpenGL display, SDL2 works; requires
     *fuse2*)
   - *Debian* 9, 10
   - *Fedora* 28, 32 (except of OpenGL display)
-  - *OpenSUSE Leap 15* (SDL may be broken)
-  - *Ubuntu* 16.04, 18.04, 20.04
+  - *OpenSUSE Leap 15* (SDL may be broken) -->
+  - *Ubuntu* 18.04, 21.10 (2021-12-02)
 
 **Doesn't** work with:
 
