@@ -134,12 +134,12 @@ let us know.
 
 Current AppImage is **compatible** (tested - testcard+SDL2, GUI) with:
 
-  - **Arch Linux** <sup>[1]</sup>
-  - **Debian** 11 <sup>[1]</sup>
-  - **Fedora** 35 <sup>[1]</sup>
-  - **OpenSUSE** Tumbleweed<sup>[1]</sup>, Leap 15.3 <sup>[1]</sup>
-  - **Rocky** Linux 8.5 <sup>[1]</sup>
-  - **Ubuntu** 18.04<sup>[2]</sup>, 21.10 <sup>[1]</sup>
+  - **Arch Linux**<sup>[1]</sup>
+  - **Debian** 11<sup>[1]</sup>
+  - **Fedora** 35<sup>[1]</sup>
+  - **OpenSUSE** Tumbleweed<sup>[1]</sup>, Leap 15.3<sup>[1]</sup>
+  - **Rocky** Linux 8.5<sup>[1]</sup>
+  - **Ubuntu** 18.04<sup>[2]</sup>, 21.10<sup>[1]</sup>
 
   <sup>**[1]**</sup> last check 2021-12-03<br/>
   <sup>**[2]**</sup> not checked but the AppImage is built on that distro so the compatibility is trivial
