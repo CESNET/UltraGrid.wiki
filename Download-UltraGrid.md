@@ -5,13 +5,13 @@ Please note that the source installation requires you to compile UltraGrid manua
 <table>
 <tr>
 <td>
-<a href="Install-UltraGrid#debian-and-ubuntu"><img src="Media/Ubuntu.jpeg" alt="Ubuntu" title="Ubuntu" width="160"></a>
+<a href="Install-UltraGrid#linux-binaries"><img src="Media/Ubuntu.jpeg" alt="Ubuntu" title="Ubuntu" width="160"></a>
 </td>
 <td>
-<a href="Install-UltraGrid#debian-and-ubuntu"><img src="Media/Debian.jpeg" alt="Debian" title="Debian" width="160"></a>
+<a href="Install-UltraGrid#linux-binaries"><img src="Media/Debian.jpeg" alt="Debian" title="Debian" width="160"></a>
 </td>
 <td>
-<a href="https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage"><img src="Media/AppImageTool.png" alt="AppImage" title="AppImage" width="160"></a>
+<a href="https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#linux-binaries"><img src="Media/AppImageTool.png" alt="AppImage" title="AppImage" width="160"></a>
 </td>
 </tr>
 <tr>
