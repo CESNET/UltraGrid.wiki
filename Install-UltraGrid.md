@@ -132,7 +132,7 @@ If you see something like this:
 That means that you don't have a distribution new enough - if so, please
 let us know.
 
-Current AppImage is **compatible** (tested - testcard+SDL2) with:
+Current AppImage is **compatible** (tested - testcard+SDL2, GUI) with:
 
   - **Arch Linux** <sup>[1]</sup>
   - **Debian** 11 <sup>[1]</sup>
