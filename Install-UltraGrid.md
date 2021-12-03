@@ -6,14 +6,15 @@ either source release or binary packages suitable for your system.
 - [Table of contents](#table-of-contents)
 - [Binaries](#binaries)
   * [Linux binaries](#linux-binaries)
-    + [Debian and Ubuntu](#debian-and-ubuntu)
       <!--
+    + [Debian and Ubuntu](#debian-and-ubuntu)
+
       - [Debian 10 Buster](#debian-10-buster)
       - [Debian 9 Stretch](#debian-9-stretch)
       - [Ubuntu 20.04 Focal Fossa](#ubuntu-2004-focal-fossa)
       - [Ubuntu 18.04 Bionic Beaver](#ubuntu-1804-bionic-beaver)
-      -->
     + [AppImage](#appimage)
+      -->
       - [ARM](#arm)
   * [Windows binaries](#windows-binaries)
   * [macOS binaries](#macos-binaries)
@@ -26,6 +27,9 @@ either source release or binary packages suitable for your system.
 
 ## Linux binaries
 
+<!--
+EDITOR TODO: uncoment the whole part if we resume package builds + uncomment also TOC
+
 The Linux binaries are hosted in the repository of [Laboratory of
 Advanced Network
 Technologies](https://www.sitola.cz/wordpress/repository/en/). This
@@ -36,10 +40,6 @@ refer to repository installation instruction on repository homepage.
 ### Debian and Ubuntu
 **Note:** *Debian* and *Ubuntu* package build is temporarily disabled, please use an
 [AppImage](https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage) instead.
-
-<!--
-
-EDITOR TODO: uncomment also TOC
 
 **Note:** If using a newer *Ubuntu* version than listed, please use an
 [AppImage](https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#AppImage)
@@ -88,18 +88,19 @@ If you want to get the most fresh version of UltraGrid you can install
 it with:
 
 `sudo apt-get install ultragrid-nightly`
--->
 
 ### AppImage
 
+-->
+Linux binary builds are distributed in a form of an [AppImage](https://appimage.org/).
 AppImage is a format of SW distribution of a portable Linux application
 without needing a superuser permissions. Available versions for
 **x86\_64** (for **ARM** scroll below):
 
   - **continuous** -
     [UltraGrid-continuous-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage)
-  - version **1.7** -
-    [UltraGrid-1.7-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.7/UltraGrid-1.7-x86_64.AppImage)
+  - version **1.7.1** -
+    [UltraGrid-1.7.1-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.7.1/UltraGrid-1.7.1-x86_64.AppImage)
   - version **1.6** -
     [UltraGrid-1.6-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6-x86_64.AppImage)
   - version **1.5** -
@@ -164,8 +165,8 @@ section.
 
   - **continuous build** -
     <https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-win64.zip>
-  - version **1.7** -
-    <https://github.com/CESNET/UltraGrid/releases/download/v1.7/UltraGrid-1.7-win64.zip>
+  - version **1.7.1** -
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.7.1/UltraGrid-1.7.1-win64.zip>
   - version **1.6** -
     <https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6-win64.zip>
   - version **1.5** -
@@ -190,8 +191,7 @@ for more details and tutorial.
     [UltraGrid-nightly-alt.dmg](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-nightly-alt.dmg)
     - also current build, intended systems with older macOS versions
     (**10.11+**)
-  - version **1.7** (9 Nov 2021)
-    <https://github.com/CESNET/UltraGrid/releases/download/v1.7/UltraGrid-1.7.dmg>
+  - version **1.7.1** (3rd Dec 2021) <https://github.com/CESNET/UltraGrid/releases/download/v1.7.1/UltraGrid-1.7.1.dmg>
   - version **1.6** (30 Jun 2020)
     <https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6.dmg>
   - version **1.5** (8 Oct 2018)
@@ -205,12 +205,15 @@ for more details and tutorial.
 
 ## Latest stable release
 
-  - version **1.7** (released 9 Nov 2021)
-    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.7.tar.gz),
-    [zip](https://github.com/CESNET/UltraGrid/archive/v1.7.zip))
+  - version **1.7.1** (released 3 Dec 2021)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.7.1.tar.gz),
+    [zip](https://github.com/CESNET/UltraGrid/archive/v1.7.1.zip))
 
 ## Older versions
 
+  - version **1.7** (released 9 Nov 2021)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.7.tar.gz),
+    [zip](https://github.com/CESNET/UltraGrid/archive/v1.7.zip))
   - version **1.6** (released 30 Jun 2020)
     ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.6.tar.gz),
     [zip](https://github.com/CESNET/UltraGrid/archive/v1.6.zip))
