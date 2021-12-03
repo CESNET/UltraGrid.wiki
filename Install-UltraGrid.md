@@ -131,13 +131,15 @@ If you see something like this:
 That means that you don't have a distribution new enough - if so, please
 let us know.
 
-Continuous image is **compatible** (tested - testcard+SDL2) with (in parenthesis date of last check):
+Continuous image is **compatible** (tested - testcard+SDL2) with:
 
-  - current **Arch Linux**  (2021-12-02)
-  - **Debian** 11 (2021-12-02)
-  - **Fedora** 35 (except of OpenGL display; 2021-12-02)
-  - **Ubuntu** 18.04, 21.10 (2021-12-02)
+  - current **Arch Linux** [1]
+  - **Debian** 11 [1]
+  - **Fedora** 35 [1]
+  - **Rocky** Linux 8.5 [1]
+  - **Ubuntu** 18.04, 21.10 [1]
 
+**[1]** last check 2021-12-03
 
 **Doesn't** work with:
 
