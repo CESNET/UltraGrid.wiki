@@ -137,6 +137,7 @@ Continuous image is **compatible** (tested - testcard+SDL2) with:
   - current **Arch Linux** [1]
   - **Debian** 11 [1]
   - **Fedora** 35 [1]
+  - **OpenSUSE** Leap 15.3 [1]
   - **Rocky** Linux 8.5 [1]
   - **Ubuntu** 18.04, 21.10 [1]
 
