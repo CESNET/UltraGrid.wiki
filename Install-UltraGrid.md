@@ -134,14 +134,15 @@ let us know.
 
 Continuous image is **compatible** (tested - testcard+SDL2) with:
 
-  - current **Arch Linux** [1]
-  - **Debian** 11 [1]
-  - **Fedora** 35 [1]
-  - **OpenSUSE** Leap 15.3 [1]
-  - **Rocky** Linux 8.5 [1]
-  - **Ubuntu** 18.04, 21.10 [1]
+  - current **Arch Linux** <sup>[1]</sup>
+  - **Debian** 11 <sup>[1]</sup>
+  - **Fedora** 35 <sup>[1]</sup>
+  - **OpenSUSE** Tumbleweed<sup>[1]</sup>, Leap 15.3 <sup>[1]</sup>
+  - **Rocky** Linux 8.5 <sup>[1]</sup>
+  - **Ubuntu** 18.04<sup>[2]</sup>, 21.10 <sup>[1]</sup>
 
-**[1]** last check 2021-12-03
+  **[1]** last check 2021-12-03<br/>
+  **[2]** not checked but the AppImage is built on that distro so the compatibility is trivial
 
 **Doesn't** work with:
 
