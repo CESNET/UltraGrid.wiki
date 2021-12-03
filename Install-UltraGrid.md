@@ -127,7 +127,7 @@ AppImage:
 
 If you see something like this:
 
-``/tmp/.mount_UltraGk8iU7S/bin/uv: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.17' not found (required by /tmp/.mount_UltraGk8iU7S/bin/uv)``
+    /tmp/.mount_UltraGk8iU7S/bin/uv: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.17' not found (required by /tmp/.mount_UltraGk8iU7S/bin/uv)
 
 That means that you don't have a distribution new enough - if so, please
 let us know.
