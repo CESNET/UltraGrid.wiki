@@ -18,6 +18,7 @@ On this page there is an incomplete list of example device usage.
     + [Windows](#windows)
 - [Other](#other)
   * [Raspberry Pi](#raspberry-pi)
+    + [Rpi4](#raspberry-pi-4-video-decoding)
     + [Platform](#platform)
       - [Capture and encode](#capture-and-encode)
       - [Display configuration](#display-configuration)
@@ -216,10 +217,37 @@ used.
 
 ## Raspberry Pi
 
-Following instructions work with Raspberry Pi 3. There may be
-differences with other Raspberry devices.
+### Raspberry Pi 4 video decoding
+
+#### Requirements
+
+To build and run UltraGrid with rpi4 hw. decoding support, a patched ffmpeg, libmmal and libbcm_host are required. 
+On Raspbian the the `ffmpeg` package already contains the required patches. Libmmal and libbcm_host are provided
+in the `libraspberrypi-dev` package.
+
+**Note:** You may need to [increase GPU
+memory](https://www.raspberrypi.org/documentation/configuration/config-txt/memory.md)
+to 128 or 256 MB in order to get rid of eventual MMAL errors).
+
+#### Rpi4 display
+
+The hardware video decoder decodes frames into a custom pixel format (SAND). To efficiently display frames in this format,
+they need to be passed to the gpu using the mmal API. A special `rpi4` UltraGrid video display was implemented for this purpose.
+
+Please note, that video displayed in this manner completely side-steps around the standard graphical environment, which means that
+it will not be visible on screenshots, gets drawn on top of everything else (even the mouse cursor) and cannot be minimized or moved.
+The video dimension and position are however controllable using the `force-size` and `position` arguments of the `rpi4` display.
+ 
+To use hw. decoding:
+
+`uv -d rpi4 --param use-hw-accel`
+
+**Note:** Only video with a subsampling of 4:2:0 is supported.
 
 ### Platform
+
+Following instructions work with Raspberry Pi 3. There may be
+differences with other Raspberry devices.
 
 #### Capture and encode
 You may want to check [with
