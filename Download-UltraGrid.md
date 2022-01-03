@@ -32,5 +32,8 @@ Please note that the source installation requires you to compile UltraGrid manua
 <td>
 <a href="https://github.com/CESNET/UltraGrid/releases"><img src="Media/Cameraa.png" alt="Nightly builds" width="160"></a>
 </td>
+<td>
+<a href="https://aur.archlinux.org/packages/ultragrid-git/"><img src="Media/archlinux-logo.svg" alt="AUR package" width="160"></a>
+</td>
 </tr>
 </table>
