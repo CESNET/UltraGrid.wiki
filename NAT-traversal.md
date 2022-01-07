@@ -123,9 +123,16 @@ or simply (if NAT keeps port numbers):
 `A$ uv -t decklink -s alsa NAT_IP`
 
 ### Both hosts private address
-In this setup either one of techniques bellow may be used.
+When both hosts are behind their respective NATs, they both need to punch a hole by sending packets to each others NAT public address.
+Doing this is challenging, because both hosts need to somehow obtain their public facing address and exchange them. Since they can not communicate yet at this stage, a separate server with a public ip address is needed to coordinate a facilitate this exchange. UltraGrid has a small utility called `nat-helper` (located in the `nat_helper` directory of the git repository) for this purpose (see included readme for build instructions).
+
+To use this type of hole punching there needs to be a server with a public ip address running the `nat-helper` utility and a STUN server.
+UltraGrid is then launched with the argument `-Nholepunch:room=<name_of_room>:server=<server_running_nat-helper_and_STUN>` if the nat-helper and STUN server are running on the same ip and standard ports (3478 for STUN, 12558 for nat-helper), otherwise you can specify the address and port with `coord_srv=<host:port>` and `stun_srv=<host:port>`. When two hosts join the same room, nat-helper forwards the necessary info between the hosts and a connection is made.
+
+Note that this technique works only if the NAT used preserves the <internal port>:<external port> mapping between connections to other addresses.
 
 Another option is to host a relay/translator on some third party host with public IP address. To realize such a scenario, you can use [reflectors](Reflector-settings "wikilink").
+One of techniques bellow may also be used.
 
 ## External tools
 Tools/protocol listed below can facilitate NAT traversal for UltraGrid stream using external tools. Its applicability depends on NAT type and its setting.
