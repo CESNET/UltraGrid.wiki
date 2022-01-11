@@ -199,8 +199,19 @@ Usage:
 
 ## Echo cancellation
 
-**Important:** Echo cancellation is currently broken in directly in
-UltraGrid therefore following examples won’t work\!
+**Important:** Echo cancellation is currently experimental in UltraGrid,
+therefore it may not work correctly for you\!
+
+**Requirements:**
+* Both playback and recording must be done using the same audio device. Using
+  separate sound cards is possible only if they are using the same external
+  clock source.
+* Any sound effects or distortions that would introduce nonlinearity must not
+  be present (clipping, dynamic compression, etc.).
+* Packet loss must be minimal to nonexistent. Any audio drop due to packet loss
+  will cause the canceller to lose convergence and it will take a couple of
+  seconds to start cancelling echo again.
+
 
 Basic usage:
 
@@ -216,6 +227,20 @@ stereo audio, sending one channel echo-cancelled audio:
 
 `uv --echo-cancellation --audio-capture-format channels=1
 --audio-channel-map 0:0,1:0 -r alsa -s alsa`
+
+To troubleshoot possible echo cancellation issues you can use the parameter
+**--param echo-cancel-dump-audio**. This will cause UltraGrid to write a file
+named "echo_cancel_dump.wav" which will contain 3 audio channels in this order:
+microphone input (near end), speaker output (far end) and echo cancelled
+microphone. There should be no stuttering in any of the channels and the sounds
+from far end should appear a tiny bit sooner in far end than near end.
+
+You can use **--param echo-cancel-delay=\<samples\>** to try to adjust near end delay.
+The parameter **--param echo-cancel-filter-length=\<samples\>** can be used to
+adjust the amount of samples the filter takes into account. Larger values are
+more computationally intensive and increase the time it takes to converge.
+Ideally should be the third of the length of the room's impulse response
+(assuming nearly perfect near and far end alignment).
 
 ### Echo cancellation through Pulseaudio
 
