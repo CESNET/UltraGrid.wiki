@@ -14,7 +14,7 @@
 
 ## NDI
 
-Since version **1.7.2**, UltraGrid builds with [NDI<sup>®</sup>](#footnotes), which is dynamically loaded, therefore you need to have the NDI runtime installed:
+Since UltraGrid version **1.7.2**, binary builds include [NDI<sup>®</sup>](#footnotes). NDI library is dynamically loaded, therefore you need to have the NDI runtime installed:
 
 - macOS: http://new.tk/NDIRedistV5Apple
 - Windows: http://new.tk/NDIRedistV5
