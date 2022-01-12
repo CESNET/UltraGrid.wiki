@@ -24,4 +24,4 @@ Features
 -   Support for **multicast**, included **packet reflectors** for application-level multi-point distribution
 -   for list of recent changes in UltraGrid code see [here](https://github.com/CESNET/UltraGrid/commits/master)
 
-<a href="#note1"></a> **[1]** NDI<sup>®</sup> is a registered trademark of NewTek, Inc., NDI<sup>®</sup> is available at http://ndi.tv/<br/>
+<a id="user-content-features" class="anchor" aria-hidden="true" href="#note1"></a> **[1]** NDI<sup>®</sup> is a registered trademark of NewTek, Inc., NDI<sup>®</sup> is available at http://ndi.tv/<br/>
