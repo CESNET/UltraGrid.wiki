@@ -15,7 +15,7 @@ Features
 -   **OpenGL** and **SDL** software displays
 -   *CUDA* accelerated **JPEG** compression, low-complexity GPU accelerated **DXT** compression, support for **Comprimato J2K** codec
 -   **FFmpeg**-backed compressions (i.a. **H.264**/**HEVC**) including HW acceleration, **CineForm**
--   **Syphon**, **SPOUT**, **[NDI<sup>®</sup>](#note1)** and **SAGE** support
+-   **Syphon**, **SPOUT**, **NDI<sup>®</sup>**<sup>[1]</sup> and **SAGE** support
 -   Support for various [[SDI and HDMI cards|Tested-cards]] (**AJA**, **BlackMagic**, **BlueFish444**, **Deltacast**, **DVS**, **XIMEA**), generic capture APIs (**DirectShow**, **AVFoundation**, **V4L2**), and computer screen capture
 -   Support for **system audio**, **JACK** or **SDI**-embedded sound
 -   uncompressed (PCM) or compressed audio transmission - subset of **FFmpeg**-backed compressions available - i.a. _OPUS_, _FLAC_, _A/u-law_ or _MP3_
@@ -24,4 +24,4 @@ Features
 -   Support for **multicast**, included **packet reflectors** for application-level multi-point distribution
 -   for list of recent changes in UltraGrid code see [here](https://github.com/CESNET/UltraGrid/commits/master)
 
-<a id="user-content-features" class="anchor" aria-hidden="true" href="#note1"></a> **[1]** NDI<sup>®</sup> is a registered trademark of NewTek, Inc., NDI<sup>®</sup> is available at http://ndi.tv/<br/>
+**[1]** NDI<sup>®</sup> is a registered trademark of NewTek, Inc., NDI<sup>®</sup> is available at http://ndi.tv/<br/>
