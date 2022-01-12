@@ -4,6 +4,7 @@
    * [Capture](#capture)
       * [Audio](#audio)
    * [Display](#display)
+   * [NDI Linux installation](#ndi-linux-installation)
 * [Spout](#spout)
    * [Server](#server)
 * [Syphon](#syphon)
@@ -13,10 +14,11 @@
 
 ## NDI
 
-**Note:** Due to licensing restrictions you need to [
-compile](Compile_UltraGrid_(Source)#ndi "wikilink") NDI support by
-yourself. After that you may use **NDI** receiver/capturer and
-sender/display.
+Since version **1.7.2**, UltraGrid builds with [NDI<sup>®</sup>](#footnotes), which is dynamically loaded, therefore you need to have the NDI runtime installed:
+
+- macOS: http://new.tk/NDIRedistV5Apple
+- Windows: http://new.tk/NDIRedistV5
+- Linux - NewTek doesn't provide redistributable version so you need to download [the SDK](https://ndi.tv/sdk/#download) and follow the [installation instructions bellow](#ndi-linux-installation)
 
 ### Capture
 
@@ -67,6 +69,32 @@ Basic usage is quite usual:
 Analogically to the capture, the *NDI display* can also playback the
 audio without a video.
 
+### NDI Linux installation
+
+Installation steps:
+
+1. [download](https://ndi.tv/sdk/#download) and extract the installer:
+
+       tar xaf Install_NDI_SDK_v5_Linux.tar.gz
+
+2. install the NDI
+
+       ./Install_NDI_SDK_v5_Linux.sh
+
+3. this creates directory `"NDI SDK for Linux"` directory in current path
+
+4. make the contained library `libndi.so.5` visible to UltraGrid, this can be done in two ways:
+
+   - copy (as root) libraries to `/usr/local/lib`:
+
+         cp -a NDI\ SDK\ for\ Linux/lib/x86_64-linux-gnu/lib/* /usr/local/lib
+
+   - **or** export path to the library before running UG (or to system environment):
+
+         export NDI_RUNTIME_DIR_V5=<NDI_SDK_root>/lib/x86_64-linux-gnu/lib/
+         ./UltraGrid*AppImage [...]
+   
+
 ## Spout
 
 Currently there is only **[Spout](http://spout.zeal.co/)** server
@@ -101,3 +129,7 @@ Alternatively, you can specify server name (instead of default
 Syphon clinet can be simply run as a normal capturer:
 
     uv -t syphon -c <compression> <receiver_addr>
+
+## Footnotes
+**[1]** NDI<sup>®</sup> is a registered trademark of NewTek, Inc.<br/>
+**[2]** NDI<sup>®</sup> is available at http://ndi.tv/<br/>
