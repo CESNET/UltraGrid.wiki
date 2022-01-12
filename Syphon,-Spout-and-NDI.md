@@ -18,7 +18,7 @@ Since UltraGrid version **1.7.2**, binary builds include [NDI<sup>®</sup>](#foo
 
 - macOS: http://new.tk/NDIRedistV5Apple
 - Windows: http://new.tk/NDIRedistV5
-- Linux - NewTek doesn't provide redistributable version so you need to download [the SDK](https://ndi.tv/sdk/#download) and follow the [installation instructions bellow](#ndi-linux-installation)
+- Linux - NewTek doesn't provide redistributable version so you need to download [the SDK](https://ndi.tv/sdk/#download) and follow the [installation instructions below](#ndi-linux-installation)
 
 ### Capture
 
