@@ -13,9 +13,11 @@ either source release or binary packages suitable for your system.
       - [Debian 9 Stretch](#debian-9-stretch)
       - [Ubuntu 20.04 Focal Fossa](#ubuntu-2004-focal-fossa)
       - [Ubuntu 18.04 Bionic Beaver](#ubuntu-1804-bionic-beaver)
-    + [AppImage](#appimage)
+
       -->
+    + [AppImage](#appimage)
       - [ARM](#arm)
+    + [Arch Linux](#arch-linux)
   * [Windows binaries](#windows-binaries)
   * [macOS binaries](#macos-binaries)
 - [Source](#source)
@@ -89,9 +91,11 @@ it with:
 
 `sudo apt-get install ultragrid-nightly`
 
-### AppImage
+
 
 -->
+### AppImage
+
 Linux binary builds are distributed in a form of an [AppImage](https://appimage.org/).
 AppImage is a format of SW distribution of a portable Linux application
 without needing a superuser permissions. Available versions for
@@ -169,6 +173,10 @@ There are 2 *experimental* AppImages for ARM Linux distributions:
 
 For instructions how to run the AppImage please look in the parent
 section.
+
+### Arch Linux
+
+There exists an [AUR repository for UltraGrid](https://aur.archlinux.org/packages/ultragrid-git/).
 
 ## Windows binaries
 
