@@ -148,9 +148,12 @@ For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relati
 
 **Doesn't** work with:
 
+  - Alpine Linux 3.15<sup>[1]</sup>
   - *CentOS* 6, 7 (release 1.5 works for CentOS 7)
   - _Ubuntu_ 16.04
   - in general _any_ distribution with _glibc < 2.26_ (can be verified eg. on [DistroWatch](https://distrowatch.com))
+
+  <sup>**[1]**</sup> last check 2022-01-25<br/>
 
 #### ARM
 
