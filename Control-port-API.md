@@ -72,7 +72,7 @@ and
 
 Thereafter, if you change first port to a transcoder, you can change compression by message:
 
-`port 0 compress JPEG`
+`port[0] compress JPEG`
 
 #### Adding and removing output ports
 
