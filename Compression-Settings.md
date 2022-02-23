@@ -5,6 +5,7 @@
   * [GPUJPEG compression](#gpujpeg-compression)
     + [Sending](#sending)
     + [Receiving](#receiving)
+    + [GPUJPEG with alpha channel](#gpujpeg-with-alpha-channel)
     + [Note on transmit errors](#note-on-transmit-errors)
   * [Libavcodec compressions](#libavcodec-compressions)
   * [Comprimato J2K](#comprimato-j2k)
@@ -80,7 +81,16 @@ where available devices can be listed with `–cuda-device help`.
 
 You do not need any special settings on the receiver.
 
-Receiver needs to be _CUDA-capable_ and has to have _compiled in_ JPEG support in order to use accelerated decompression. If not, 
+Receiver needs to be _CUDA-capable_ and has to have _compiled in_ JPEG support in order to use accelerated decompression. If not, _libavcodec_ fallback decoder will be used.
+
+### GPUJPEG with alpha channel
+Starting with current UltraGrid and GPUJPEG version _0.20.2_, you can natively encode an alpha for input codec **RGBA**. Usage is very simple:
+
+ `uv -t testcard:codec=RGBA -c`**`GPUJPEG:alpha`**
+
+The keyword **alpha** is mandatory, otherwise the alpha channel will be dropped.
+
+Similarly to JPEG without the alpha channel, no special configuration is needed on the receiver.
 
 ### Note on transmit errors
 
