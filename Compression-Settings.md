@@ -62,25 +62,25 @@ The resulting command can be
 
 ### Sending
 
-If you have compiled JPEG support, you can use JPEG compression, eg:
+If you have compiled **JPEG** support, you can use _JPEG compression_, eg:
 
-` uv -t decklink -c JPEG  `<receiver>`  # if DeckLink supports format
-detection, it can be omitted `
+ `uv -t decklink`**`-c JPEG`**`<receiver>`
 
-You can also set quality and reset-interval of compression:
+You can also set **quality** (and optionally _reset interval_) of compression:
 
-` uv -t decklink -c JPEG:80 # <quality>, 80 is default`
+ `uv -t decklink -c`**`JPEG:90`**`    # default is 90, range [1..100]; restart interval can be appended`
 
-Lastly, you can also set CUDA device index, eg:
+Lastly, you can also set **CUDA device index**, eg:
 
-` uv -t decklink -c JPEG:80 --cuda-device  `<device>
+ `uv -t decklink -c JPEG`**`--cuda-device <device_index>`**
 
-where available devices can be listed with **–cuda-device help**
+where available devices can be listed with `–cuda-device help`.
 
 ### Receiving
 
-You do not need any special settings on the receiver. Of course, also
-receiver needs to be CUDA-capable and has to have compiled JPEG support.
+You do not need any special settings on the receiver.
+
+Receiver needs to be _CUDA-capable_ and has to have _compiled in_ JPEG support in order to use accelerated decompression. If not, 
 
 ### Note on transmit errors
 
