@@ -52,7 +52,7 @@ If you want to capture including **alpha channel**, select a mode that captures 
 
     uv -t ndi:color=0          # BGRX_BGRA; 1 (UYVY_BGRA), 2 (RGBX_RGBA), 3 (UYVY_RGBA) are also ok; default is however 100 (best)
 
-**Note:** Very few of compressions support alpha-channel compression, one exception is [GPUJPEG](Compression-Settings#gpujpeg-compression].
+**Note:** Very few of compressions support alpha-channel compression, one exception is [GPUJPEG](Compression-Settings#gpujpeg-compression).
 
 #### Audio
 
