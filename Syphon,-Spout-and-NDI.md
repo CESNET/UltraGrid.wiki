@@ -48,6 +48,12 @@ network:
 (The list doesn't need to be complete - UltraGrid waits only limited
 amount of time to response.)
 
+If you want to capture including **alpha channel**, select a mode that captures _RGBA_ (alpha is currently stripped from YCbCr formats):
+
+    uv -t ndi:color=0          # BGRX_BGRA; 1 (UYVY_BGRA), 2 (RGBX_RGBA), 3 (UYVY_RGBA) are also ok; default is however 100 (best)
+
+**Note:** Very few of compressions support alpha-channel compression, one exception is [GPUJPEG](Compression-Settings#gpujpeg-compression].
+
 #### Audio
 
 **NDI** video capture is capable of capturing video alongside with audio
