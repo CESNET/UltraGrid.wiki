@@ -373,27 +373,22 @@ For CUDA-accelerated OpenCV build, follow instructions
   - extract it to directory of your choice, eg. *$HOME/VideoMasterHD*
   - install libraries:
 
-`for n in $HOME/VideoMasterHD/Library/*; do`  
-`    make -C $n/x64 install`  
-`done`
+        for n in $HOME/VideoMasterHD/Library/*; do
+            make -C $n/x64 install
+        done
 
   - install drivers:
-**Note:** Drivers for Windows can be freely obtained from [here](https://www.deltacast.tv/support/download-center) without need of SDK.
 
-`# for HDMI devices and newer SDI devices`  
-`make -C $HOME/VideoMasterHD/Drivers/X300/x64`  
-`make -C $HOME/VideoMasterHD/Drivers/X300/x64 install`  
-`# for older SDI devices`  
-`make -C $HOME/VideoMasterHD/Drivers/HD/x64`  
-`make -C $HOME/VideoMasterHD/Drivers/HD/x64 install`  
-`# for DVI`  
-`make -C $HOME/VideoMasterHD/Drivers/DVI/x64`  
-`make -C $HOME/VideoMasterHD/Drivers/DVI/x64 install`
+        # for HDMI devices and newer SDI devices, or select X400
+        make -C $HOME/VideoMasterHD/Drivers/X300/x64
+        make -C $HOME/VideoMasterHD/Drivers/X300/x64 install
+
+    **Note:** Drivers for Windows can be freely obtained from [here](https://www.deltacast.tv/support/download-center) without need of SDK.
 
   - finally, let UltraGrid know where is the SDK, you can do it this
     way:
 
-`export DELTACAST_DIRECTORY=$HOME/VideoMasterHD`
+        export DELTACAST_DIRECTORY=$HOME/VideoMasterHD
 
   - then, you can configure UltraGrid and DELTACAST support should be
     detected automatically
