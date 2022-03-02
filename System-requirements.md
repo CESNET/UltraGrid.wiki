@@ -56,10 +56,10 @@ Following software configuration is recommended:
 - drivers for capture/display card for AV Foundation (like AJA) or [[other card supported natively by UltraGrid|Tested-cards]] like DeckLink or AJA
 
 For building UltraGrid from sources you will also need the following:
--   Xcode build environment (from MacOS X install CD/DVD), if you will compile from sources
-- Quictime, OpenGL, Cocoa and Carbon frameworks (usually included in any instalation)
--   optionally SDL (preferably from [macports](http://www.macports.org))
--   for more verbose list of prerequisites you can see INSTALL file in source tarball
+- Xcode build environment
+- Quicktime, OpenGL, Cocoa and Carbon frameworks (usually included in any instalation)
+- optionally SDL (preferably from [macports](http://www.macports.org))
+- for more verbose list of prerequisites you can see INSTALL file in source tarball
 
 ### Windows
 - at least Windows 7

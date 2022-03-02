@@ -296,7 +296,7 @@ First you need to init and update git submodules
 
 `git submodule init && git submodule update`
 
-### Linux & MacOS
+### Linux & macOS
 
 You may need to install uuid-dev package as a Cineform dependency:
 

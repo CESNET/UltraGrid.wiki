@@ -1,9 +1,9 @@
 If you are willing to use some of the additional modules, you must compile them prior to compiling UltraGrid:
 
--   [[Portaudio|UltraGrid-Modules-MacOS-X#portaudio]]
--   [[FastDXT|UltraGrid-Modules-MacOS-X#fastdxt]]
--   [[SPEEX|UltraGrid-Modules-MacOS-X#speex]]
--   [[JPEG|UltraGrid-Modules-MacOS-X#jpeg]]
+-   [[Portaudio|UltraGrid-Modules-macOS#portaudio]]
+-   [[FastDXT|UltraGrid-Modules-macOS#fastdxt]]
+-   [[SPEEX|UltraGrid-Modules-macOS#speex]]
+-   [[JPEG|UltraGrid-Modules-macOS#jpeg]]
 
 ***
 

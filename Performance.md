@@ -28,7 +28,7 @@ The following table compares performance of individual cards. The results are me
 | OpenGL                            |  -    |  2.5  |
 ||
 
-### MacOS X
+### macOS
 
 **Setup:**
 

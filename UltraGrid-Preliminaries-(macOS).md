@@ -1,4 +1,4 @@
-This page lists recommended and minimal hardware requirements as well as the software requirements for MacOS X installation of UltraGrid. (For Linux preliminaries, click [[here|UltraGrid-Preliminaries-(Linux)]].
+This page lists recommended and minimal hardware requirements as well as the software requirements for macOS installation of UltraGrid. (For Linux preliminaries, click [[here|UltraGrid-Preliminaries-(Linux)]].
 
 ### Hardware
 
@@ -11,11 +11,11 @@ This page lists recommended and minimal hardware requirements as well as the sof
 ### Software
 
 -   we are currently using Leopard or Snow Leopard versions, although other versions may work too
--   Xcode build environment (from MacOS X install CD/DVD), if you will compile from sources
+-   Xcode build environment (from macOS install CD/DVD), if you will compile from sources
 -   Quictime, OpenGL, Cocoa and Carbon frameworks (usually included in any instalation)
 -   DeckLink/AJA driver appropriate for your card
 -   optionally SDL (preferably from [macports](http://www.macports.org))
 
 ### Download
 
-You may download UltraGrid [[here|Install-UltraGrid#macos-binaries]] or check it's performance [[here|UltraGrid-Performance-(MacOS-X)]].
+You may download UltraGrid [[here|Install-UltraGrid#macos-binaries]] or check it's performance [[here|UltraGrid-Performance-(macOS)]].

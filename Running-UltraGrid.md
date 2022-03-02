@@ -30,7 +30,7 @@ folder:
 
 On **macOS**, you can also run UltraGrid from the *application bundle*.
 Bundle creation is described
-[here](Setup-UltraGrid-\(MacOS-X-source\)#creating-application-bundle "wikilink").
+[here](Setup-UltraGrid-\(macOS-source\)#creating-application-bundle "wikilink").
 If [running from bundle](Running_UltraGrid_from_macOS_bunde "wikilink"),
 use whole path to the binary inside the bundle:
 

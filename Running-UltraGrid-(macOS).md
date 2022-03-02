@@ -103,11 +103,11 @@ Examples
 
 `./uv -d gl -m 8500 `*<source_ip>*
 
-**MacOS X receiver, OpenGL, 10bit @ 1.5Gbps**
+**macOS receiver, OpenGL, 10bit @ 1.5Gbps**
 
 `./uv -d gl -m 8500 `*<source_ip>*
 
-**MacOS X sender, 8bit @ 1.2Gbps**
+**macOS sender, 8bit @ 1.2Gbps**
 
 `./uv -t quicktime -m 8500 -b 8`*<target_ip>*
 
@@ -119,11 +119,11 @@ Examples
 
 `./uv -d gl -m 8500 -b 8 `*<source_ip>*
 
-**MacOS X receiver, OpenGL, 8bit @ 1.2Gbps**
+**macOS receiver, OpenGL, 8bit @ 1.2Gbps**
 
 `./uv -d gl -m 8500 -b 8 `*<source_ip>*
 
-MacOS X produces progressive frame, thus a `-p` parameter must be added when receiving on both Linux and MacOS X. Also, 10bit video format produced on MacOS X is currently not compatible with SW displaying.
+macOS produces progressive frame, thus a `-p` parameter must be added when receiving on both Linux and macOS. Also, 10bit video format produced on macOS is currently not compatible with SW displaying.
 
 ### Compressed HD
 
@@ -131,7 +131,7 @@ MacOS X produces progressive frame, thus a `-p` parameter must be added when rec
 
 `./uv -t hdtv -m 8500 -c `*<target_ip>*
 
-**MacOS X sender, DXT @ 250 Mbps**
+**macOS sender, DXT @ 250 Mbps**
 
 `./uv -t quicktime -m 8500 -b 8 -p -c `*<target_ip>*
 
@@ -139,7 +139,7 @@ MacOS X produces progressive frame, thus a `-p` parameter must be added when rec
 
 `./uv -d dxt -m 8500 `*<source_ip>*
 
-**MacOS X receiver, DXT @ 250 Mbps**
+**macOS receiver, DXT @ 250 Mbps**
 
 `./uv -d dxt -m 8500 `*<source_ip>*
 
@@ -155,7 +155,7 @@ Make sure you have properly adjusted sage application configuration file named u
 
 `./uv -d sage -m 8500 `*<source_ip>*
 
-**MacOS X sender, 8bit @ 1.2Gbps**
+**macOS sender, 8bit @ 1.2Gbps**
 
 `./uv -t quicktime -m 8500 `*<target_ip>*
 
@@ -165,23 +165,23 @@ Make sure you have properly adjusted sage application configuration file named u
 
 ### iHDTV mode
 
-'''MacOS X sender, 10 bit v210, single 10GE link
+'''macOS sender, 10 bit v210, single 10GE link
 
 `./uv -t quicktime -i `*<target_ip>*
 
-'''MacOS X sender, 10 bit v210, two 1GE links
+'''macOS sender, 10 bit v210, two 1GE links
 
 `./uv -t quicktime -i `*<target_ip_1>*` `*<target_ip_2>*
 
-'''MacOS X receiver, receiving anything
+'''macOS receiver, receiving anything
 
 `./uv -d kona -i`
 
-'''MacOS X receiver, receiving from a just single ip
+'''macOS receiver, receiving from a just single ip
 
 `./uv -d kona -i `*<source_ip>*
 
-'''MacOS X receiver, receiving from two distinct ips (needs some additional testing)
+'''macOS receiver, receiving from two distinct ips (needs some additional testing)
 
 `./uv -d kona -i `*<source_ip_1>*` `*<source_ip_2>*
 

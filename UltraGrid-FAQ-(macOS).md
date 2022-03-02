@@ -5,13 +5,13 @@
     -   is processor affinity set for each UltraGrid thread
         `taskset -pc `*`proc_n`*` `*`pid_n`* (Linux)
     -   are capture card and network interface card in appropriate PCIe (or PCI-X) slots?
-    -   are PCIe lanes assigned appropriately (MacOS X)?
+    -   are PCIe lanes assigned appropriately (macOS)?
 
 <!-- -->
 
 -   **Network setup**
     -   are jumbos enabled along the whole path?
-        Works for both Linux and MacOS X: `ping -M do -s 8500 `*`target_ip`*
+        Works for both Linux and macOS: `ping -M do -s 8500 `*`target_ip`*
 
 <!-- -->
 
