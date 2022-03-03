@@ -12,6 +12,7 @@ On this page there is an incomplete list of example device usage.
       - [Capture](#capture)
       - [Display](#display)
   * [DeckLink](#decklink)
+  * [File](#file)
   * [Webcam](#webcam)
     + [Linux](#linux)
     + [macOS](#macos)
@@ -144,6 +145,19 @@ There are plenty of other options that may be used, see:
 
 `uv -t decklink:help`  
 `uv -d decklink:help`
+
+## File
+
+**file** capture allows arbitrary AV-file supported by _libavcodec_ to be played. Usage:
+
+`uv -t file:my_movie.mp4 -c libavcodec <receiver>`  
+`uv -t file:my_movie.mp4 -c libavcodec -s embedded --audio-codec OPUS <receiver>`
+
+For more options, issue as usual:
+
+`uv -t file:help`
+
+See also: [Recording and Playback](Recording-and-Playback "wikilink")
 
 ## Webcam
 
