@@ -12,7 +12,6 @@
     + [Transcoding mode change](#transcoding-mode-change)
     + [Adding and removing output ports](#adding-and-removing-output-ports)
   * [Stat lines](#stat-lines)
-  * [SSRC reset](#ssrc-reset)
   * [Compression](#compression)
   * [FEC change](#fec-change)
   * [Rate limiter](#rate-limiter)
@@ -91,20 +90,6 @@ You can also add and remove hosts to reflector by commands:
 ### Stat lines
 See [[below | Control port API#statistics-and-events]].
 
-### SSRC reset
-
-SSRC reset of RTP stream can be done with following command:
-
-`reset-ssrc`
-
-or
-
-`port <n> reset-ssrc`
-
-for transcoding reflector's port <n>
-
-First command resets SSRC both for audio and video stream of the producent (this is not true for distributor by now since it does not support audio yet).
-
 ### Compression
 
 Compression can be changed with:
@@ -136,7 +121,7 @@ You may also use following 2 special values:
     sender.transmit TX_msg rate 0
     sender.transmit TX_msg rate -1
 
-for _unlimited_ and _auto_.
+for **unlimited** (0) and **auto** (-1).
 
 ### Volume setting
 
@@ -197,7 +182,7 @@ When you do not want to use any video postprocessor, use following command
 
     `play`
 
-* restart stream SSRC:
+* restart stream SSRC (both audio and video):
 
     `reset-ssrc`
 
@@ -215,9 +200,10 @@ Further commands will work on sender only and should not be send to receiver or 
 
 #### Receiver only
 
-`receiver-port <RXport>|<videoRXport>:<audioRXport>`
+* set port for receiving video (audio)
 
-Sets source port for received video (audio).
+    `receiver-port <RXport>|<videoRXport>:<audioRXport>`
+
 
 Statistics and events
 ---------------------
