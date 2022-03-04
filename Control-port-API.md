@@ -2,30 +2,30 @@
 
 ## Table of Contents
 
-- [Command-line arguments](#command-line-arguments)
-  * [Common](#common)
-  * [UltraGrid](#ultragrid)
-  * [Reflector](#reflector)
-- [Control socket usage howto](#control-socket-usage-howto)
-  * [Reflector](#reflector-1)
-    + [Receiver change](#receiver-change)
-    + [Transcoding mode change](#transcoding-mode-change)
-    + [Adding and removing output ports](#adding-and-removing-output-ports)
-  * [Stat lines](#stat-lines)
-  * [Compression](#compression)
-  * [FEC change](#fec-change)
-  * [Rate limiter](#rate-limiter)
-  * [Volume setting](#volume-setting)
-  * [Video Switcher](#video-switcher)
-  * [Video postprocess change (receiver only)](#video-postprocess-change--receiver-only-)
-  * [Capture filter change (sender only)](#capture-filter-change--sender-only-)
-  * [Other - (currently in-)complete reference](#other----currently-in--complete-reference)
-    + [Sender only](#sender-only)
-    + [Receiver only](#receiver-only)
-- [Statistics and events](#statistics-and-events)
-  * [Statistics](#statistics)
-    + [Audio](#audio)
-  * [Events](#events)
+   * [Table of Contents](#table-of-contents)
+   * [Command-line arguments](#command-line-arguments)
+      * [Common (UG &amp; reflector)](#common-ug--reflector)
+      * [UltraGrid](#ultragrid)
+      * [Reflector](#reflector)
+   * [Control socket usage howto](#control-socket-usage-howto)
+      * [Reflector](#reflector-1)
+         * [Receiver change](#receiver-change)
+         * [Transcoding mode change](#transcoding-mode-change)
+         * [Adding and removing output ports](#adding-and-removing-output-ports)
+      * [Stat lines](#stat-lines)
+      * [Compression](#compression)
+      * [FEC change](#fec-change)
+      * [Rate limiter](#rate-limiter)
+      * [Volume setting](#volume-setting)
+      * [Video Switcher](#video-switcher)
+      * [Video postprocess change (receiver only)](#video-postprocess-change-receiver-only)
+      * [Capture filter change (sender only)](#capture-filter-change-sender-only)
+      * [Other - (currently in-)complete reference](#other---currently-in-complete-reference)
+         * [Sender only](#sender-only)
+         * [Receiver only](#receiver-only)
+   * [Statistics and events](#statistics-and-events)
+      * [Statistics](#statistics)
+         * [Audio](#audio)
 
 ## Command-line arguments
 ### Common (UG \& reflector)
@@ -173,7 +173,7 @@ When you do not want to use any video postprocessor, use following command
 
 ### Other - (currently in-)complete reference
 
-#### Sender only
+#### Sender
 * pauses sending:
 
     `pause`
@@ -198,11 +198,15 @@ Further commands will work on sender only and should not be send to receiver or 
 
 
 
-#### Receiver only
+#### Receiver
 
 * set port for receiving video (audio)
 
     `receiver-port <RXport>|<videoRXport>:<audioRXport>`
+
+* set AV delay in ms (positive - audio is delayed, negative - video is delayed
+
+    `av-delay <delay>`
 
 
 Statistics and events
