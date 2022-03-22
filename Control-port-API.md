@@ -20,6 +20,7 @@
       * [Video Switcher](#video-switcher)
       * [Video postprocess change (receiver only)](#video-postprocess-change-receiver-only)
       * [Capture filter change (sender only)](#capture-filter-change-sender-only)
+      * [Audio filters (sender only)](#audio-filters-sender-only)
       * [Other - (currently in-)complete reference](#other---currently-in-complete-reference)
          * [Sender only](#sender-only)
          * [Receiver only](#receiver-only)
@@ -170,6 +171,18 @@ When you do not want to use any video postprocessor, use following command
     capture.filter blank:0:0:200:100 # add capture filter
     capture.filter delete 0          # delete first capture filter
     capture.filter flush             # flush all capture filters
+
+### Audio filters (sender only)
+
+An audio filter can be added using
+```
+audio.sender.filter <filter_name>:<config>
+```
+Individual  filters can be then controlled using the `audio.sender.filter.data[n]` key.
+For example to adjust the delay to 5s for the delay filter:
+```
+audio.sender.filter.data[0] 5000
+```
 
 ### Other - (currently in-)complete reference
 
