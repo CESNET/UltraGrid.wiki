@@ -38,8 +38,7 @@ In general, a working _build environment_ including a **C** and **C++** compiler
 
 ## Windows prerequisites
 
-For compilation under Windows, you will need to use **MinGW** or
-**MinGW-w64** (the latter one is recommended). Visual Studio with MSVC
+For compilation under Windows, you will need to use **MinGW-w64**. Visual Studio with MSVC
 will not run out-of-box. Strongly recommended is the use of **MSYS2**
 environment (although not necessary). **Winpthreads** is also needed (already included in MinGW-w64).
 
@@ -60,11 +59,11 @@ to autoconf run smoothly. Place it to
 
 Following command is recommended to install needed dependencies inside *MSYS2*:
 
-    pacman -Sy autoconf automake libtool make mingw-w64-ucrt-x86_64-toolchain pkgconf
+    pacman -Sy autoconf automake libtool make mingw-w64-clang-x86_64-toolchain pkgconf
 
 *Note*: The whole toolchain is not necessary, you may come along with only "`mingw-w64-clang-x86_64-clang mingw-w64-clang-x86_64-winpthreads-git`" for _clang64_ environment.
 
-Only supported [MSYS2 environment](https://www.msys2.org/docs/environments/) is one using UCRT (either _UCRT64_ or _CLANG64_).
+Only [MSYS2 environments](https://www.msys2.org/docs/environments/) using UCRT are supported, clang64 it seems to be more recent.
 
 ### Building libraries
 
