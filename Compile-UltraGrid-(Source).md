@@ -145,7 +145,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | DVS | DVS SDK | | | | yes        |
 | DeckLink | DesktopVideo | | | DesktopVideo is not needed for UltraGrid compilation (only for drivers) | |
 | [DELTACAST](#deltacast) | VideoMasterHD SDK | | | | yes        |
-| [GL](#gl-display) | glew GLUT gl | libglew-dev freeglut3-dev libgl1-mesa-dev                             | mesa-libGL-devel freeglut-devel glew-devel | | |
+| GL | glew GLUT/GLFW³ gl | libglew-dev freeglut3-dev+libgl1-mesa-dev/libglfw3-dev³                              | mesa-libGL-devel+freeglut-devel/glfw-devel³ glew-devel | development and major releases since 22th Apr '22 use GLFW instead of GLUT | no |
 | [GPUJPEG](#gpujpeg) | libgpujpeg | | | | |
 | JACK audio driver | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
 | JACK transport | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
@@ -401,26 +401,7 @@ to allow automatical drivers build with new kernels.
 
 Install VideoMasterHD SDK downloaded from DELTACAST download center.
 UltraGrid should recognize the framework and add support for DELTACAST
-automatically
-
-## GL Display
-
-### Linux
-
-You will need GLUT (preferably freeglut) and GLEW packages including
-headers installed on your system.
-
-### Windows
-
-Download [freeglut](http://freeglut.sourceforge.net/index.php#download)
-and [GLEW](http://glew.sourceforge.net/) sources and compile and install
-it as usual. With GLEW, you will need to specify install location for
-GLEW:
-
-`export GLEW_DEST=/mingw/`  
-`make install`
-
-**Note:** You can also use a MSYS2 package.
+automatically.
 
 ## GPUJPEG
 
