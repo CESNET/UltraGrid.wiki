@@ -157,7 +157,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | Qt GUI | Qt5 | qtbase5-dev | | | |
 | resize | opencv | libopencv-dev | opencv-devel | | |
 | RTDXT | gl | libgl1-mesa-dev | | | |
-| [RTSP](#rtsp-client-linux) | glib-2.0 \>= 2.24.1 libcurl | libglib2.0-dev libcurl4-nss-dev | libcurl-devel glib2-devel | | |
+| [RTSP](#rtsp-client-linux) | libcurl | libcurl4-nss-dev | libcurl-devel | | |
 | [RTSP server](#rtsp-server) | live555 | liblivemedia-dev | | | |
 | [SAGE](#sage) | SAGE libraries | | | | |
 | scale | gl | libgl1-mesa-dev | | | |
