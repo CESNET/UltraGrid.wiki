@@ -1,12 +1,12 @@
 **Traffic shaping** is a technique to adjust inter-packet interval. Without pacing packets, packet are usually sent at link-speed.
 
-With higher bitrates, the traffic tend to create bursts that network isn't capable to transmit due to slower interface speed and limited network buffers on active network devices. Imagine that FullHD uncompressed frame has about 4 MB and could be send from a computer connected with 10 GE NIC. If there is further a narrower link, let say 1 GB, adjacent swicht wouldn't have so much buffer capacity to slow down the traffic and would drop packets. To avoid that, traffic shaping can be deployed. UltraGrid by default uses traffic shaper that creates inter-packet delay to send the frame uniformly during frame time. However, other options can be used to control UltraGrid traffic shaper:
+With higher bitrates, the traffic tend to create bursts that network isn't capable to transmit due to slower interface speed and limited network buffers on active network devices. Imagine that FullHD uncompressed frame has about 4 MB and could be send from a computer connected with 10 GE NIC. If there is further a narrower link, let say 1 Gb, adjacent swicht wouldn't have so much buffer capacity to slow down the traffic and would drop packets. To avoid that, traffic shaping can be deployed. UltraGrid by default uses traffic shaper that creates inter-packet delay to send the frame uniformly during frame time. However, other options can be used to control UltraGrid traffic shaper:
 
-* **automatic** traffic shaping:
+* **automatic** traffic shaping (default):
    
    `uv -l auto`
    
-   Default UltraGrid behaviour - spread the packet of the frame across frame time doesn't guarantee any bandwidth (eg. if sending H.264    without Intra Refresh, the I-frames can be significantly bigger than specified codec bitrate and during that frame, the actual bitrate can be significantly higher).
+   Spread the packet of the frame across frame time doesn't guarantee any bandwidth (eg. if sending H.264    without Intra Refresh, the I-frames can be significantly bigger than specified codec bitrate and during that frame, the actual bitrate can be significantly higher).
 
 * **disabled** traffic shaper:
    
