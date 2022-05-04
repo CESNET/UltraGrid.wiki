@@ -100,9 +100,9 @@ or
 
 You may also care about:
 
-  - [audio](Audio_Settings "wikilink")
-  - [traffic shaping](Traffic_shaping "wikilink") **-l**
-  - [FEC](FEC_Settings "wikilink") **-f**
+  - [audio](Audio-Settings "wikilink")
+  - [traffic shaping](Traffic-shaping "wikilink") (rate limiter) **-l**
+  - [FEC](FEC-Settings "wikilink") **-f**
   - MTU size **-m** (Jumbo frames; see also [OS Setup](OS_Setup_UltraGrid "wikilink"))
   - port number **-P**
 
