@@ -24,8 +24,7 @@
 
 ## Basics
 
-H.264/HEVC compression is provided via **libavcodec** (both Libav or
-FFPEG supported). Some other lavc codecs are supported as well.
+When no compression is specified, _MJPEG_ is used. You may, however, rather pick H.264 or HEVC. Selection of other codecs is available as well (i. a. _ProRes_, _VP9_ or _AV1_).
 
 ### MJPEG
 
