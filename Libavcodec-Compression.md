@@ -1,4 +1,4 @@
-**FFMPEG** provides a huge collection of codecs for use. Some of them
+**FFmpeg** provides a huge collection of codecs for use. Some of them
 (but not all) may be used with UltraGrid.
 
 ## Table of Contents
@@ -35,7 +35,7 @@ Basic, but still useful and computationally decent compression is *MJPEG* which 
     uv -t testcard -c libavcodec:codec=MJPEG:q=23
     uv -t testcard -c libavcodec  # MJPEG is a default compression
 
-'''Note:''' _quality_ seems to be only option affecting quality of bitrate of MJPEG.
+**Note:** _quality_ seems to be only option affecting quality of bitrate of MJPEG.
 
 ### H.264
 
