@@ -24,7 +24,7 @@
 
 ## Basics
 
-When no compression is specified, _MJPEG_ is used. You may, however, rather pick H.264 or HEVC. Selection of other codecs is available as well (i. a. _ProRes_, _VP9_ or _AV1_).
+When no compression is specified, _MJPEG_ is used. You can, however, pick another compression like H.264 or HEVC. Selection of other codecs is available as well (i. a. _ProRes_, _VP9_ or _AV1_).
 
 ### MJPEG
 
