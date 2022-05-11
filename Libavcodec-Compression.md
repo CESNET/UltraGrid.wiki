@@ -29,11 +29,13 @@ FFPEG supported). Some other lavc codecs are supported as well.
 
 ### MJPEG
 
-Basic, but still useful and computationally decent compression is *MJPEG* which can be used if invoked in a followng way:
+Basic, but still useful and computationally decent compression is *MJPEG* which can be used if invoked in a following way:
 
     uv -t testcard -c libavcodec:codec=MJPEG
-    uv -t testcard -c libavcodec:codec=MJPEG:bitrate=20M
+    uv -t testcard -c libavcodec:codec=MJPEG:q=23
     uv -t testcard -c libavcodec  # MJPEG is a default compression
+
+'''Note:''' _quality_ seems to be only option affecting quality of bitrate of MJPEG.
 
 ### H.264
 
