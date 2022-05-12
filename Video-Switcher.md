@@ -11,11 +11,15 @@ If you have multiple video sources you want to switch between during transmissio
 
 ### Control
 
-Switching then can be controlled with following command (distributed with UltraGrid):
+Switching registers interactive control via keyboard control, it means that it is sufficient to press _1_, _2_ .. _n_ for first to n-th input in terminal in which UltraGrid is run.
 
-`switcher_control_keyboard localhost 5054`
+Alternatively, it can be controlled via a control socket, eg:
 
-This command controls UltraGrid instance on localhost with control port number 5054. You can also control remote instance of UltraGrid if you specify remote address. Switching is then done simply by pressing 0,1,2... keys (first input is indexed 0).
+    echo 'capture.data 0' | busybox nc localhost <control_port>
+
+**Note:** There is a difference between indices over control port and keyboard. First is 0-indexed, keyboard control uses 1-indexed keys, so first input has key "_1_" but index "_0_". The shift for keyboard control is to have the inputs on the keyboard physically next each other.
+
+**Note 2:** netcat from busybox is used because it has defined behavior (other implementation may also need '-N' to close connection after processing the command).
 
 Capture filters
 ---------------
