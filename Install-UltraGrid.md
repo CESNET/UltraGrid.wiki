@@ -103,8 +103,10 @@ without needing a superuser permissions. Available versions for
 
   - **continuous** -
     [UltraGrid-continuous-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage)
-  - version **1.7.2** -
-    [UltraGrid-1.7.2-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.7.2/UltraGrid-1.7.2-x86_64.AppImage)
+  - version **1.7.4** -
+    [UltraGrid-1.7.4-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.7.4/UltraGrid-1.7.4-x86_64.AppImage)
+  - version **1.7** -
+    [UltraGrid-1.7-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.7/UltraGrid-1.7-x86_64.AppImage)
   - version **1.6** -
     [UltraGrid-1.6-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6-x86_64.AppImage)
   - version **1.5** -
@@ -136,17 +138,19 @@ If you see something like this:
 That means that you don't have a distribution new enough - if so, please
 let us know.
 
-Current AppImage is **compatible** (tested - testcard+SDL2, GUI) with:
+Current<sup>[1]</sup> AppImage is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with:
 
-  - **Arch Linux**<sup>[1]</sup>
-  - **Debian** 11<sup>[1]</sup>
-  - **Fedora** 35<sup>[1]</sup>
-  - **openSUSE** Tumbleweed<sup>[1]</sup>, Leap 15.3<sup>[1]</sup>
-  - **Rocky** Linux 8.5<sup>[1]</sup>
-  - **Ubuntu** 18.04<sup>[2]</sup>, 20.04<sup>[1]</sup> 21.10<sup>[1]</sup>
+  - **Arch Linux**<sup>[4]</sup>
+  - **Debian** 11<sup>[2]</sup>
+  - **Fedora** 35<sup>[2]</sup>, 36<sup>[4]</sup>
+  - **openSUSE** Tumbleweed<sup>[2]</sup>, Leap 15.3<sup>[2]</sup>
+  - **Rocky** Linux 8.5<sup>[2]</sup>, **Alma** Linux 9.0<sup>[4]</sup>
+  - **Ubuntu** 18.04<sup>[3]</sup>, 20.04<sup>[2]</sup> 21.10<sup>[2]</sup>
 
-  <sup>**[1]**</sup> last check 2021-12-03<br/>
-  <sup>**[2]**</sup> not checked but the AppImage is built on that distro so the compatibility is trivial<br/>
+  <sup>**[1]**</sup> tested latest release and current continuous (both relative to test date)<br/>
+  <sup>**[2]**</sup> last check 2021-12-03<br/>
+  <sup>**[3]**</sup> not checked but the AppImage is built on that distro so the compatibility is trivial<br/>
+  <sup>**[4]**</sup> last check 2022-05-30<br/>
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested.
 
@@ -182,8 +186,10 @@ There exists an [AUR repository for UltraGrid](https://aur.archlinux.org/package
 
   - **continuous build** -
     <https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-win64.zip>
-  - version **1.7.2** -
-    <https://github.com/CESNET/UltraGrid/releases/download/v1.7.2/UltraGrid-1.7.2-win64.zip>
+  - version **1.7.4** -
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.7.4/UltraGrid-1.7.4-win64.zip>
+  - version **1.7** -
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.7/UltraGrid-1.7-win64.zip>
   - version **1.6** -
     <https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6-win64.zip>
   - version **1.5** -
@@ -208,7 +214,9 @@ for more details and tutorial.
     [UltraGrid-nightly-alt.dmg](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-nightly-alt.dmg)
     - also current build, intended systems with older macOS versions
     (**10.11+**)
-  - version **1.7.2** (18th Jan 2022) <https://github.com/CESNET/UltraGrid/releases/download/v1.7.2/UltraGrid-1.7.2.dmg>
+  - version **1.7.4** (18th Jan 2022) <https://github.com/CESNET/UltraGrid/releases/download/v1.7.4/UltraGrid-1.7.4.dmg>
+  - version **1.7** (9 Nov 2021)
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.7/UltraGrid-1.7.dmg>
   - version **1.6** (30 Jun 2020)
     <https://github.com/CESNET/UltraGrid/releases/download/v1.6/UltraGrid-1.6.dmg>
   - version **1.5** (8 Oct 2018)
@@ -222,9 +230,9 @@ for more details and tutorial.
 
 ## Latest stable release
 
-  - version **1.7.2** (released 18 Jan 2022)
-    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.7.2.tar.gz),
-    [zip](https://github.com/CESNET/UltraGrid/archive/v1.7.2.zip))
+  - version **1.7.4** (released 23 May 2022)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/v1.7.4.tar.gz),
+    [zip](https://github.com/CESNET/UltraGrid/archive/v1.7.4.zip))
 
 ## Older versions
 
