@@ -168,7 +168,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | [Syphon](#syphon) | | | | | |
 | swmix | gl | libgl1-mesa-dev | | | |
 | UYVY | CUDA | nvidia-cuda-toolkit | | | |
-| V4L2 | libv4l2 libv4lconvert | libv4l-dev | libv4l-devel | | |
+| V4L2 | (libv4lconvert) | (libv4l-dev) | (libv4l-devel) | libv4lconvert dependency is optional | |
 | zfec (Reed-Solomon) | - | python(3)-zfec or src | - | checks python-zfec or `/usr[/local]/src/zfec` | no |
 
 **¹** If applicable, requirements are in pkg-config compatible format.
