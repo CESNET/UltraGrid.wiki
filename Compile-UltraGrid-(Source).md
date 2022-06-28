@@ -105,9 +105,9 @@ additional dependencies (can be installed via Homebrew):
 
 `brew install autoconf automake pkgconfig libtool`
 
-For bundling, a tool called **dylibbundler** is recommended. Instead of using the original one, the improved version from [here](https://github.com/SCG82/macdylibbundler) is recommended. To install it, do the following:
+For bundling, a tool called **dylibbundler** is recommended:
 
-`git clone https://github.com/SCG82/macdylibbundler.git && cd macdylibbundler && cmake .  && make && sudo cp dylibbundler /usr/local/bin`
+`brew install dylibbundler`
 
 ## Linux prerequisites
 
