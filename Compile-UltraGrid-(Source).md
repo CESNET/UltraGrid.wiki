@@ -291,9 +291,9 @@ BlueFish cards.
 
 ## Cineform
 
-First you need to init and update git submodules
+First you need to clone Cineform:
 
-`git submodule init && git submodule update`
+`git clone https://github.com/gopro/cineform-sdk`
 
 ### Linux & macOS
 
@@ -302,16 +302,28 @@ You may need to install uuid-dev package as a Cineform dependency:
     macOS$ brew install ossp-uuid     # or
     Ubuntu$ sudo apt install uuid-dev
 
-Then you need to build the static Cineform library:
+Then you need to build and install the Cineform library:
 
-`cd cineform-sdk && cmake . && make CFHDCodecStatic`
+    cmake -DBUILD_TOOLS=OFF ..
+    cmake --build . --parallel
+    sudo cmake --install .
 
-If the compilation succeeds the file libCFHDCodec.a should appear in the
-cineform-sdk directory. After this, you can compile UltraGrid with
+After this, you can compile UltraGrid with
 
 `./autogen.sh --enable-cineform && make`
 
-### Windows (using GUI)
+### Windows
+
+Using either ways below, after that, you'd need to tell UltraGrid _configure_
+where to find the built library:
+
+`./autogen.sh --enable-cineform --with-cineform=<path_to_CF_src>`
+
+Alternativelly, if using MSYS2+pkgconfig, you may also copy the library,
+headers and pkgconfig-file to a recognized system paths (eg. using
+`/usr/local` prefix).
+
+#### Using GUI
 
 On Windows Cineform needs to be compiled as a dynamic library with MSVC.
 For this you need to install CMake and Visual Studio (tested on 2017).
@@ -338,7 +350,7 @@ After this you can compile Ultragrid with the --enable-cineform option.
 Keep in mind that you need to have the CFHDCodec.dll in PATH or in the
 executable directory.
 
-### Windows (CLI - MSYS2 or cmd/PS)
+#### CLI - MSYS2 or cmd/PS
 
 From the MSYS2 environment, the project can be build with following
 commands. Similarly this commands can be used in a normal Windows
