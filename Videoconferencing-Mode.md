@@ -40,6 +40,20 @@ Notes:
        nodeX$ hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M nodeY \
            -P 5008 localhost
 
+### Control Port
+The control port can be used in videoconferencing mode to change layout or to get information about participants.
+To change layout use:
+```
+display.data layout=<layout>
+```
+where layout can be `tiled` - participants are laid out evenly in a grid, or `one_big` - one selected participant takes 2/3 of available space. The primary participant for the `one_big` layout can be set like this:
+```
+display.data primary_ssrc=<ssrc>
+```
+To get info about selected layout and connected participants including their ssrc's call:
+```
+display.data info
+```
 ## Audio Mixer
 
 To start the audio mixer run:
