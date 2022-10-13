@@ -159,7 +159,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | RTDXT | gl | libgl1-mesa-dev | | | |
 | [RTSP](#rtsp-client-linux) | libcurl | libcurl4-nss-dev | libcurl-devel | | |
 | [RTSP server](#rtsp-server) | live555 | liblivemedia-dev | | | |
-| [SAGE](#sage) | SAGE libraries | | | | |
+| SDP/HTTP transport | [EmbeddableWebServer.h](https://github.com/hellerf/EmbeddableWebServer/blob/master/EmbeddableWebServer.h) | | | | | no
 | scale | gl | libgl1-mesa-dev | | | |
 | screen | none (OSX) x11 (Linux) | libx11-dev | | | |
 | SDL | sdl2 \| sdl \>= 1.2.14 | libsdl2-dev \| libsdl1.2-dev | SDL2-devel \| SDL-devel | | |
