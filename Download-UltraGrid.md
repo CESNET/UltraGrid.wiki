@@ -4,7 +4,7 @@ Please note that the source installation requires you to compile UltraGrid manua
 
 <table>
 <tr>
-<td><a href="https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#linux-binaries"><img src="Media/AppImageTool.png" alt="AppImage" title="AppImage" width="160"></a></td>
+<td><a href="https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#linux-binaries"><img src="Media/Tux.svg" alt="Tux" title="Linux AppImage" width="160"></a></td>
 <td><a href="https://aur.archlinux.org/packages/ultragrid-git/"><img src="Media/archlinux-logo.svg" alt="AUR package" width="160"></a></td>
 </tr>
 <tr>
