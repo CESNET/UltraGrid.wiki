@@ -152,7 +152,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | JPEG to DXT | CUDA libgpujpeg | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories) | | | |
 | [Libavcodec](#libavcodec) | libavcodec libavutil | libavcodec-dev libavutil-dev | ffmpeg-devel | | |
 | [NDI](Compile-UltraGrid-\(Source\)#ndi "wikilink") | [NDI SDK](https://www.newtek.com/ndi/sdk/) | | | expects libs/headers in common path | yes |
-| OpenSSL | crypto (OpenSSL) | libssl-dev | openssl-devel | | |
+| OpenSSL \| wolfSSL | crypto (OpenSSL) \| wolfssl | libssl-dev \| wolfssl-dev | openssl-devel | | |
 | [Portaudio](#portaudio) | portaudio-2.0 | portaudio19-dev | portaudio-devel | | |
 | Qt GUI | Qt5 | qtbase5-dev | | | |
 | resize | opencv | libopencv-dev | opencv-devel | | |
