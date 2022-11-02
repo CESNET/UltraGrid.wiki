@@ -99,7 +99,7 @@ it with:
 Linux binary builds are distributed in a form of an [AppImage](https://appimage.org/).
 AppImage is a format of SW distribution of a portable Linux application
 without needing a superuser permissions. Available versions for
-**x86\_64** (for **ARM** scroll below):
+**x86\_64** (for **ARM** [scroll below](#arm)):
 
   - **continuous** -
     [UltraGrid-continuous-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage)
