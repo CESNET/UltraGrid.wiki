@@ -163,11 +163,13 @@ It is recommended that whenever you modify an environment variable, you may add 
 | scale | gl | libgl1-mesa-dev | | | |
 | screen | none (OSX) x11 (Linux) | libx11-dev | | | |
 | SDL | sdl2 \| sdl \>= 1.2.14 | libsdl2-dev \| libsdl1.2-dev | SDL2-devel \| SDL-devel | | |
-| SpeexDSP⁴ | speexdsp | libspeexdsp-dev | speexdsp-devel | for audio resampling | no |
+| Soxr | soxr | libsoxr-dev | soxr-devel | for audio resampling⁴ | no |
+| SpeexDSP | speexdsp | libspeexdsp-dev | speexdsp-devel | for audio resampling⁴ | no |
 | [SPOUT](#spout) | | | | | |
 | [Syphon](#syphon) | | | | | |
 | swmix | gl | libgl1-mesa-dev | | | |
 | UYVY | CUDA | nvidia-cuda-toolkit | | | |
+| Vulkan | vulkan sdl2 | libvulkan-dev libsdl2 | vulkan-loader-devel SDL2-devel | | no |
 | V4L2 | (libv4lconvert) | (libv4l-dev) | (libv4l-devel) | libv4lconvert dependency is optional | |
 | zfec (Reed-Solomon) | - | python(3)-zfec or src | - | checks python-zfec or `/usr[/local]/src/zfec` | no |
 
@@ -178,7 +180,7 @@ yourself.
 
 **³** development and major releases since 22th Apr '22 use GLFW instead of GLUT
 
-**⁴** SpeexDSP is very **recommended** if using audio (otherwise resampling won't work)
+**⁴** Soxr/SpeexDSP is very **recommended** if using audio (otherwise resampling won't work)
 
 ## AJA
 
