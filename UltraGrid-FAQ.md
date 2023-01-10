@@ -162,7 +162,7 @@ display knows how to deal with interlaced content and the movement is smooth
 
 -   when using OpenGL and SDL, there is also a possibility to use a postprocessor which doubles frame-rate of interlaced content in a mean that ordinary TV does (switching both fields every 1/2 of frame time):
 
-`uv -p double-framerate -d gl <senderIP>`
+`uv -p double_framerate -d gl <senderIP>`
 
 NB that your graphic system needs to be able to process 50/60 frames per sec, which cannot be always true (mainly with SDL).
 

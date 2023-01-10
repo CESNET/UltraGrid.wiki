@@ -19,10 +19,10 @@ The only difference is that with the postprocess filter you cannot toggle deinte
 
 ### Doubling frame rate
 
-Advantage of using interlaced video is that it has double field-rate than its progressive counterpart. The advantage over progressive video is that the movement is usually more smooth. UltraGrid can emulate the behaviour of interlaced systems by doubling frame rate and interlacing individual fields in manner of television systems. If you want this behaviour, add a command-line parameter **-p double-framerate**. Note that you probably obtain best results if you set display refresh-rate to multiple of video frame/field rate, eg. 50 or 100 for 50i video, eg. 60 or 120 for 59.94/60 interlaced video.
+Advantage of using interlaced video is that it has double field-rate than its progressive counterpart. The advantage over progressive video is that the movement is usually more smooth. UltraGrid can emulate the behaviour of interlaced systems by doubling frame rate and interlacing individual fields in manner of television systems. If you want this behaviour, add a command-line parameter **-p double_framerate**. Note that you probably obtain best results if you set display refresh-rate to multiple of video frame/field rate, eg. 50 or 100 for 50i video, eg. 60 or 120 for 59.94/60 interlaced video.
 
-`uv -d sdl -p`**`double-framerate`**
+`uv -d sdl -p`**`double_framerate`**
 
 **Note 1:** You shouldn't enable this option if the video is progressive or progressive segmented.
 
-**Note 2:** Even if you use this feature, you may also want to use normal deinterlacing (-d gl:d or -d sdl:d) to mitigate interlacing artefacts: `uv -d`**`sdl:d`**`-p`**`double-framerate`**
+**Note 2:** Even if you use this feature, you may also want to use normal deinterlacing (-d gl:d or -d sdl:d) to mitigate interlacing artefacts: `uv -d`**`sdl:d`**`-p`**`double_framerate`**
