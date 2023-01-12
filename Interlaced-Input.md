@@ -19,12 +19,40 @@ With all display, you can use postprocess filter deinterlace:
 
 The only difference is that with the postprocess filter you cannot toggle deinterlacing on runtime.
 
-### Doubling frame rate
+### Temporal and temporal/spatial deinterlacing
 
-Advantage of using interlaced video is that it has double field-rate than its progressive counterpart. The advantage over progressive video is that the movement is usually more smooth. UltraGrid can emulate the behaviour of interlaced systems by doubling frame rate and interlacing individual fields in manner of television systems. If you want this behaviour, add a command-line parameter **-p double_framerate**. Note that you probably obtain best results if you set display refresh-rate to multiple of video frame/field rate, eg. 50 or 100 for 50i video, eg. 60 or 120 for 59.94/60 interlaced video.
+Advantage of using interlaced video is that it has double field-rate than its progressive counterpart. The advantage over progressive video is that the movement is usually more smooth. UltraGrid can emulate the behavior of interlaced systems by doubling frame rate and interlacing individual fields in manner of television systems. If you want this behavior, add a command-line parameter **-p double_framerate**. Note that you probably obtain best results if you set display refresh-rate to multiple of video frame/field rate, eg. 50 or 100 for 50i video, eg. 60 or 120 for 59.94/60 interlaced video.
+
+Following deinterlacers doubles the framerate. With UltraGrid version **1.8** and older, only _double\_framerate_ is available.
+
+#### Bob
+
+**Bob** is a simple deinterlacer that treads every field as a frame by doubling its vertical resolution. Usage:
+
+`uv -d gl -p deinterlace_bob`
+
+#### Linear
+
+**Linear deinterlacing** is similar to _bob_ above, but instead of just doubling the lines to achieve full resolution, it linearly interpolates the missing lines from adjacent ones.
+
+`uv -d gl -p deinterlace_bob`
+
+#### Doubling frame rate
+
+Compared to the above, _double\_framerate_ filter doubles the framerate by letting the fields interleaved using following pattern:
+
+    111111          333333          555555
+    222222          444444          666666
+    111111          333333          555555
+    222222          444444          666666
+                          ↓
+    111111  111111  333333  333333  555555  555555
+            222222  222222  444444  444444  666666
+    111111  111111  333333  333333  555555  555555
+            222222  222222  444444  444444  666666
+
+Usage:
 
 `uv -d sdl -p`**`double_framerate`**
 
-**Note 1:** You shouldn't enable this option if the video is progressive or progressive segmented.
-
-**Note 2:** Even if you use this feature, you may also want to use normal deinterlacing (`-d gl:d` or -d `sdl:d`) to mitigate interlacing artifacts or as an option to postprocessor **`-p double_framerate:d`**.
+This deinterlacer doesn't remove saw-like pattern so you may also want to use it together with blend (`-d gl:d` or -d `sdl:d`) to mitigate interlacing artifacts or as an option to postprocessor **`-p double_framerate:d`**.
