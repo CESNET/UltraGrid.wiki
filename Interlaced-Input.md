@@ -35,7 +35,7 @@ Following deinterlacers doubles the framerate. With UltraGrid version **1.8** an
 
 **Linear deinterlacing** is similar to _bob_ above, but instead of just doubling the lines to achieve full resolution, it linearly interpolates the missing lines from adjacent ones.
 
-`uv -d gl -p deinterlace_bob`
+`uv -d gl -p deinterlace_linear`
 
 #### Doubling frame rate
 
