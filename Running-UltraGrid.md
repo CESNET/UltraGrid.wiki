@@ -1,5 +1,5 @@
 💡 **Tip:** There is a nice [tutorial](https://community.jisc.ac.uk/system/files/15551/Ultragrid%20%E2%80%93%20How%20to%20use.pdf)
-for UltraGrid by Janet that can be used as a good starting point.
+for UltraGrid by Jisc that can be used as a good starting point.
 
 **UltraGrid** is a command line application which is run by a command
 called **uv** (from "***U**ltraGrid* ***v**ideo*").
