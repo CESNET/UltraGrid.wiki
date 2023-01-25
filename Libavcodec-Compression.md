@@ -141,7 +141,7 @@ There are actually 2 possiblities how to use HW accelerated decoding with libavc
 
    **Note:** Using a **cuvid** may introduce additional latency.
 
-Prefer **CUVID** decoders for higher bit depths because current UltraGrid **VAAPI**/**VDPAU** implementation supports only 8-bits decoding.
+Prefer **CUVID**/**QuickSync** and similar decoders for higher bit depths because current UltraGrid **VAAPI**/**VDPAU** implementation supports only 8-bits decoding.
 
 **Note:** If using **VAAPI** for decoding, set _4:2:0_ subsampling on the encoder, otherwise decoding won't work, eg.:
 
