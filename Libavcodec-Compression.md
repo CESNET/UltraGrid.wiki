@@ -128,9 +128,10 @@ There are actually 2 possiblities how to use HW accelerated decoding with libavc
 
 2. using a regular, HW-accelerated decoder (can be listed with `-c libavcodec:help`)
 
-   Using **CUVID** *decoder* (see also section H.264/HEVC above) would be:
+   Using **CUVID** or **QSV** *decoder* (see also section H.264/HEVC above) would be:
 
-   <code>uv -d gl <b>--param force-lavd-decoder=hevc_cuvid</b></code>
+   <code>uv -d gl <b>--param force-lavd-decoder=hevc_cuvid</b></code><br/>
+   <code>uv -d gl <b>--param force-lavd-decoder=hevc_qsv</b></code>
 
    or if unsure which codec arrives, you can *list more decoders*:
 
