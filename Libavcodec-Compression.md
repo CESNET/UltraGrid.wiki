@@ -30,10 +30,10 @@ When no compression is specified, _MJPEG_ is used. You can, however, pick anothe
 Basic, but still useful and computationally decent compression is *MJPEG* which can be used if invoked in a following way:
 
     uv -t testcard -c libavcodec:codec=MJPEG
-    uv -t testcard -c libavcodec:codec=MJPEG:q=23
+    uv -t testcard -c libavcodec:codec=MJPEG:q=23 # use quality 23 (approximately default)
     uv -t testcard -c libavcodec  # MJPEG is a default compression
 
-**Note:** _quality_ seems to be only option affecting quality of bitrate of MJPEG.
+**Note:** _quality_ can be affected only by the "**q**" parameter. Other quality-affecting parameters like "**bitrate**" are not honored.
 
 ### H.264
 
