@@ -108,6 +108,8 @@ _UltraGrid_ offers some hardware compression accelerations. _Encoders_ are alway
 
 Please note that the HW decoders may not be able to decode arbitrary video. If decoder refuses to decode, it is useful to try to set **encoder** to encode 8-bit 4:2:0 YCbCr video. You can try `-c libavcodec[other_opts]:subsampling=420`, if it doesn't help. `:disable_intra_refresh` may also improve compatibility. Color depth should be ideally controlled at the source (eg. `-t decklink:codec=UYVY`).
 
+See also a separate page [Hw. acceleration support](Hw.-acceleration-support "wikilink").
+
 ### Encode
 
 HW accelerated *encoding* is toggled by selecting appropriate encoder,
@@ -139,6 +141,7 @@ eg. **hevc\_vaapi** or **hevc\_nvenc**:
    <code>uv -d gl --param force-lavd-decoder=<b>hevc_cuvid:h264_cuvid</b></code>
 
 **Note:** Using a **cuvid** may introduce additional latency.
+
 **Note 2:** _QuickSync_ decoder may not support _intra refresh_ feature, in that case use `-c libavcodec:encoder=<enc>:disable_intra_refresh` on encoder.
 
 Prefer **CUVID**/**QuickSync** and similar decoders for higher bit depths because current UltraGrid **VAAPI**/**VDPAU** implementation supports only 8-bits decoding.
