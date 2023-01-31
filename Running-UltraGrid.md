@@ -212,6 +212,7 @@ corresponding sections:
   - [Capture filters](Capture-filters "wikilink")
   - [Compression Settings](Compression-Settings "wikilink")
     * [Libavcodec Compression](Libavcodec-Compression "wikilink")
+      - [Hw. acceleration support](Hw.-acceleration-support "wikilink")
   - [FEC Settings](FEC-Settings "wikilink")
   - [Encryption](Encryption "wikilink")
   - [iHDTV Settings](iHDTV-Settings "wikilink")
