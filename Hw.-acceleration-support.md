@@ -67,4 +67,7 @@ Windows _encode_ acceleration with **AMF** works but doesn't support _intra-refr
 
 ##### HEVC
 
-**TODO**
+- 10 and 12-bit YCbCr 4:4:4 works correctly
+- RGB formats **don't** currently work - QSV decompresses them correctly as RGB but presents them (incorrectly) in a YCbCr container/pixelfmt _xv36_, _xv30_ or _vuya_ (depending on bit-depth)
+
+The above color space issues can be tracked [here](https://github.com/intel/cartwheel-ffmpeg/issues/222).
