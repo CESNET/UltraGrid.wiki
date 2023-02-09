@@ -62,7 +62,7 @@ Windows _encode_ acceleration with **AMF** works but doesn't support _intra-refr
 
 - works using _XV30_ (10-bit YCbCr 4:4:4), _yuyv422_ or _vuya_ (8-bit YCbCr 4:4:4). _y210le_ (10-bit 4:2:2) can be used if intra refresh is disabled
 - _X2RGB10_ (10-bit RGB) seems working but presumably it converts internally RGB to YCbCr while leaving RGB in metadata. It is blacklisted now but can be enabled by `--param lavc-use-codec=x2rgb10le`.
-- _bgra_ works when enabled [HuC mode](https://github.com/intel/media-driver#known-issues-and-limitations) and _low\_power_ is enabled for FFmpeg – `-c libavcodec:encoder=hevc_qsv:low_power=1`
+- _bgra_ works when enabled [HuC mode](https://github.com/intel/media-driver#known-issues-and-limitations) and _low\_power_ is enabled (VA-API entry point _VAEntrypointEncSliceLP_) – `-c libavcodec:encoder=hevc_qsv:low_power=1`
 
 #### Decode
 
