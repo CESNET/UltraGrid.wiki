@@ -56,6 +56,8 @@ Windows _encode_ acceleration with **AMF** works but doesn't support _intra-refr
 
 ### Intel XE-Lp Alder Lake-P Graphics (Gen 12)
 
+- CPU utilization seem to be rather even when using acceleration (some 2.5 core for one direction)
+
 #### Encode 
 
 ##### HEVC
@@ -69,7 +71,10 @@ Windows _encode_ acceleration with **AMF** works but doesn't support _intra-refr
 ##### HEVC
 
 - 10 and 12-bit YCbCr 4:4:4 works correctly
-- RGB formats **don't** currently work - QSV decompresses them correctly as RGB but presents them (incorrectly) in a YCbCr container/pixelfmt _xv36_, _xv30_ or _vuya_ (depending on bit-depth)
+- RGB formats:
+   * _without_ HuC - **don't** currently work - QSV decompresses them correctly as RGB but presents them (incorrectly) in a YCbCr container/pixelfmt _xv36_, _xv30_ or _vuya_ (depending on bit-depth)
+   * _with_ HuC - **work** correctly
 - UHD 4K resolution and YUV 4:4:4 (or equivalent RGB) causes "GPU Hang" errors, reported [here](https://github.com/intel/cartwheel-ffmpeg/issues/227) and [here](https://github.com/intel/media-driver/issues/1609); does occur with kernel 5.15 but not 6.0 regardless the in HuC mode
+- not sure if there are not artifacts
 
 The above color space issues can be tracked [here](https://github.com/intel/cartwheel-ffmpeg/issues/222).
