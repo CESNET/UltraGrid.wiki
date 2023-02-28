@@ -65,7 +65,7 @@ encoder (or QSV) to encode the stream:
 
     uv -t deltacast -c libavcodec:encoder=libx265 <addr>   # x265 is slower to encode but parallelizable on decoder
     uv -t deltacast -c libavcodec:encoder=hevc_nvenc <addr>
-    uv -t deltacast -c libavcodec:encoder=hevc_nvenc:<b>bitrate=15M <addr> # reduce bitrate to be easier to decode
+    uv -t deltacast -c libavcodec:encoder=hevc_nvenc:bitrate=15M <addr> # reduce bitrate to be easier to decode
     uv -t deltacast -c libavcodec:encoder=hevc_nvenc:spatial_aq=1  # improves quality at the expense of higher
                                                                    # complexity, HW decoder may be required
     uv -t deltacast -c libavcodec:encoder=hevc_qsv:cqp=5000        # use QSV with CQP=5000 (usable range approx. 2000-8000) 
