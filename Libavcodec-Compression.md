@@ -159,16 +159,20 @@ See also:
 
 ## Advanced
 
-### Specifying lavc/lavd pixel format
+### Fine-tuning stream parameters
 
-UltraGrid parameters allow more fine-grained selecting of parameters, eg. converting **R12L** to **10** or **12-bit 4:4:4 YCbCr** to keep bit depth instead of keeping color space (default)
+UltraGrid parameters allow more fine-grained selecting of parameters, eg. converting **R12L** to **10** or **12-bit 4:4:4 YCbCr**, options are:
 
-Then use option `lavc-use-codec` at encoder:
+    uv -t testcard -c libavcodec:encoder=libx265[:rgb|:yuv][:depth=<d>][:subsampling=<s>]O
+
+Or you may still leave the selection on UltraGrid but changing the precedence policy. You may prefer keeping color-space instead of bit-depth and subsampling (whichi is default). This may be useful in particular to preserve performance preventing doing potentially costly color-space transformations:
+
+    uv -t testcard -c libavcodec:encoder=libx265 --conv-policy cds # == [c]olor>[d]epth>[s]ubsampling
+    uv -d deckink --conv-policy cds                                # works on receiver as well
+
+There are also original _no longer recommended_ options `lavc-use-codec` at encoder and `decoder-use-codec`: 
    
     uv -t decklink:codec=R12L --param lavc-use-codec=yuv444p16le -c libavcodec:encoder=hevc_nvenc <recv>
-
-And at the decoder, you can toggle the counterpart, option `decoder-use-codec`:
-
     uv -d decklink --param decoder-use-codec=R12L <sender>
 
 Here the codec is one that is supported by the display. If you enter an unsupported one, decoder writes you available options. Or you can use a keyword `help` to see display supported codecs.
