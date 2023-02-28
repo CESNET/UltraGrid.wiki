@@ -30,8 +30,9 @@ When no compression is specified, _MJPEG_ is used. You can, however, pick anothe
 Basic, but still useful and computationally decent compression is *MJPEG* which can be used if invoked in a following way:
 
     uv -t testcard -c libavcodec:codec=MJPEG
-    uv -t testcard -c libavcodec:codec=MJPEG:q=23 # use quality 23 (approximately default)
-    uv -t testcard -c libavcodec  # MJPEG is a default compression
+    uv -t testcard -c libavcodec:codec=MJPEG:q=23         # use quality 23 (approximately default)
+    uv -t testcard -c libavcodec                          # MJPEG is a default compression
+    uv -t testcard -c libavcodec:encoder=mjpeg_qsv:cqp=80 # QSV mjpeg uses normal JPEG range [0..100]
 
 **Note:** _quality_ can be affected only by the "**q**" parameter. Other quality-affecting parameters like "**bitrate**" are not honored.
 
@@ -62,30 +63,18 @@ and **hevc\_nvenc** (and also **hevc\_qsv** if available). While
 encoding HEVC is still a bit demanding, it is advisable to use the NVENC
 encoder (or QSV) to encode the stream:
 
-<code>uv -t deltacast -c libavcodec:<b>encoder=hevc_nvenc</b> <address></code>
+    uv -t deltacast -c libavcodec:encoder=libx265 <addr>   # x265 is slower to encode but parallelizable on decoder
+    uv -t deltacast -c libavcodec:encoder=hevc_nvenc <addr>
+    uv -t deltacast -c libavcodec:encoder=hevc_nvenc:<b>bitrate=15M <addr> # reduce bitrate to be easier to decode
+    uv -t deltacast -c libavcodec:encoder=hevc_nvenc:spatial_aq=1  # improves quality at the expense of higher
+                                                                   # complexity, HW decoder may be required
+    uv -t deltacast -c libavcodec:encoder=hevc_qsv:cqp=5000        # use QSV with CQP=5000 (usable range approx. 2000-8000) 
 
 Currently, the stream encoded by NVENC encoder isn’t much parallelizable
 by decoder, so you may want to **force hardware decoder** *(please note that
 the decoder currently adds some 4 frames of latency\!)*:
 
-<code>uv -d gl <b>--param force-lavd-decoder=hevc_cuvid</b></code>
-
-Alternatively, you may *reduce the bit rate*, 10 or 15 Mbps is a way
-*easier to decode*:
-
-<code>uv -t deltacast -c libavcodec:encoder=hevc_nvenc:<b>bitrate=15M</b> <address></code>
-
-You can use also software encoder, which can be a bit slowish, however
-decoder parallelizes easily.
-
-<code>uv -t deltacast -c libavcodec:<b>encoder=libx265</b> <address></code>
-
-Once you have both hardware encoder and decoder, you can turn on spatial
-AQ to improve the image quality (of course it can be used also along
-with SW decoder, however decoding is then a bit more computationally
-demanding).
-
-<code>uv -t deltacast -c libavcodec:<b>encoder=hevc_nvenc:spatial_aq=1</b> <address></code>
+    uv -d gl --param force-lavd-decoder=hevc_cuvid
 
 ### Other compressions
 
@@ -155,7 +144,7 @@ Prefer **CUVID**/**QuickSync** and similar decoders for higher bit depths becaus
 | -----        | ------          | ------ |
 | NVENC        | Win/Linux       | Win/Linux (CUVID) |
 | QuickSync    | Win/Linux **¹** | Win/Linux **¹** |
-| VideoToolbox | Mac             | no |
+| VideoToolbox | Mac             | Mac |
 | VA API **²** | Linux           | Linux |
 | VDPAU **²**  | Linux           | Linux |
 
