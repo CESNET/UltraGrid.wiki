@@ -143,15 +143,16 @@ let us know.
 Current<sup>[1]</sup> AppImage is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with:
 
   - **Arch Linux**<sup>[2]</sup>
-  - **Debian** 11<sup>[2]</sup>
-  - **Fedora** 37<sup>[2]</sup>
-  - **openSUSE** Tumbleweed<sup>[2]</sup>, Leap 15.4<sup>[2]</sup>
-  - **Alma** Linux 8.7<sup>[2]</sup>, **Rocky** Linux 9.1<sup>[2]</sup>
-  - **Ubuntu** 18.04<sup>[3]</sup>, 20.04<sup>[2]</sup>, 22.04<sup>[2]</sup>
+  - **Debian** 11<sup>[2]</sup><sup>[4]</sup>
+  - **Fedora** 37<sup>[2]</sup><sup>[4]</sup>
+  - **openSUSE** Tumbleweed<sup>[2]</sup><sup>[4]</sup>, Leap 15.4<sup>[2]</sup><sup>[4]</sup>
+  - **Alma** Linux 8.7<sup>[2]</sup><sup>[4]</sup>, **Rocky** Linux 9.1<sup>[2]</sup><sup>[4]</sup>
+  - **Ubuntu** 20.04<sup>[3]</sup>, 22.04<sup>[3]</sup>
 
   <sup>**[1]**</sup> tested latest release and current continuous (both relative to test date)<br/>
   <sup>**[2]**</sup> last check 2023-01-17<br/>
-  <sup>**[3]**</sup> not checked but the AppImage is built on that distro so the compatibility is trivial<br/>
+  <sup>**[3]**</sup> last check 2023-03-04<br/>
+  <sup>**[4]**</sup> current _continuous_ were not tested
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested.
 
