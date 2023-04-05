@@ -124,21 +124,15 @@ Then, you can directly **run UltraGrid**:
 
 `./UltraGrid-continuous-x86_64.AppImage -v`
 
-You may also need install and load a *FUSE* module prior to running the
-AppImage:
+You may also need to load a *FUSE* module prior to running the AppImage:
 
-    # Debian+Ubuntu
-    apt-get -y install fuse
-    modprobe fuse # the module may be also added to /etc/modules
-    # Arch
-    pacman -Sy fuse2
+`modprobe fuse # the module may be also added to /etc/modules`
 
 If you see something like this:
 
-    /tmp/.mount_UltraGk8iU7S/bin/uv: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.17' not found (required by /tmp/.mount_UltraGk8iU7S/bin/uv)
+`/tmp/.mount_UltraGk8iU7S/bin/uv: /lib/x86_64-linux-gnu/libc.so.6: version 'GLIBC_2.31' not found (required by /tmp/.mount_UltraGk8iU7S/bin/uv)`
 
-That means that you don't have a distribution new enough - if so, please
-let us know.
+That means that your distribution is no longer supported with binary builds (but you might still be able to compile UltraGrid from sources!)
 
 Current<sup>[1]</sup> AppImage is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with:
 
