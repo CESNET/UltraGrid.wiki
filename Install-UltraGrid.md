@@ -134,28 +134,28 @@ If you see something like this:
 
 That means that your distribution is no longer supported with binary builds (but you might still be able to compile UltraGrid from sources!)
 
-Current<sup>[1]</sup> AppImage is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with:
+Current continuous adn stable AppImage is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with (last checked 2023-03-04):
 
-  - **Arch Linux**<sup>[2]</sup>
-  - **Debian** 11<sup>[2]</sup><sup>[4]</sup>
-  - **Fedora** 37<sup>[2]</sup><sup>[4]</sup>
-  - **openSUSE** Tumbleweed<sup>[2]</sup><sup>[4]</sup>, Leap 15.4<sup>[2]</sup><sup>[4]</sup>
-  - **Alma** Linux 8.7<sup>[2]</sup><sup>[4]</sup>, **Rocky** Linux 9.1<sup>[2]</sup><sup>[4]</sup>
-  - **Ubuntu** 20.04<sup>[3]</sup>, 22.04<sup>[3]</sup>
-
-  <sup>**[1]**</sup> tested latest release and current continuous (both relative to test date)<br/>
-  <sup>**[2]**</sup> last check 2023-01-17<br/>
-  <sup>**[3]**</sup> last check 2023-03-04<br/>
-  <sup>**[4]**</sup> current _continuous_ were not tested
+  - **Alma** Linux 9.1
+  - **Arch Linux**
+  - **Debian** 11
+  - **Fedora** 37
+  - **openSUSE** Tumbleweed, Leap 15.4
+  - **Ubuntu** 20.04, 22.04
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested.
+
+Version up to **1.8.2** runs and was tested additionally on:
+
+  - **Alma** Linux 8.7
+  - **Ubuntu** 18.04
 
 **Doesn't** work with:
 
   - Alpine Linux 3.15, 3.16<sup>[1]</sup>
   - *CentOS* 6, 7 (release 1.5 works for CentOS 7)
   - _Ubuntu_ 16.04
-  - in general _any_ distribution with _glibc < 2.26_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch))
+  - in general _any_ distribution with _glibc < 2.31_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch); _v1.8.2_ requres 2.27)
 
   <sup>**[1]**</sup> last check 2022-01-25, 2022-06-01<br/>
 
