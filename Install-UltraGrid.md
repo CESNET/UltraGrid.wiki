@@ -145,7 +145,7 @@ Current continuous adn stable AppImage is **compatible** (tested - testcard+liba
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested.
 
-Version up to **1.8.2** runs and was tested additionally on:
+Version **1.8.2** runs and was tested additionally on:
 
   - **Alma** Linux 8.7
   - **Ubuntu** 18.04
