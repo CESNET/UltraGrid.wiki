@@ -150,7 +150,7 @@ Version up to **1.8.2** runs and was tested additionally on:
   - **Alma** Linux 8.7
   - **Ubuntu** 18.04
 
-**Doesn't** work with:
+Neither current version runs on:
 
   - Alpine Linux 3.15, 3.16<sup>[1]</sup>
   - *CentOS* 6, 7 (release 1.5 works for CentOS 7)
