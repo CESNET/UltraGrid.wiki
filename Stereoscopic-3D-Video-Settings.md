@@ -7,8 +7,11 @@ UltraGrid supports multiple modes and there are two options to capture (provided
    * [Using single 3D-aware card](#using-single-3d-aware-card)
    * [Using multiple cards](#using-multiple-cards)
       * [Sending](#sending)
+         * [Testcard](#testcard)
+         * [DeckLink](#decklink)
+         * [Other capture cards](#other-capture-cards)
       * [Receiving](#receiving)
-      * [Aggregate](#aggregate)
+         * [Using aggregate to display with multiple cards](#using-aggregate-to-display-with-multiple-cards)
 
 ## Using single 3D-aware card
 
@@ -37,23 +40,30 @@ uv -d decklink:fullhelp # to see full list of packings
 
 ### Sending
 
--   sending stereoscopic 3D, Linsys Quad q/i (no longer supported, older releases only)
-    
-    `uv -t quad:0,1:10 <receiverIP> -m 8500`
+#### Testcard
 
--   sending stereoscopic 3D, DeckLink Quad or 2x Intensity HDMI
-    
-    `uv -t decklink:<card_indices>:<mode>:<pixel_format> -m 8500 <receiverIP> # (all values can be obtained with '-t decklink:help')`
-    
-    eg.
-    
-    `uv -t decklink:0,1:6:UYVY -m 8500 <receiverIP>`
+Testcard can be used in aggregate mode to send the 3D signal, eg.:
 
--   sending stereoscopic 3D, DeckLink HD Extreme 3D
-   
-    `uv -t decklink:0:6:UYVY:3D -m 8500 <receiverIP>`
+`uv -t aggregate -t testcard:size=1920x1080:fps=24 -t testcard:1920x1080:fps24 <recv>
+
+#### DeckLink
+
+DeckLink driver is special because it can handle multiple independent cards (but of same type) in a 3D, examples:
+    
+    uv -t decklink:<card_indices>:<mode>:<pixel_format> -m 8500 <receiverIP> # (all values can be obtained with '-t decklink:help')
+    # eg.:
+    uv -t decklink:0,1:6:UYVY -m 8500 <receiverIP>
+
+#### Other capture cards
+
+If none DeckLink is not available, you can use _aggregate_ pseudocapture as already mentioned in the section for [testcard](#testcard).
+Basically you'll let pick the signal from multiple sources and put it together. It is almost necessary for the sources to have the same signal. Example:
+
+`uv -t aggregate -t aja:device=0 -t aja:device=1`
 
 ### Receiving
+
+Receiving is mostly analogous to sending/capture, possible modes are:
 
 -   side by side video - SDL/GL
     
@@ -77,5 +87,6 @@ uv -d decklink:fullhelp # to see full list of packings
     
     `uv -d gl -M 3D -p 3d-interlaced`
 
-### Aggregate
-If you have multiple (different card), you can consider using a capture and display **aggeregate**.
+#### Using aggregate to display with multiple cards
+
+Same usage as above [for capture](#other-capture-cards).
