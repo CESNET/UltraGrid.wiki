@@ -122,11 +122,11 @@ incompatibilities. **Download** it:
 
 Then, you can directly **run UltraGrid**:
 
-`./UltraGrid-continuous-x86_64.AppImage -v`
+`$ ./UltraGrid-continuous-x86_64.AppImage -v`
 
 You may also need to load a *FUSE* module prior to running the AppImage:
 
-`modprobe fuse # the module may be also added to /etc/modules`
+`$ modprobe fuse # the module may be also added to /etc/modules`
 
 If you see something like this:
 
