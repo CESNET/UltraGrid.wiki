@@ -4,7 +4,7 @@ UltraGrid supports multiple modes and there are two options to capture (provided
 
 ## Table of Contents
 
-   * [Using single card](#using-single-3d-aware-card)
+   * [Using single 3D-aware card](#using-single-3d-aware-card)
    * [Using multiple cards](#using-multiple-cards)
       * [Sending](#sending)
       * [Receiving](#receiving)
