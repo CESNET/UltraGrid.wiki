@@ -19,6 +19,13 @@ uv -t decklink:3D <receiver_address>
 uv -d decklink:3D
 ```
 
+If using UltraGrid versions 1.8.x or older, you may also need to specify the profile 1-device-full-duplex (1-device-half-duplex would work as well but only using the device in one direction; later UG versions will select that profile implicitly):
+
+```
+uv -t decklink:3D:profile=1dfd <receiver_address>
+uv -d decklink:3D:profile=1dfd
+```
+
 If using HDMI output, also packing can be specified:
 
 ```
