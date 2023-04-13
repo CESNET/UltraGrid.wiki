@@ -2,12 +2,21 @@ There are multiple options to capture/display **stereoscopic 3D**. Most straight
 
 UltraGrid supports multiple modes and there are two options to capture (provided that you have separate cables) - using single or multiple cards. Of course those can be combined - eg. captured with DeckLink 4K and displayed with two cards.
 
-## Using single card
-This expects a card that is aware of 3D and has either multiple inputs (SDI) or properly packed stereoscopic HDMI. Currently supported cards are **DeckLinks** only. Usage:
+## Table of Contents
+
+   * [Using single card](#using-single-3d-aware-card)
+   * [Using multiple cards](#using-multiple-cards)
+      * [Sending](#sending)
+      * [Receiving](#receiving)
+      * [Aggregate](#aggregate)
+
+## Using single 3D-aware card
+
+This expects a card that is aware of 3D and has either multiple inputs (SDI) or properly packed stereoscopic HDMI. Currently supported cards are **DeckLink** only, eg. _8K Pro_. Usage:
 
 ```
-uv -t decklink:3D <receiver>
-uv -d decklink:3D <sender>
+uv -t decklink:3D <receiver_address>
+uv -d decklink:3D
 ```
 
 If using HDMI output, also packing can be specified:
