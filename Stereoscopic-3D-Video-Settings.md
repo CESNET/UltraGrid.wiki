@@ -18,18 +18,24 @@ UltraGrid supports multiple modes and there are two options to capture (provided
 This expects a card that is aware of 3D and has either multiple inputs (SDI) or properly packed stereoscopic HDMI. Currently supported cards are **DeckLink** only, eg. _8K Pro_. Usage:
 
 ```
+# 8K Pro
+uv -t decklink:3D:profile=1dfd <receiver_address>
+uv -d decklink:3D:profile=1dfd
+# 4K Extreme
 uv -t decklink:3D <receiver_address>
 uv -d decklink:3D
 ```
 
-If using UltraGrid versions 1.8.x or older, you may also need to specify the profile 1-device-full-duplex (1-device-half-duplex would work as well but only using the device in one direction; later UG versions will select that profile implicitly):
-
+If using UltraGrid **newer** than 1.8.x, you don't need to specify `3D` and neither `profile`<sup>**[1]**</sup>
+   
 ```
-uv -t decklink:3D:profile=1dfd <receiver_address>
-uv -d decklink:3D:profile=1dfd
+uv -t decklink[:profile=1dfd] <receiver_address>
+uv -d decklink
 ```
+<sup>**[1]**</sup> for capture on 8K pro, the 1-subdevice-full-hd profile still needs to be enabled for autocofiguration to work, it can be done in _Desktop Video Setup_: ☰ → \<selected\_card\> → Connetors → "SDI 1 & 2 In, SDI 3 & 4 Out"
 
-If using HDMI output, also packing can be specified:
+
+If using **HDMI** output, also packing can be specified:
 
 ```
 uv -d decklink:3D:HDMI3DPacking=SideBySideHalfLineByLine
@@ -44,7 +50,7 @@ uv -d decklink:fullhelp # to see full list of packings
 
 Testcard can be used in aggregate mode to send the 3D signal, eg.:
 
-`uv -t aggregate -t testcard:size=1920x1080:fps=24 -t testcard:1920x1080:fps24 <recv>
+`uv -t aggregate -t testcard:size=1920x1080:fps=24 -t testcard:1920x1080:fps24 <recv>`
 
 #### DeckLink
 
