@@ -26,13 +26,16 @@ uv -t decklink:3D <receiver_address>
 uv -d decklink:3D
 ```
 
-If using UltraGrid **newer** than 1.8.x, you don't need to specify `3D` and neither `profile`<sup>**[1]**</sup>
+If using UltraGrid **newer** than 1.8.x, you don't need to specify `3D`<sup>**[1]**</sup> and neither `profile`<sup>**[2]**</sup>
    
 ```
 uv -t decklink[:profile=1dfd] <receiver_address>
 uv -d decklink
 ```
-<sup>**[1]**</sup> for capture on 8K pro, the 1-subdevice-full-hd profile still needs to be enabled for autocofiguration to work, it can be done in _Desktop Video Setup_: ☰ → \<selected\_card\> → Connetors → "SDI 1 & 2 In, SDI 3 & 4 Out"
+
+<sup>**[1]**</sup> provided that the signal identifies itself as 3D (see also [here](https://forum.blackmagicdesign.com/viewtopic.php?f=12&t=48486))
+
+<sup>**[2]**</sup> for capture on 8K pro, the 1-subdevice-full-hd profile still needs to be enabled for autocofiguration to work, it can be done in _Desktop Video Setup_: ☰ → \<selected\_card\> → Connetors → "SDI 1 & 2 In, SDI 3 & 4 Out"
 
 
 If using **HDMI** output, also packing can be specified:
