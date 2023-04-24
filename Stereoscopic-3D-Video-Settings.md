@@ -29,7 +29,7 @@ uv -d decklink:3D
 If using UltraGrid **newer** than 1.8.x, you don't need to specify `3D`<sup>**[1]**</sup> and neither `profile`<sup>**[2]**</sup>
    
 ```
-uv -t decklink[:profile=1dfd] <receiver_address>
+uv -t decklink[:full-duplex] <receiver_address>
 uv -d decklink
 ```
 
