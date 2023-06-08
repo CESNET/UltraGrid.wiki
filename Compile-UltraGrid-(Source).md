@@ -158,7 +158,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | resize | opencv | libopencv-dev | opencv-devel | | |
 | RTDXT | gl | libgl1-mesa-dev | | | |
 | [RTSP](#rtsp-client-linux) | libcurl | libcurl4-nss-dev | libcurl-devel | | |
-| [RTSP server](#rtsp-server) | live555 | liblivemedia-dev | | | |
+| [RTSP server](#rtsp-server) | live555 \[ up to commit 35c375 \] | | | old version from 2015 is needed | no
 | SDP/HTTP transport | [EmbeddableWebServer.h](https://github.com/hellerf/EmbeddableWebServer/blob/master/EmbeddableWebServer.h) | | | | | no
 | scale | gl | libgl1-mesa-dev | | | |
 | screen | none (macOS,Win) x11 \| pipewire (Linux) | libx11-dev \| libpipewire-dev | | | |
