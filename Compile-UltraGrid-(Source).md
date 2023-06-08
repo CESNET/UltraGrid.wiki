@@ -145,7 +145,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | DVS | DVS SDK | | | | yes        |
 | DeckLink | _none_ | | |  | |
 | [DELTACAST](#deltacast) | VideoMasterHD SDK | | | | yes        |
-| GL | glew GLUT/GLFW³ gl | libglew-dev freeglut3-dev+libgl1-mesa-dev/libglfw3-dev³                              | mesa-libGL-devel+freeglut-devel/glfw-devel³ glew-devel | | no |
+| GL | glew GLFW gl | libglew-dev libgl1-mesa-dev libglfw3-dev                              | mesa-libGL-devel glfw-devel glew-devel | | no |
 | [GPUJPEG](#gpujpeg) | libgpujpeg | | | | |
 | JACK audio driver | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
 | JACK transport | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
@@ -164,7 +164,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | screen | none (OSX) x11 (Linux) | libx11-dev | | | |
 | SDL | sdl2 \| sdl \>= 1.2.14 | libsdl2-dev \| libsdl1.2-dev | SDL2-devel \| SDL-devel | | |
 | Soxr | soxr | libsoxr-dev | soxr-devel | for audio resampling⁴ | no |
-| SpeexDSP | speexdsp | libspeexdsp-dev | speexdsp-devel | for audio resampling⁴ | no |
+| SpeexDSP | speexdsp | libspeexdsp-dev | speexdsp-devel | for audio resampling³ | no |
 | [SPOUT](#spout) | | | | | |
 | [Syphon](#syphon) | | | | | |
 | swmix | gl | libgl1-mesa-dev | | | |
@@ -178,9 +178,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 **²** For modules marked as a non-free you shall obtain SDK from vendor by
 yourself.
 
-**³** development and major releases since 22th Apr '22 use GLFW instead of GLUT
-
-**⁴** Soxr/SpeexDSP is very **recommended** if using audio (otherwise resampling won't work)
+**³** Soxr/SpeexDSP is very **recommended** if using audio (otherwise resampling won't work)
 
 ## AJA
 
