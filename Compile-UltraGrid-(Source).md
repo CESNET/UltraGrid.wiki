@@ -151,7 +151,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | JACK transport | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
 | JPEG to DXT | CUDA libgpujpeg | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories) | | | |
 | [Libavcodec](#libavcodec) | libavcodec libavutil | libavcodec-dev libavutil-dev | ffmpeg-devel | | |
-| [NDI](Compile-UltraGrid-\(Source\)#ndi "wikilink") | [NDI SDK](https://www.newtek.com/ndi/sdk/) | | | expects libs/headers in common path | yes |
+| [NDI](Compile-UltraGrid-\(Source\)#ndi "wikilink") | [NDI SDK](https://www.newtek.com/ndi/sdk/) headers | | | expects headers in common path | yes |
 | OpenSSL \| wolfSSL | crypto (OpenSSL) \| wolfssl | libssl-dev \| wolfssl-dev | openssl-devel | | |
 | [Portaudio](#portaudio) | portaudio-2.0 | portaudio19-dev | portaudio-devel | | |
 | Qt GUI | Qt5 \| Qt6 | qtbase5-dev \| qt6-base-dev | qt5-qtbase-devel | | |
