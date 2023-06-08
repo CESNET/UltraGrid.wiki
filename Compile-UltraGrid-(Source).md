@@ -154,7 +154,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | [NDI](Compile-UltraGrid-\(Source\)#ndi "wikilink") | [NDI SDK](https://www.newtek.com/ndi/sdk/) | | | expects libs/headers in common path | yes |
 | OpenSSL \| wolfSSL | crypto (OpenSSL) \| wolfssl | libssl-dev \| wolfssl-dev | openssl-devel | | |
 | [Portaudio](#portaudio) | portaudio-2.0 | portaudio19-dev | portaudio-devel | | |
-| Qt GUI | Qt5 | qtbase5-dev | | | |
+| Qt GUI | Qt5 \| Qt6 | qtbase5-dev \| qt6-base-dev | qt5-qtbase-devel | | |
 | resize | opencv | libopencv-dev | opencv-devel | | |
 | RTDXT | gl | libgl1-mesa-dev | | | |
 | [RTSP](#rtsp-client-linux) | libcurl | libcurl4-nss-dev | libcurl-devel | | |
