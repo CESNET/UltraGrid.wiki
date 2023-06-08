@@ -161,8 +161,8 @@ It is recommended that whenever you modify an environment variable, you may add 
 | [RTSP server](#rtsp-server) | live555 | liblivemedia-dev | | | |
 | SDP/HTTP transport | [EmbeddableWebServer.h](https://github.com/hellerf/EmbeddableWebServer/blob/master/EmbeddableWebServer.h) | | | | | no
 | scale | gl | libgl1-mesa-dev | | | |
-| screen | none (OSX) x11 (Linux) | libx11-dev | | | |
-| SDL | sdl2 \| sdl \>= 1.2.14 | libsdl2-dev \| libsdl1.2-dev | SDL2-devel \| SDL-devel | | |
+| screen | none (macOS,Win) x11 \| pipewire (Linux) | libx11-dev \| libpipewire-dev | | | |
+| SDL | sdl2 | libsdl2-dev | SDL2-devel | | |
 | Soxr | soxr | libsoxr-dev | soxr-devel | for audio resampling³ | no |
 | SpeexDSP | speexdsp | libspeexdsp-dev | speexdsp-devel | -"- | no |
 | [SPOUT](#spout) | | | | | |
