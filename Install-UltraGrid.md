@@ -143,7 +143,7 @@ Current continuous adn stable AppImage is **compatible** (tested - testcard+liba
   - **openSUSE** Tumbleweed, Leap 15.4
   - **Ubuntu** 20.04, 22.04
 
-<sup>[1]</sup> tested 2022-04-20
+<sup>[1]</sup> tested 2023-04-20
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested.
 
