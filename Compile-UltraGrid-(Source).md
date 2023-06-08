@@ -163,8 +163,8 @@ It is recommended that whenever you modify an environment variable, you may add 
 | scale | gl | libgl1-mesa-dev | | | |
 | screen | none (OSX) x11 (Linux) | libx11-dev | | | |
 | SDL | sdl2 \| sdl \>= 1.2.14 | libsdl2-dev \| libsdl1.2-dev | SDL2-devel \| SDL-devel | | |
-| Soxr | soxr | libsoxr-dev | soxr-devel | for audio resampling⁴ | no |
-| SpeexDSP | speexdsp | libspeexdsp-dev | speexdsp-devel | for audio resampling³ | no |
+| Soxr | soxr | libsoxr-dev | soxr-devel | for audio resampling³ | no |
+| SpeexDSP | speexdsp | libspeexdsp-dev | speexdsp-devel | -"- | no |
 | [SPOUT](#spout) | | | | | |
 | [Syphon](#syphon) | | | | | |
 | swmix | gl | libgl1-mesa-dev | | | |
