@@ -147,19 +147,17 @@ Current continuous adn stable AppImage is **compatible** (tested - testcard+liba
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested.
 
-Version **1.8.2** runs and was tested additionally on:
-
-  - **Alma** Linux 8.7
-  - **Ubuntu** 18.04
-
 Neither current version runs on:
 
   - Alpine Linux 3.15, 3.16<sup>[1]</sup>
+  - Alma/Rocky Linux 8.7 (release 1.8.2 works on 8.x)
   - *CentOS* 6, 7 (release 1.5 works for CentOS 7)
-  - _Ubuntu_ 16.04
+  - _Ubuntu_ 16.04, 18.04 (release 1.8.2 works on 18.04)
   - in general _any_ distribution with _glibc < 2.31_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch); _v1.8.2_ requres 2.27)
 
   <sup>**[1]**</sup> last check 2022-01-25, 2022-06-01<br/>
+
+If really needed to run on **old Linux**, rarely rebuild [AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) built with **CentOS 7** is available without a guarantee.
 
 #### ARM
 
