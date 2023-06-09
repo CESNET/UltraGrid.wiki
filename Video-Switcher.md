@@ -5,7 +5,7 @@ Basic usage
 
 If you have multiple video sources you want to switch between during transmission, you can use video switcher dummy video driver, syntax is following:
 
-`uv --control-port 5054 -t switcher -t decklink:0 -t decklink:1`
+`uv -t switcher -t decklink:0 -t decklink:1`
 
 **Note:** the order of -t arguments is important, first must be "switcher", consequent capture parameters give the switcher possible inputs that can be switched to. It is usually a good point to have the same video format from all sources, although not required.
 
