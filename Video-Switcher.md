@@ -26,6 +26,31 @@ Capture filters
 
 You may also apply capture filters for individual inputs:
 
-`uv --control-port `<x>` -t switcher --capture-filter blank 0:0:100:100 -t testcard --capture-filter 1000:0:80:100 decklink`
+`uv -t switcher --capture-filter blank:0:0:100:100 -t testcard --capture-filter 1000:0:80:100 decklink`
 
 Here --capture-filter parameter relates directly to nearest succeeding -t parameter.
+
+Audio
+-----
+
+Similarly to _capture filters_ above, you can specify audio connections for individual video captures by
+setting the option prior to respective vidcap. If specified before the _switcher_, it applies to all inputs
+(that doesn't set the connection explicitly).
+
+Examples:
+
+1. `uv -t switcher -s embedded -t testcard -s analog -t decklink -t aja`
+   
+   testcard will use _embedded_ audio connection, decklink _analog_; AJA **none**
+
+2. `uv -s embedded -t switcher -t testcard -s analog -t decklink -t aja`
+
+    sets _embedded for both aja and testcard (decklink is explicitly set to _analog_)
+
+3. `uv -t switcher -t testcard -t decklink -t aja -s portaudio`
+
+    send PortAudio (position of the argument doesn't matter in this case), no switching takes place
+
+4. <del>`uv -t testcard -t decklink -s embedded -t aja -s portaudio`</del>
+
+    doesn't work (more audio devices are not supported, only multiple connections can be given)
