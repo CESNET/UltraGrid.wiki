@@ -45,12 +45,14 @@ Examples:
 
 2. `uv -s embedded -t switcher -t testcard -s analog -t decklink -t aja`
 
-    sets _embedded for both aja and testcard (decklink is explicitly set to _analog_)
+    sets _embedded_ for both aja and testcard (decklink is explicitly set to _analog_)
 
 3. `uv -t switcher -t testcard -t decklink -t aja -s portaudio`
 
     send PortAudio (position of the argument doesn't matter in this case), no switching takes place
 
 4. <del>`uv -t testcard -t decklink -s embedded -t aja -s portaudio`</del>
+   
+    <del>`uv -t testcard -t decklink -s alsa -t aja -s portaudio`</del> 
 
-    doesn't work (more audio devices are not supported, only multiple connections can be given)
+    doesn't work (more audio devices or audio device + audio connection is not supported, only multiple video-attached audio connections can be given)
