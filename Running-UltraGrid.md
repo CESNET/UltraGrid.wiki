@@ -6,7 +6,7 @@ called **uv** (from "***U**ltraGrid* ***v**ideo*").
 
 ## Table of Contents
 - [Invoking](#invoking)
-  * [Other tools](#other-tools)
+  * [Auxiliary tools](#auxiliary-tools)
 - [Basics](#basics)
 - [Sending/receiving](#sendingreceiving)
   * [Sender settings](#sender-settings)
@@ -49,7 +49,7 @@ executable](Install-UltraGrid#AppImage "wikilink"). Then you can run it:
 Last but not least option is to use the [UltraGrid
 GUI](Running-UltraGrid#GUI "wikilink").
 
-### Other tools
+### Auxiliary tools
 
 You may also want to run other executables distributed with UltraGrid, like **reflectors**. This is usually quite
 analogous to running the actual _UltraGrid_ executable, eg.:
