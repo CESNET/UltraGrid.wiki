@@ -9,6 +9,7 @@
 - [JACK transport](#jack-transport)
 - [Echo cancellation](#echo-cancellation)
   * [Echo cancellation through Pulseaudio](#echo-cancellation-through-pulseaudio)
+- [Loopback](#loopback)
 - [Notes](#notes)
   * [ALSA](#alsa)
 
@@ -262,6 +263,20 @@ Once the echo cancellation is enabled you can run UltraGrid as:
 
 and select the appropriate echo cancelled input and output devices for
 recording and playback using `pavucontrol`.
+
+## Loopback
+
+If trying to use a loopback audio, the approach differs depending on operating system:
+
+1. Windows
+
+   This is the easiest setup, because WASAPI allows capturing computer audio directly:
+   `uv -s wasapi:loopback`
+
+2. Linux – you can use ALSA loopback device as described [here](https://trac.ffmpeg.org/wiki/Capture/ALSA#Recordaudiofromanapplication) for FFmpeg
+
+3. macOS - a 3rd party application is required for the task, recommended and tested one is [BlackHole](https://github.com/ExistentialAudio/BlackHole)
+
 
 ## Notes
 
