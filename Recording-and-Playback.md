@@ -1,6 +1,6 @@
 ## Table of Contents
 
-   * [Running](#running)
+   * [Usage](#usage)
    * [Converting exported video](#converting-exported-video)
       * [YUV](#yuv)
       * [H.264/HEVC](#h264hevc)
@@ -12,7 +12,7 @@
    * [Direct playback with V4L2 and ALSA (Linux only)](#direct-playback-with-v4l2-and-alsa-linux-only)
       * [Audio](#audio)
 
-## Running
+## Usage
 
 You can export video sent from UltraGrid by passing '--record' parameter:
 
