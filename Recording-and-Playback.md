@@ -18,13 +18,13 @@ You can export video sent from UltraGrid by passing '--record' parameter:
 
     uv -t deltacast -c libavcodec:codec=H.264 --record
     # Optionally you can specify also output directory:
-    uv -t deltacast -c libavcodec:codec=H.264 --record=lecture-20130424
+    uv -t deltacast -c libavcodec:codec=H.264 --record=lecture-20230424
     # show options:
     uv --record=help
 
 Such video, you can latter send to a remote location:
 
-`uv --playback lecture-20130424 <remote_host>`
+`uv --playback lecture-20230424 <remote_host>`
 
 Please note, that the _video compression_ specification is important also for **record**, because recorded stream is compressed (in contrary to _audio_ record, where _PCM WAVE_ is used). This also preserves storage, because uncompressed video record is usually undesirable.
 
