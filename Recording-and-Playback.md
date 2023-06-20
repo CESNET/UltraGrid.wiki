@@ -1,10 +1,26 @@
+## Table of Contents
+
+   * [Running](#running)
+   * [Converting exported video](#converting-exported-video)
+      * [YUV](#yuv)
+      * [H.264/HEVC](#h264hevc)
+      * [JPEG](#jpeg)
+   * [Converting foreign media for UltraGrid](#converting-foreign-media-for-ultragrid)
+      * [RGB](#rgb)
+      * [MJPEG](#mjpeg)
+      * [Converting audio for UltraGrid](#converting-audio-for-ultragrid)
+   * [Direct playback with V4L2 and ALSA (Linux only)](#direct-playback-with-v4l2-and-alsa-linux-only)
+      * [Audio](#audio)
+
+## Running
+
 You can export video sent from UltraGrid by passing '--record' parameter:
 
 `uv -t deltacast --record`
 
 Optionally you can specify also output directory:
 
-`uv -t deltacast --record lecture-20130424`
+`uv -t deltacast --record=lecture-20130424`
 
 Such video, you can latter send to a remote location:
 
@@ -64,7 +80,7 @@ or (transcoding to H.264, two pass, very high quality)
 
 `mencoder mf://*jpg -audiofile sound.wav -oac copy -ovc x264 -x264encopts pass=2:preset=veryslow:bitrate=20000:tff -o out.avi`
 
-## Converting for UltraGrid
+## Converting foreign media for UltraGrid
 
 ### RGB
 
