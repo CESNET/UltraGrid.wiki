@@ -41,7 +41,7 @@ Current limitations:
 
 Usage:
 
-`uv [-S|--server|-C addr|--client addr]`
+`uv [-S|--server] [-C|--client addr]`
 
 Example:
 
