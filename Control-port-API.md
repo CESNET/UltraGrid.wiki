@@ -37,12 +37,6 @@
 <dd>Allow remote control (by default disabled).</dd>
 </dl>
 
-### UltraGrid
-<dl>
-<dt>--start-paused</dt>
-<dd>Starts UltraGrid sender paused.</dd>
-</dl>
-
 ### Reflector
 
 For reflector usage, please see [[here|Reflector-settings]].
@@ -187,13 +181,6 @@ audio.sender.filter.data[0] 5000
 ### Other - (currently in-)complete reference
 
 #### Sender
-* pauses sending:
-
-    `pause`
-
-* resumes sending:
-
-    `play`
 
 * restart stream SSRC (both audio and video):
 
