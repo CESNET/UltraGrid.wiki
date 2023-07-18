@@ -12,6 +12,7 @@ On this page there is an incomplete list of example device usage.
       - [Capture](#capture)
       - [Display](#display)
   * [DeckLink](#decklink)
+    * [Synchronous A/V output](#synchronous-av-output)
   * [File](#file)
   * [Webcam](#webcam)
     + [Linux](#linux)
@@ -145,6 +146,26 @@ There are plenty of other options that may be used, see:
 
 `uv -t decklink:help`  
 `uv -d decklink:help`
+
+### Synchronous A/V output
+
+If strictly synchronous playback is requested, there exist a
+_synchronized_ mode for DeckLink, that can be toggled for DeckLink
+**display**. As a sender needs to be either DeckLink or testcard -
+the other devices doesn't timestamp the input properly so it is not
+guaranteed to work.
+
+Usage:
+
+`uv -d decklink:synchronized[=p[,b]] -r embedded`
+
+For documentation you can also see `-d decklink:fullhelp`.
+
+It is presumably incompatible with `:drift_fix` option at this time. It
+also may not perform good if the clock is drifting significantly between
+sender and receiver decklinks (although it may be possible to be at
+least partially tweaked by the provided options - increasing **p**
+can help if sender clock is faster, **b** in the opposite case).
 
 ## File
 
