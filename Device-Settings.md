@@ -167,7 +167,7 @@ sender and receiver decklinks (although it may be possible to be at
 least partially tweaked by the provided options - increasing **p**
 can help if sender clock is faster, **b** in the opposite case).
 
-'''Note:''' The synchronized mode adds additional latency - additional 100
+**Note:** The synchronized mode adds additional latency - additional 100
 ms might be approximately the expected value with default settings.
 
 ## File
