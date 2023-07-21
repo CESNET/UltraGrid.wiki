@@ -126,7 +126,7 @@ Similarly to AJA capture, you can override the default setting by adding
 
 Simplest use is:
 
-`uv -t decklink -c <compression> <receiver>
+`uv -t decklink -c <compression> <receiver>`
 
 and
 
