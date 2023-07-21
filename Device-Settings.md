@@ -157,9 +157,9 @@ guaranteed to work.
 
 Usage:
 
-`uv -d decklink:synchronized[=p[,b]] -r embedded`
+`uv -d decklink:synchronized[=opts] -r embedded`
 
-For documentation you can also see `-d decklink:fullhelp`.
+For option documentation you can see `-d decklink:fullhelp`.
 
 It is presumably incompatible with `:drift_fix` option at this time. It
 also may not perform good if the clock is drifting significantly between
