@@ -169,6 +169,9 @@ sender and receiver decklinks (although it may be possible to be at
 least partially tweaked by the provided options - increasing **p**
 can help if sender clock is faster, **b** in the opposite case).
 
+**Important:** As for now, the synchronized mode is not compatible with **any**
+audio compression (PCM must be send).
+
 **Note:** The synchronized mode adds additional latency - additional 100
 ms might be approximately the expected value with default settings.
 
