@@ -156,8 +156,10 @@ the other devices doesn't timestamp the input properly so it is not
 guaranteed to work.
 
 Usage:
-
-`uv -d decklink:synchronized[=opts] -r embedded`
+```
+sender$ uv -t decklink -s embedded --param incompatible receiver
+receiver$ uv -d decklink:synchronized[=opts] -r embedded
+```
 
 For option documentation you can see `-d decklink:fullhelp`.
 
