@@ -17,6 +17,7 @@ UltraGrid supports video encoding and decoding libavcodec HW acceleration with V
             * [HEVC](#hevc)
          * [Decode](#decode)
             * [HEVC](#hevc-1)
+   * [Vulkan](#vulkan)
 
 ## AMD support
 
@@ -76,3 +77,9 @@ Windows _encode_ acceleration with **AMF** works but doesn't support _intra-refr
 - not sure if there are not artifacts
 
 The above color space issues can be tracked [here](https://github.com/intel/cartwheel-ffmpeg/issues/222).
+
+## Vulkan
+
+UltraGrid supports Vulkan decode through ffmpeg. Currently only copy mode is supported (the hw. frames are transferred to cpu managed memory). To use this, UltraGrid needs to be build with a recent enough ffmpeg (release 6.2) and the system needs to have a recent version of the `mesa` package installed (23.1 for H.264 and 23.2 for HEVC).
+
+Currently, when running on Intel GPUs, the environment variable `ANV_VIDEO_DECODE=1` needs to be set to enable Vulkan decode support in the driver. Other brands of GPUs were not yet tested.
