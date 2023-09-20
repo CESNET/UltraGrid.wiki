@@ -1,3 +1,7 @@
+Increasing size of network buffers is useful if sending uncompressed video or generally receiving or sending higher bit rates.
+
+For streams using bandwidth up to tens or hundreds of Mbps, the information below may be ignored.
+
 ## Table of contents
 
    * [Linux](#linux)
@@ -17,6 +21,8 @@ net.core.rmem_max = 72990720   # for uncompressed 8K
 ````
 
 -   After the file is edited, run `sudo sysctl -p` to apply the changes
+
+A little more theory for interested – there exist also **wmem_default** and **rmem_default** keys that set the buffer sizes if application doesn't set any explicitly. But UltraGrid does this by itself, so those doesn't need to be set. On the other hand, it would influence other applications not setting theirs buffer values explicitly.
 
 **Note:** The above values are recommended for _8K_ uncompressed video. For lower resolution video it can be proportionally lower.
 
