@@ -12,19 +12,25 @@ For streams using bandwidth up to tens or hundreds of Mbps, the information belo
 
 You can extend maximal network buffer sizes by doing following steps:
 
-1. Add the following text to file `/etc/sysctl.conf`:
+1. add the following text to file `/etc/sysctl.conf` (create file if not present):
 
     ````
     # Extended network buffers for UltraGrid
-    net.core.wmem_max = 8388608
-    net.core.rmem_max = 72990720   # for uncompressed 8K
+    net.core.wmem_max=8388608
+    net.core.rmem_max=72990720   # suitable for uncompressed 8K
     ````
 
-2. After the file is edited, run `sudo sysctl -p` to apply the changes
+2. after the file is edited, run `sudo sysctl -p` to apply the changes
 
-3. you can check current values by running `sysctl net.core.wmem_max` (and similarly _rmem_max_)
+3. you can check current values by running `sysctl net.core.wmem_max` (and similarly for _rmem_max_)
 
-A little more theory for interested – there exist also **wmem_default** and **rmem_default** keys that set the buffer sizes if application doesn't set any explicitly. But UltraGrid does this by itself, so those doesn't need to be set. On the other hand, it would influence other applications not setting theirs buffer values explicitly.
+You can also set the values _temporarily_ – instead of steps 1. and 2. just execute:
+```
+sudo sysctl -w net.core.wmem_max=8388608
+sudo sysctl -w net.core.rmem_max=72990720
+```
+
+A little more theory for interested – there exist also **wmem_default** and **rmem_default** keys that set the buffer default sizes if application doesn't set any explicitly. Because UltraGrid does this, these values doesn't need to be set. On the other hand, it would influence other applications not setting theirs buffer values explicitly.
 
 **Note:** The above values are recommended for _8K_ uncompressed video. For lower resolution video it can be proportionally lower.
 
