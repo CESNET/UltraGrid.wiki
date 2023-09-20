@@ -12,15 +12,17 @@ For streams using bandwidth up to tens or hundreds of Mbps, the information belo
 
 You can extend maximal network buffer sizes by doing following steps:
 
--   Add the following text to file `/etc/sysctl.conf`:
+1. Add the following text to file `/etc/sysctl.conf`:
 
-````
-# Extended network buffers for UltraGrid
-net.core.wmem_max = 8388608
-net.core.rmem_max = 72990720   # for uncompressed 8K
-````
+    ````
+    # Extended network buffers for UltraGrid
+    net.core.wmem_max = 8388608
+    net.core.rmem_max = 72990720   # for uncompressed 8K
+    ````
 
--   After the file is edited, run `sudo sysctl -p` to apply the changes
+2. After the file is edited, run `sudo sysctl -p` to apply the changes
+
+3. you can check current values by running `sysctl net.core.wmem_max` (and similarly _rmem_max_)
 
 A little more theory for interested – there exist also **wmem_default** and **rmem_default** keys that set the buffer sizes if application doesn't set any explicitly. But UltraGrid does this by itself, so those doesn't need to be set. On the other hand, it would influence other applications not setting theirs buffer values explicitly.
 
