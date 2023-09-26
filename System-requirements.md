@@ -27,8 +27,8 @@ For compilation from source, you will need these pieces of software. In brackets
 -   OpenGL (OpenGL display and UG modules using GLSL)
     -   GLEW library (Linux and Windows)
     -   GLUT (preferably freeglut)
--   DVS SDK/Blackmagic drivers/DELTACAST SDK
--   NVIDIA CUDA Toolkit (JPEG)
+-   AJA/Blackmagic drivers/DELTACAST SDK
+-   NVIDIA CUDA Toolkit (GPUJPEG)
 
 -   devel packages of these need to be installed as well
 
