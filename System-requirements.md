@@ -17,7 +17,7 @@ Recommended Setup:
 ## Software
 ### Linux
 Recommended setup:
-- Debian 9 or Ubuntu 18.04 distribution is recommended
+- latest Debian or Ubuntu LTS distribution is recommended
 - drivers for capture/playback card
 - up-to-date graphic drivers (preferably proprietary ones for an AMD or NVIDIA card)
 
@@ -52,7 +52,7 @@ Recommended packages for clean install of ubuntu
 
 ### macOS
 Following software configuration is recommended:
-- preferebly most recent macOS version, recommended is at least 10.11
+- supported macOS version, (alternative builds require at least 10.11)
 - drivers for capture/display card for AV Foundation (like AJA) or [[other card supported natively by UltraGrid|Tested-cards]] like DeckLink or AJA
 
 For building UltraGrid from sources you will also need the following:
@@ -62,7 +62,7 @@ For building UltraGrid from sources you will also need the following:
 - for more verbose list of prerequisites you can see INSTALL file in source tarball
 
 ### Windows
-- at least Windows 7
+- version 10 or 11
 - drivers for your capture/display card (Blackmagic/DELTACAST etc.)
 
 For Windows build instructions from source code please refer [[here | Compile UltraGrid (Source)]].
