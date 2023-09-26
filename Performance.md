@@ -71,13 +71,16 @@ Here you can see the performance of individual compression modules (encoding). F
 
 | Encoder (setting) | res   | FPS | Content | HW | Ver |
 | ----------------- | ----- | --- | ------- | -- | --- |
-| libx264           | 2160p | 43  | NZ      | i7-4960X |     |
-| libx264           | 2160p | 32  | NZ      | i7-980X |     |
-| libvpx            | 2160p | 28  | NZ      | i7-4960X |     |
-| mjpeg             | 2160p | 65  | NZ      | i7-4960X |     |
+| **cineform**          | 2160p | 65 | NZ2500  | i7-4960X | 1.6 |
+| **gpujpeg** (90)      | 2160p | 157 | NZ2500  | 5960X+9 | 1.3 |
+| **libx264**           | 2160p | 43  | NZ      | i7-4960X |     |
+| **libvpx**            | 2160p | 28  | NZ      | i7-4960X |     |
+| **mjpeg**             | 2160p | 65  | NZ      | i7-4960X |     |
+| | | | | | | 
+| cineform - R10k   | 2160p | 42 | NZ2500  | i7-4960X | 1.6 |
+| cineform - R12L   | 2160p | 25 | NZ2500  | i7-4960X | 1.6 |
 | gpujpeg (90)      | 2160p | 150 | NZ2500  | kypo | 1.3 |
 | gpujpeg (90)      | 2160p | 137 | NZ2500  | hd12 | 1.3 |
-| gpujpeg (90)      | 2160p | 157 | NZ2500  | 5960X+9 | 1.3 |
 | gpujpeg (90)      | 2160p | 201 | NZ2500  | 5960X+B | 1.3 |
 | gpujpeg (90:8)    | 2160p | 207 | NZ2500  | 5960X+B | 1.3 |
 | gpujpeg (90:16)   | 2160p | 200 | NZ2500  | 5960X+B | 1.3 |
@@ -85,9 +88,7 @@ Here you can see the performance of individual compression modules (encoding). F
 | gpujpeg (90)      | 2160p | 92  | NZ2500  | bunny | 1.3 |
 | gpujpeg (90)      | 2160p | 96+96 | NZ2500  | bunnyX2 | 1.3 |
 | gpujpeg (90)      | 2160p | 130 | NZ2500  | hdd1 | 1.3 |
-| cineform          | 2160p | 65 | NZ2500  | i7-4960X | 1.6 |
-| cineform - R10k   | 2160p | 42 | NZ2500  | i7-4960X | 1.6 |
-| cineform - R12L   | 2160p | 25 | NZ2500  | i7-4960X | 1.6 |
+| libx264           | 2160p | 32  | NZ      | i7-980X |     |
 | libx264           | 1080p | 4 | NZ      | VIA Nano | 1.5d |
 | mjpeg             | 1080p | 10 | NZ      | VIA Nano | 1.5d |
 
@@ -101,7 +102,7 @@ Legend:
 * **5960X+B**\
   i7-5960X, DDR4@2166, GeForce GTX Titan Black
 * **5960X+B9**\
-  i7-5960X, DDR4@2166, GeForce GTX Titan Black + NV 960
+  i7-5960X, DDR4@2166, GeForce GTX Titan Black + GTX 960
 * **bunny**\
   2x Xeon E5-2660 v2, DDR3@1.6Ghz, GeForce GTX Titan
 * **bunnyX2**\
