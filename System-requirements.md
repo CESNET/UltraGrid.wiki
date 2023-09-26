@@ -36,7 +36,7 @@ For compilation from source, you will need these pieces of software. In brackets
 
 To meet UltraGrid recommended, well-performing and best supported setup, we recommend following:
 
--   most up-to-date Linux distro without full-featured desktop environment, for instance Ubuntu Server edition.
+-   most up-to-date Linux distro without full-featured desktop environment, for instance Ubuntu
 -   X.org with non-compositing window manager, eg. with Openbox
 -   disabling Pulseaudio (and prevent it from starting, eg. not having it installed at all)
 -   disabling firewall
@@ -46,8 +46,8 @@ Recommended packages for clean install of ubuntu
 
     apt-get install gcc binutils make ntp openvpn nmap iperf nuttcp slurm \
     wireshark tcpdump byobu gkermit xinit xterm openbox build-essential \
-    autoconf automake git libtool freeglut3-dev libgl1-mesa-dev libglew-dev \
-    libasound2-dev libv4l-dev libavcodec-dev liabav-tool libavcodec-extra-53 \
+    autoconf automake cmake git pkgconf freeglut3-dev libgl1-mesa-dev libglew-dev \
+    libasound2-dev libv4l-dev ffmpeg libavcodec-dev libavcodec-dev \
     openssh-server openssh-client mc vim vlc alsa-utils zip rar firefox 
 
 ### macOS
