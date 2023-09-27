@@ -74,6 +74,8 @@ Below you can see the encoding performance of individual compression modules. We
 | **cineform**          | 2160p | 65 | NZ2500  | i7-4960X | 1.6 |
 | **gpujpeg** (90)      | 2160p | 157 | NZ2500  | 5960X+9 | 1.3 |
 | **libx264**           | 2160p | 43  | NZ      | i7-4960X |     |
+| **libx265**           | 2160p | 16  | NZ      | AMD 3970X | 1.8.5 |
+| **libsvt_hevc**       | 2160p | 89  | NZ      | AMD 3970X | 1.8.5 |
 | **libvpx**            | 2160p | 28  | NZ      | i7-4960X |     |
 | **mjpeg**             | 2160p | 65  | NZ      | i7-4960X |     |
 | | | | | | | 
@@ -88,6 +90,7 @@ Below you can see the encoding performance of individual compression modules. We
 | gpujpeg (90)      | 2160p | 92  | NZ2500  | bunny | 1.3 |
 | gpujpeg (90)      | 2160p | 96+96 | NZ2500  | bunnyX2 | 1.3 |
 | gpujpeg (90)      | 2160p | 130 | NZ2500  | hdd1 | 1.3 |
+| libsvt_hevc       | 2160p | 44  | NZ      | i9-9820X | 1.8.5 |
 | libx264           | 2160p | 32  | NZ      | i7-980X |     |
 | libx264           | 1080p | 4 | NZ      | VIA Nano | 1.5d |
 | mjpeg             | 1080p | 10 | NZ      | VIA Nano | 1.5d |
