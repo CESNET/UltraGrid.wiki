@@ -128,13 +128,10 @@ and
 
 `volume down`
 
-You can also use
+Audio can be muted or unmuted on either sender or receiver with:
 
-`mute`
+`[un]mute-{sender|receiver}`
 
-to toggle output audio off and on.
-
-**Note:** These commands work on receiver only.
 
 ### Video Switcher
 
