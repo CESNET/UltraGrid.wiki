@@ -67,7 +67,7 @@ Compression
 
 ### Performance
 
-Here you can see the performance of individual compression modules (encoding). For the measurement purposes, we used machine **hd2** running Ubuntu as receiver and **hd7** as sender. We used Decklink HD Extreme as grabbing cards on both sides. We used a 4k video with increasing framerate to pin down the biggest achievable that still offers fluent video experience.
+Below you can see the encoding performance of individual compression modules. We used a video with increasing framerate to pin down the biggest achievable that still offers fluent video experience.
 
 | Encoder (setting) | res   | FPS | Content | HW | Ver |
 | ----------------- | ----- | --- | ------- | -- | --- |
