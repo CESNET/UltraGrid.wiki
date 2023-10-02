@@ -13,11 +13,14 @@ UltraGrid supports video encoding and decoding libavcodec HW acceleration with V
 
 ## AMD support
 
-| GPU | OS | API | result |
-| - | - | - | - |
-| RX 580 | Ubuntu 18.04 | VA-API | +/- works¹² |
-| RX 580 | Ubuntu 18.04 | VDPAU | works³ |
-| RX 580 | Windows 10 | AMF⁴ | works |
+If not stated otherwise, encode/decode with H.264 and HEVC was tested in the setups below.
+
+| GPU | OS | API | UG version | result |
+| - | - | - | - | - |
+| RX 580 | Ubuntu 18.04 | VA-API | | +/- works¹² |
+| RX 580 | Ubuntu 18.04 | VDPAU | | decode works³ |
+| RX 580 | Windows 10 | AMF⁴ | | encode works |
+| RX 7600 | Arch 2023-10-02 | VA-API | 1.8.5 | enc. works⁵ |
 
 ¹ encoded stream _H.264_ was not decodable until amdgpu-pro-19.20-812932-ubuntu-18.04 and kernel 5.0.0-17-generic installed, _HEVC_ broken
 
@@ -26,6 +29,8 @@ UltraGrid supports video encoding and decoding libavcodec HW acceleration with V
 ³ works in copy mode only
 
 ⁴ encode doesn't support _intra-refresh_ (setting [intra_refresh_mb](https://github.com/FFmpeg/FFmpeg/blob/9e531370b3da27aa72703b9bb40cdd697e88607e/libavcodec/amfenc_h264.c#L122) doesn't seem to help; use quality constrain parameter - `:qp_i=36`, which hand solves bitrate variance but causes artifacts on the _I-frames_)
+
+⁵ decoding acceleration is broken
 
 
 ## QuickSync
