@@ -3,14 +3,6 @@ UltraGrid supports video encoding and decoding libavcodec HW acceleration with V
 ## Table of Contents
 
    * [AMD support](#amd-support)
-      * [Linux](#linux)
-         * [VA-API](#va-api)
-            * [Encoding](#encoding)
-            * [Decoding](#decoding)
-         * [VDPAU](#vdpau)
-      * [Windows](#windows)
-         * [AMF](#amf)
-            * [Tweaks](#tweaks)
    * [QuickSync](#quicksync)
       * [Intel XE-Lp Alder Lake-P Graphics (Gen 12)](#intel-xe-lp-alder-lake-p-graphics-gen-12)
          * [Encode](#encode)
