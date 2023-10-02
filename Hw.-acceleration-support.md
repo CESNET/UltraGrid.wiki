@@ -20,7 +20,7 @@ If not stated otherwise, encode/decode with H.264 and HEVC was tested in the set
 | RX 580 | Ubuntu 18.04 | VA-API | | +/- works¹² |
 | RX 580 | Ubuntu 18.04 | VDPAU | | decode works³ |
 | RX 580 | Windows 10 | AMF⁴ | | encode works |
-| RX 7600 | Arch 2023-10-02 | VA-API | 1.8.5 | enc. works⁵ |
+| RX 7600 | Arch 2023-10-02 | VA-API | 1.8.5 | encode works⁵ |
 
 ¹ encoded stream _H.264_ was not decodable until amdgpu-pro-19.20-812932-ubuntu-18.04 and kernel 5.0.0-17-generic installed, _HEVC_ broken
 
