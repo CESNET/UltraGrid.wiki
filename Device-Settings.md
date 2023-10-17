@@ -151,26 +151,24 @@ There are plenty of other options that may be used, see:
 
 If strictly synchronous playback is requested, there exist a
 _synchronized_ mode for DeckLink, that can be toggled for DeckLink
-**display**. As a sender needs to be either DeckLink or testcard -
+**display**. As a sender needs to be either DeckLink, file or testcard -
 the other devices doesn't timestamp the input properly so it is not
-guaranteed to work.
+guaranteed to work. Also audio filters are not recommended because it
+remove timestamp (write us if you need any!)
 
 Usage:
 ```
-sender$ uv -t decklink -s embedded --param incompatible receiver
-receiver$ uv -d decklink:synchronized[=opts] -r embedded
+sender$ uv -t decklink -s embedded <receiver>
+receiver$ uv -d decklink:sync -r embedded
 ```
 
 For option documentation you can see `-d decklink:fullhelp`.
 
 It is presumably incompatible with `:drift_fix` option at this time. It
 also may not perform good if the clock is drifting significantly between
-sender and receiver decklinks (although it may be possible to be at
+sender and receiver DeckLinks (although it may be possible to be at
 least partially tweaked by the provided options - increasing **p**
 can help if sender clock is faster, **b** in the opposite case).
-
-**Important:** As for now, the synchronized mode is not compatible with **any**
-audio compression (PCM must be send).
 
 **Note:** The synchronized mode adds additional latency - additional 100
 ms might be approximately the expected value with default settings.
