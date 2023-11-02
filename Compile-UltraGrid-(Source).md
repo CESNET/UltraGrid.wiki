@@ -885,15 +885,25 @@ path or application bundle (macOS). Custom location can be provided with
 See [QT deployment](https://doc.qt.io/qt-5.11/osx-deployment.html)
 
 You have 2 options from the perspective of distribution the bundle -
-static and dynamic linking. Static linking works, dynamic was not yet
-tested.
+static and dynamic linking. **Recommended** way is the one in the
+**second** paragraph (using _aqt_ tool) of "Dynamic linking".
 
 #### Dynamic Linking
 
-You may be able to use Qt from Homebrew or MacPorts. Provided that there is
+You may be able to use Qt from **Homebrew** or **MacPorts**. Provided that there is
 a program **macdeployqt** (distributed with QT) and **dylibbundler** present,
 UltraGrid should handle the deployment automatically if make called is called
-with a _gui-bundle_ target.
+with a _gui_bundle_ target.
+
+**However, please note** that the **Homebrew** _macdeployqt_ is
+sometimes broken and does not produce correct bundle, currently
+(2023-11-02) on ARM64; also some manual intervention for x64 in Makefile [is
+needed](https://github.com/CESNET/UltraGrid/commit/46522e312f3fecbef3d32ea7d4ba985074755b7d).
+In case of problems, it is recommended to install Qt with [aqt
+tool](https://aqtinstall.readthedocs.io/en/latest/getting_started.html#installing-qt)
+(or to use
+[install-qt-action](https://github.com/jurplel/install-qt-action) in CI).
+
 
 #### Static Linking
 
