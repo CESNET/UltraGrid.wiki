@@ -36,7 +36,10 @@ Transcoding occurs when **-c** parameter (compression) is specified in host opti
 
 Sample usage is:
 
-    hd-rum-ranscode 8M 5004 -c libavcodec:codec=H.264 receiver1 receiver2 -m 9000 -c GPUJPEG receiver3 # video
+    hd-rum-ranscode 8M 5004 \
+      -c libavcodec:codec=H.264 receiver1 \
+                                receiver2 \
+             -m 9000 -c GPUJPEG receiver3                     # video
     hd-rum-transcode 8M 5006 receiver1 receiver2 receiver3    # audio
 
 In this setup, first two arguments are mandatory with following meaning:
