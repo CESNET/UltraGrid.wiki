@@ -64,12 +64,13 @@ There are more possibilities to control properties of LDGM:
    
 - You can use also following syntax:
    
-   `uv ...`**`-f LDGM:<p>`**
+   `uv ...`**`-f LDGM:<p>%`**
    
-   In that case UltraGrid tries to cover losses up to *\<p\>* percent.
+   In that case UltraGrid tries to cover losses up to *\<p\>* percent **per frame**.
    Please note that this doesn’t guarantee you that it will cover that
-   percent loss - there are specified few good presets for FullHD formats
-   (uncompressed or JPEG) that will be chosen from. If the stream is eg.
+   percent loss – when there are _burst losses_, you can get significantly higher loss
+   than reported by UG on 5s time frame. There are specified few good presets for FullHD formats
+   (either uncompressed or JPEG) that will be chosen from. If the stream is eg.
    H.264 it won’t give good results (and for H.264/H.265 is better to use a
    Reed-Solomon scheme).
    
@@ -123,3 +124,5 @@ Therefore, following command causes the use of 200 symbols plus 50
 redundant symbols per frame (25% redundancy):
 
 `uv -f`**`rs:200:250`**`-t <capture> -c libavcodec:codec=H.264`
+
+**Note:** as for _LDGM_, the redundancy is given on a **per frame** basis, it means that if you encounter _burst loss_ (more packets lost in a single frame than the redundancy), it won't be possible to reconstruct. So that UG reported packet loss should be taken only informatively, because it reports average values per 5 second interval.
