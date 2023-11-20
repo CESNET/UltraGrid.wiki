@@ -103,8 +103,8 @@ without needing a superuser permissions. Available versions for
 
   - **continuous** -
     [UltraGrid-continuous-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage)
-  - version **1.8.6** -
-    [UltraGrid-1.8.6-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.8.6/UltraGrid-1.8.6-x86_64.AppImage)
+  - version **1.8.7** -
+    [UltraGrid-1.8.7-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.8.7/UltraGrid-1.8.7-x86_64.AppImage)
   - version **1.8** -
     [UltraGrid-1.8-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.8/UltraGrid-1.8-x86_64.AppImage)
   - version **1.7** -
@@ -182,8 +182,8 @@ There exists an [AUR repository for UltraGrid](https://aur.archlinux.org/package
 
   - **continuous build** -
     <https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-win64.zip>
-  - version **1.8.6** -
-    <https://github.com/CESNET/UltraGrid/releases/download/v1.8.6/UltraGrid-1.8.6-win64.zip>
+  - version **1.8.7** -
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.8.7/UltraGrid-1.8.7-win64.zip>
   - version **1.8** -
     <https://github.com/CESNET/UltraGrid/releases/download/v1.8/UltraGrid-1.8-win64.zip>
   - version **1.7** -
@@ -212,7 +212,7 @@ for more details and tutorial.
     [UltraGrid-nightly-alt.dmg](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-nightly-alt.dmg)
     - also current build, intended systems with older macOS versions
     (**10.12+**)
-  - version **1.8.6** (20th Oct 2023) <https://github.com/CESNET/UltraGrid/releases/download/v1.8.6/UltraGrid-1.8.6.dmg>
+  - version **1.8.7** (20th Nov 2023) <https://github.com/CESNET/UltraGrid/releases/download/v1.8.7/UltraGrid-1.8.7.dmg>
   - version **1.8** (9th Dec 2022) <https://github.com/CESNET/UltraGrid/releases/download/v1.8/UltraGrid-1.8.dmg>
   - version **1.7** (9th Nov 2021)
     <https://github.com/CESNET/UltraGrid/releases/download/v1.7/UltraGrid-1.7.dmg>
@@ -229,9 +229,9 @@ for more details and tutorial.
 
 ## Latest stable release
 
-  - version **1.8.6** (released 20th Oct 2023)
-    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.8.6.tar.gz),
-    [zip](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.8.6.zip))
+  - version **1.8.7** (released 20th Nov 2023)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.8.7.tar.gz),
+    [zip](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.8.7.zip))
 
 ## Older versions
 
