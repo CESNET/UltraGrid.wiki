@@ -116,7 +116,8 @@ parameters of RS directly with following syntax:
 
   - `k` is the count of source symbols
   - `n` is count of generated symbols (source + parity, must be >`k`)
-  - k/n gives code ratio of the scheme
+  - k/n gives code-rate of the scheme (the higher ratio between `n` and `k` is,
+    the more redundancy is used)
 
 `k` around 200 is recommended because neither k nor n should exceed 255.
 
