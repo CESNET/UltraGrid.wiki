@@ -114,7 +114,7 @@ Parameters:
 - **quality** - decimal number *0-1*, higher is better (default 0.7)
 - **mem_limit** - memory limit that encoder can occupy (default 1 GB), recommended as much as possible (without affecting other application)
 - **tile_limit** - number of concurrently compressed images - higher number increases parallelism but also can decrease latency (default 1)
-- **pool_limit** - superset of the above - includes all stages (default 4), similar rules apply)
+- **pool_limit** - maximal number of frames enqueued at a time, similar the above but not passed to the _cmpto_j2k_ but guarded by UG (default 4; similar rules as for _tile_limit_ apply)
 - **cuda-device** - CUDA device(s) to use
 
 ### J2K decode
