@@ -2,13 +2,11 @@
 recognized automatically with receiver. All schemes can be used for
 video while first one (multiplied stream) is eligible also for audio.
 
-For _high-bitrate_ **video** (**uncompressed**, **JPEG**, **DXT**) it is usually a good
-idea to use **LDGM**. For lower bitrate video (**H.264/HEVC**) it is advisable
-to use **Reed-Solomon**. In other words, in the range _50-100_ Mbps, both options
-can be considered, for less Reed-Solomon while for more LDGM would be suitable.
+For **video** prefer _Reed-Solomon_ unless you have high-bitrate stream
+for which is _Reed-Solomon_ too slow. Then use LDGM, which is faster.
 
 For **audio**, interleaved multiplied stream is recommended (although Reed-Solomon is also
-possible).
+available).
 
 # Table of Contents
 
@@ -34,12 +32,10 @@ where:
 
 Following rules are _recommended_ for _FEC_ selection:
 
-1.  for **audio**, if FEC is needed, use always interleaved multiplied
+1.  for **audio**, if FEC is needed, use prefer interleaved multiplied
     stream (R-S is supported as well)
-2.  for **high bandwidth video** (JPEG, uncompressed) use **LDGM**. In case of
-    higher bitrates (uncompressed) use GPU for both encoding and
-    decoding.
-3.  for **lower-bitrate** video (HEVC/H.264) use a **Reed-Solomon** scheme
+2.  for **video** up to the order of 1 Gbps use **Reed-Solomon**
+3.  if **Reed-Solomon** is not fast enough, use **LDGM**
 
 # Interleaved multiplied stream
 
@@ -50,10 +46,14 @@ Turned on by
 `uv ...`**`-f A:mult:3`**
 
 where **3** is multiplying factor, so audio stream goes three-times.
+
+
 # Reed–Solomon
 
-For streams with lower bitrate (eg. H.264) it is more useful to use
-Reed-Solomon error correction codes. Usage:
+For streams with bitrate up to hundreds of Mbps it is best to use **Reed-Solomon**, which is
+an optimal erasure code (eg. with 25% redundancy is able to recover from 20% loss per frame).
+
+Usage:
 
 `uv`**`-f rs`**`-t <capture> -c libavcodec:codec=H.264`
 
@@ -79,6 +79,16 @@ redundant symbols per frame (25% redundancy):
 
 # LDGM
 
+**LDGM** stands for low-density generator matrix.
+
+**Unless** _Reed-Solomon_ is not usable, **LDGM** is less preferred from these reasons:
+
+1. it is not an optimal erasure code - even if more data than amount of primary frame data is received, it is not guaranteed that the frame will get recovered; this holds especially for low bit-rates
+
+2. as it also follows from previous point, it is **unsuitable** to low-bitrate streams
+
+3. the setting is more complex – in contrary to R-S, not only the ratio between **k** and **m** here matters
+
 There are more possibilities to control properties of LDGM:
 
 - If you are aware of LDGM scheme, you can set its properties
@@ -86,7 +96,7 @@ There are more possibilities to control properties of LDGM:
    
    `uv ...`**`-f LDGM:<k>:<m>:<c>`**
    
-   Where `<k>` is matrix width, `<m>` matrix height and `<c>` number of
+   Where `<k>` is _parity_ matrix width, `<m>` matrix height and `<c>` number of
    ones per column.
    
    Basically, *k* specifies matrix width, *m* number of redundant lines
@@ -105,7 +115,7 @@ There are more possibilities to control properties of LDGM:
    percent loss – when there are _burst losses_, you can get significantly higher loss
    than reported by UG on 5s time frame.
 
-   There are **only a few presets** for uncompressed or JPEG FullHD formats
+   There are _only a few presets_ for **uncompressed** or **JPEG** FullHD formats
    that will be chosen from. If the stream is eg.
    H.264 it won’t give good results (and for H.264/H.265 is better to use a
    Reed-Solomon scheme).
