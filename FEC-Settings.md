@@ -71,8 +71,10 @@ There are more possibilities to control properties of LDGM:
    In that case UltraGrid tries to cover losses up to *\<p\>* percent **per frame**.
    Please note that this doesn’t guarantee you that it will cover that
    percent loss – when there are _burst losses_, you can get significantly higher loss
-   than reported by UG on 5s time frame. There are specified few good presets for FullHD formats
-   (either uncompressed or JPEG) that will be chosen from. If the stream is eg.
+   than reported by UG on 5s time frame.
+
+   There are **only a few presets** for uncompressed or JPEG FullHD formats
+   that will be chosen from. If the stream is eg.
    H.264 it won’t give good results (and for H.264/H.265 is better to use a
    Reed-Solomon scheme).
    
