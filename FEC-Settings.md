@@ -58,7 +58,9 @@ There are more possibilities to control properties of LDGM:
    ones per column.
    
    Basically, *k* specifies matrix width, *m* number of redundant lines
-   (thus k/m specifies redundancy). *c* shall be some small value, usually
+   (_m/k_ specifies redundancy; eg. for default k=256, m=192 it is 75% redundancy
+   (code rate 1/175%=~57%)).
+   *c* shall be some small value, usually
    something about 5 will be ok, while a good value for *k* is in order of
    hundreds or few thousands (lets say up to 2000).
    
@@ -118,6 +120,7 @@ parameters of RS directly with following syntax:
   - `n` is count of generated symbols (source + parity, must be >`k`)
   - k/n gives code-rate of the scheme (the higher ratio between `n` and `k` is,
     the more redundancy is used)
+  - in other words, (n-k)/k gives added redundancy
 
 `k` around 200 is recommended because neither k nor n should exceed 255.
 
