@@ -12,7 +12,7 @@ available).
 
 - [General](#general)
 - [Interleaved multiplied stream](#interleaved-multiplied-stream)
-- [Reed–Solomon](#reed%E2%80%93solomon)
+- [Reed–Solomon](#reedsolomon)
 - [LDGM](#ldgm)
   * [Selecting encoding device](#selecting-encoding-device)
 
