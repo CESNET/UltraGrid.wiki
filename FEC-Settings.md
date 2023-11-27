@@ -2,18 +2,22 @@
 recognized automatically with receiver. All schemes can be used for
 video while first one (multiplied stream) is eligible also for audio.
 
-For _high-bitrate video_ (**uncompressed**, **JPEG**, **DXT**) it is usually a good
+For _high-bitrate_ **video** (**uncompressed**, **JPEG**, **DXT**) it is usually a good
 idea to use **LDGM**. For lower bitrate video (**H.264/HEVC**) it is advisable
 to use **Reed-Solomon**. In other words, in the range _50-100_ Mbps, both options
 can be considered, for less Reed-Solomon while for more LDGM would be suitable.
+
+For **audio**, interleaved multiplied stream is recommended (although Reed-Solomon is also
+possible).
 
 # Table of Contents
 
 - [General](#general)
 - [Interleaved multiplied stream](#interleaved-multiplied-stream)
+- [Reed–Solomon](#reed%E2%80%93solomon)
 - [LDGM](#ldgm)
   * [Selecting encoding device](#selecting-encoding-device)
-- [Reed–Solomon](#reed%E2%80%93solomon)
+
 
 # General
 
@@ -31,7 +35,7 @@ where:
 Following rules are _recommended_ for _FEC_ selection:
 
 1.  for **audio**, if FEC is needed, use always interleaved multiplied
-    stream (others are not supported)
+    stream (R-S is supported as well)
 2.  for **high bandwidth video** (JPEG, uncompressed) use **LDGM**. In case of
     higher bitrates (uncompressed) use GPU for both encoding and
     decoding.
@@ -39,11 +43,39 @@ Following rules are _recommended_ for _FEC_ selection:
 
 # Interleaved multiplied stream
 
+Usually suitable for audio only.
+
 Turned on by
 
 `uv ...`**`-f A:mult:3`**
 
 where **3** is multiplying factor, so audio stream goes three-times.
+# Reed–Solomon
+
+For streams with lower bitrate (eg. H.264) it is more useful to use
+Reed-Solomon error correction codes. Usage:
+
+`uv`**`-f rs`**`-t <capture> -c libavcodec:codec=H.264`
+
+uses Reed-Solomon with default parameters, you can also specify
+parameters of RS directly with following syntax:
+
+`uv -f`**`rs:k:n`**
+
+  - `k` is the count of source symbols
+  - `n` is count of generated symbols (source + parity, must be >`k`)
+  - k/n gives code-rate of the scheme (the higher ratio between `n` and `k` is,
+    the more redundancy is used)
+  - in other words, (n-k)/k gives added redundancy
+
+`k` around 200 is recommended because neither k nor n should exceed 255.
+
+Therefore, following command causes the use of 200 symbols plus 50
+redundant symbols per frame (25% redundancy):
+
+`uv -f`**`rs:200:250`**`-t <capture> -c libavcodec:codec=H.264`
+
+**Note:** as for _LDGM_, the redundancy is given on a **per frame** basis, it means that if you encounter _burst loss_ (more packets lost in a single frame than the redundancy), it won't be possible to reconstruct. So that UG reported packet loss should be taken only informatively, because it reports average values per 5 second interval.
 
 # LDGM
 
@@ -105,30 +137,3 @@ on CPU (default), you can use option:
 
 **Note:** The parameter can be independently used for both sender and
 receiver.
-
-# Reed–Solomon
-
-For streams with lower bitrate (eg. H.264) it is more useful to use
-Reed-Solomon error correction codes. Usage:
-
-`uv`**`-f rs`**`-t <capture> -c libavcodec:codec=H.264`
-
-uses Reed-Solomon with default parameters, you can also specify
-parameters of RS directly with following syntax:
-
-`uv -f`**`rs:k:n`**
-
-  - `k` is the count of source symbols
-  - `n` is count of generated symbols (source + parity, must be >`k`)
-  - k/n gives code-rate of the scheme (the higher ratio between `n` and `k` is,
-    the more redundancy is used)
-  - in other words, (n-k)/k gives added redundancy
-
-`k` around 200 is recommended because neither k nor n should exceed 255.
-
-Therefore, following command causes the use of 200 symbols plus 50
-redundant symbols per frame (25% redundancy):
-
-`uv -f`**`rs:200:250`**`-t <capture> -c libavcodec:codec=H.264`
-
-**Note:** as for _LDGM_, the redundancy is given on a **per frame** basis, it means that if you encounter _burst loss_ (more packets lost in a single frame than the redundancy), it won't be possible to reconstruct. So that UG reported packet loss should be taken only informatively, because it reports average values per 5 second interval.
