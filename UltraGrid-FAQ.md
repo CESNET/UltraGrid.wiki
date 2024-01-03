@@ -56,7 +56,7 @@ Server
 
 Client
 
-`./iperf-2.0.4/src/iperf -u -c `<serverIP>` -l 8500 -i 1 -w 16M -b 2G -d`
+`./iperf-2.0.4/src/iperf -u -c <serverIP> -l 8500 -i 1 -w 16M -b 2G -d`
 
 -   -u - means UDP
 -   -s - server mode
@@ -108,30 +108,38 @@ Over 1GE links you usually cannot use uncompressed HD video. Instead, you have t
 
 First, we need to check if the video keeps comming. You can use slurm tool to monitor incomming/outgoing traffic:
 
-`slurm -i eth`<n>
+`slurm -i eth<n>`
 
 You can also check if the dataflow matches with expected - you should see some 125MB/s (slurm uses bytes, not bits) for uncompressed 1080p@30fps 8-bit video on both sender and receiver.
 
 There is also possibility to test video via local loop to check if there are you can see the video on sender. If so, there is probably a network problem or problem with receiver. You can run it like this:
 
-`./bin/uv -t decklink:`<mode>` -d gl -m 9000 localhost`
+`./bin/uv -t decklink:<mode> -d gl -m 9000 localhost`
 
 ### I am experiencing problems with image quality or it seems to I do not receive video at all (although data comes)
 
--   -   are large enough receiving buffers available to hold at least a frame? (sysctl net.inet.udp.recvspace (Mac)/net.core.rmem_max(Linux))
-    -   are jumbos set on the interface
-        `ifconfig eth<n> | fgrep MTU`
-    -   Ultragrid uses Jumbo frames (-m 8500) option
-    -   is processor affinity set for each UltraGrid thread
+#### Performance
 
-        `taskset -pc <proc_n> <pid_n>` (Linux)
-    -   are capture card and network interface card in appropriate PCIe (or PCI-X) slots?
-    -   are PCIe lanes assigned appropriately (macOS)?
-    -   you can also check output of top command, if UG doesn't use whole processor (except of compression)
+-   is processor affinity set for each UltraGrid thread
 
--   **Network setup**
-    -   are jumbos enabled along the whole path?
-        Works for both Linux and macOS: `ping -M do -s 8500 target_ip`
+    `taskset -pc <proc_n> <pid_n>` (Linux)
+-   you can also check output of `top` command, if UG doesn't use whole processor (except of compression)
+
+#### Network
+
+The following is important mostly for uncompressed or any other high-bitrate transfers. Not much relevant for low-bitrate transfers.
+
+-   are large enough receiving buffers available to hold at least a frame? (sysctl net.inet.udp.recvspace (Mac)/net.core.rmem_max(Linux))
+-   are jumbos set on the interface
+
+    `ifconfig eth<n> | fgrep MTU`
+-   Ultragrid uses Jumbo frames (-m 8500) option
+-   are jumbos enabled along the whole path?
+    Works for both Linux and macOS:
+
+    `ping -M do -s 8500 target_ip`
+-   are capture card and network interface card in appropriate PCIe slots?
+-   are PCIe lanes assigned appropriately (macOS)?
 
 ### Windows - bind returns WSAEACCES error
 
