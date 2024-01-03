@@ -45,7 +45,7 @@ Examples:
 
 2. `uv -s embedded -t switcher -t testcard -s analog -t decklink -t aja`
 
-    sets _embedded_ for both aja and testcard (_embedded_ specified before the switcher), decklink is explicitly set to _analog_
+    sets _embedded_ for both aja and testcard (_embedded_ specified **before** "switcher"), decklink is **explicitly** set to _analog_
 
 3. `uv -t switcher -t testcard -t decklink -t aja -s portaudio`
 
