@@ -9,13 +9,13 @@ Simple way of getting rid of interlacing artifacts is to use a spatial deinterla
 
 It can be toggled for both OpenGL and SDL displays by pressing 'd' key when playing video or as a command-line parameter:
 
-`uv -d`**`sdl:d`**
+`uv -d sdl:d`
 
-`uv -d`**`gl:d`**
+`uv -d gl:d`
 
 With all display, you can use postprocess filter deinterlace:
 
-`uv -p`**`deinterlace`**`-d <display>`
+`uv -p deinterlace -d <display>`
 
 The only difference is that with the postprocess filter you cannot toggle deinterlacing on runtime.
 
@@ -53,6 +53,6 @@ Compared to the above, _double\_framerate_ filter doubles the framerate by letti
 
 Usage:
 
-`uv -d sdl -p`**`double_framerate`**
+`uv -d sdl -p double_framerate`
 
-This deinterlacer doesn't remove saw-like pattern so you may also want to use it together with blend (`-d gl:d` or -d `sdl:d`) to mitigate interlacing artifacts or as an option to postprocessor **`-p double_framerate:d`**.
+This deinterlacer doesn't remove saw-like pattern so you may also want to use it together with blend (`-d gl:d` or -d `sdl:d`) to mitigate interlacing artifacts or as an option to postprocessor `-p double_framerate:d`.
