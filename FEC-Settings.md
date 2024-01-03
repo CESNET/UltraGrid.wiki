@@ -21,12 +21,12 @@ available).
 
 General syntax of FEC is following:
 
-`uv`**`-f [A:|V:]<fec>`**
+`uv -f [A:|V:]<fec>`
 
 where:
 
   - optional **A** or **V** letter specifies whether FEC applies to
-    audio or video. *If no prefix given, assumed video (same as V).*
+    audio or video. *If no prefix given, **video is assumed** (same as V).*
   - **\<fec\>** - one of FEC schemes introduced below. For audio only
     suitable scheme is **mult** (interleaved multipiled stream).
 
@@ -43,7 +43,7 @@ Usually suitable for audio only.
 
 Turned on by
 
-`uv ...`**`-f A:mult:3`**
+`uv ... -f A:mult:3`
 
 where **3** is multiplying factor, so audio stream goes three-times.
 
@@ -55,12 +55,12 @@ an optimal erasure code (eg. with 25% redundancy is able to recover from 20% los
 
 Usage:
 
-`uv`**`-f rs`**`-t <capture> -c libavcodec:codec=H.264`
+`uv -f rs -t <capture> -c libavcodec:codec=H.264`
 
 uses Reed-Solomon with default parameters, you can also specify
 parameters of RS directly with following syntax:
 
-`uv -f`**`rs:k:n`**
+`uv -f rs:k:n`
 
   - `k` is the count of source symbols
   - `n` is count of generated symbols (source + parity, must be >`k`)
@@ -73,7 +73,7 @@ parameters of RS directly with following syntax:
 Therefore, following command causes the use of 200 symbols plus 50
 redundant symbols per frame (25% redundancy):
 
-`uv -f`**`rs:200:250`**`-t <capture> -c libavcodec:codec=H.264`
+`uv -f rs:200:250 -t <capture> -c libavcodec:codec=H.264`
 
 **Note:** as for _LDGM_, the redundancy is given on a **per frame** basis, it means that if you encounter _burst loss_ (more packets lost in a single frame than the redundancy), it won't be possible to reconstruct. So that UG reported packet loss should be taken only informatively, because it reports average values per 5 second interval.
 
@@ -94,7 +94,7 @@ There are more possibilities to control properties of LDGM:
 - If you are aware of LDGM scheme, you can set its properties
     directly. The syntax is:
    
-   `uv ...`**`-f LDGM:<k>:<m>:<c>`**
+   `uv ... -f LDGM:<k>:<m>:<c>`
    
    Where `<k>` is _parity_ matrix width, `<m>` matrix height and `<c>` number of
    ones per column.
@@ -108,7 +108,7 @@ There are more possibilities to control properties of LDGM:
    
 - You can use also following syntax:
    
-   `uv ...`**`-f LDGM:<p>%`**
+   `uv ... -f LDGM:<p>%`
    
    In that case UltraGrid tries to cover losses up to *\<p\>* percent **per frame**.
    Please note that this doesn’t guarantee you that it will cover that
@@ -122,7 +122,7 @@ There are more possibilities to control properties of LDGM:
    
 - Last possibility is not to specify anything:
    
-   `uv ...`**`-f LDGM`**
+   `uv ... -f LDGM`
    
    In that case, static predefined values are used. Note that this way is
    useful only in some cases. It has 1/3 redundancy.
@@ -134,16 +134,16 @@ sufficient for lower bitstream (up to uncompressed HD). However, its
 performance falls behind with higher bitrates. In that case, CUDA
 implementation of LDGM should be used:
 
-`uv -f LDGM`**`--param ldgm-device=GPU`**` -t <capture> <receiver>  # sets encoding of LDGM on GPU`
+`uv -f LDGM --param ldgm-device=GPU  -t <capture> <receiver>  # sets encoding of LDGM on GPU`
 
 In a similar way you can set decoding of LDGM on GPU
 
-`uv -d gl`**`--param ldgm-device=GPU`**<sender>
+`uv -d gl --param ldgm-device=GPU <sender>`
 
 If you want to set explicitly that encoding/decoding should be performed
 on CPU (default), you can use option:
 
-`uv --param`**`ldgm-device=CPU`**
+`uv --param ldgm-device=CPU`
 
 **Note:** The parameter can be independently used for both sender and
 receiver.
