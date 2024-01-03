@@ -63,17 +63,17 @@ The resulting command can be
 
 ### Sending
 
-If you have compiled **JPEG** support, you can use _JPEG compression_, eg:
+If **GPUJPEG** support is compiled in and NVIDIA card is present, you can use GPU-accelerated _JPEG compression_, eg:
 
- `uv -t decklink`**`-c JPEG`**`<receiver>`
+ `uv -t decklink -c gpujpeg <receiver>`
 
 You can also set **quality** (and optionally _reset interval_) of compression:
 
- `uv -t decklink -c`**`JPEG:90`**`    # default is 90, range [1..100]; restart interval can be appended`
+ `uv -t decklink -c gpujpeg:90    # default is 90, range [1..100]; restart interval can be appended`
 
 Lastly, you can also set **CUDA device index**, eg:
 
- `uv -t decklink -c JPEG`**`--cuda-device <device_index>`**
+ `uv -t decklink -c gpujpeg --cuda-device <device_index>`
 
 where available devices can be listed with `–cuda-device help`.
 
@@ -86,7 +86,7 @@ Receiver needs to be _CUDA-capable_ and has to have _compiled in_ JPEG support i
 ### GPUJPEG with alpha channel
 Starting with current UltraGrid and GPUJPEG version _0.20.2_, you can natively encode an alpha for input codec **RGBA**. Usage is very simple:
 
- `uv -t testcard:codec=RGBA -c`**`GPUJPEG:alpha`**
+ `uv -t testcard:codec=RGBA -c GPUJPEG:alpha`
 
 The keyword **alpha** is mandatory, otherwise the alpha channel will be dropped.
 
