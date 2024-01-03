@@ -38,17 +38,17 @@ Sending tiled 4K (or more exactly SuperHD) with all inputs in mode "6", 8-bit YC
 
 -   for receiving 4 tile arranged in 2x2 grid, you will use:
 
-`uv -d`**`decklink:0,1,2,3 -M tiled-4K`**`<senderIP>`
+`uv -d decklink:0,1,2,3 -M tiled-4K <senderIP>`
 
 -   Receiving native (non-tiled) 4K frames (aka captured with AJA Kona 3G) with DeckLink Quad
 
-`uv -d decklink:0,1,2,3`**`-p split:2:2`**`<senderIP>` # and no '-M tiled-4K' (!)`
+`uv -d decklink:0,1,2,3 -p split:2:2 <senderIP> # and no '-M tiled-4K' (!)`
 
 Please note that the -M (mode) option needs to be entered solely on receiver. The rule of thumb is that that option simply says which arrangement is send by sender (thus **tiled** 4K send by DeckLink Quad needs this argument). On the other hand, video send by AJA Kona 3G is monolite 4K frame, so receiving DeckLink Quad takes '-p split:2:2'.
 
 -   native display using DeckLink 4K Extreme
 
-`uv -d`**`decklink:single-link`**
+`uv -d decklink:single-link`
 
 Note that quite unintuitively, the DeckLink 4K Extreme does NOT output 6G-SDI by default and requires specifying 3G option in order to do that.
 
@@ -82,12 +82,12 @@ where 65549 is QT's card index obeyed by calling uv -d quicktime:help
 
 ### 4K SW displays - SDL, OpenGL, SAGE
 
-`uv -d sdl`**`-M tiled-4K`**
+`uv -d sdl -M tiled-4K`
 
-`uv -d gl `**`-M tiled-4K`**
+`uv -d gl -M tiled-4K`
 
-`uv -d sage`**`-M tiled-4K`**
+`uv -d sage -M tiled-4K`
 
 If using SDL under Mac OS X, it is recommended to run binary from application bundle. This way of running UltraGrid is recommended to use everytime:
 
-**`./uv.app/Contents/MacOS/uv`**`-d sdl`**`-M tiled-4K`**
+`./uv.app/Contents/MacOS/uv -d sdl -M tiled-4K`
