@@ -14,6 +14,7 @@ On this page there is an incomplete list of example device usage.
   * [DeckLink](#decklink)
     * [Synchronous A/V output](#synchronous-av-output)
   * [File](#file)
+  * [Screen Capture](#screen-capture)
   * [Webcam](#webcam)
     + [Linux](#linux)
     + [macOS](#macos)
@@ -185,6 +186,10 @@ For more options, issue as usual:
 `uv -t file:help`
 
 See also: [Recording and Playback](Recording-and-Playback "wikilink")
+
+## Screen Capture
+
+see [Screen Capture](Screen-Capture "wikilink")
 
 ## Webcam
 
