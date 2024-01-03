@@ -120,18 +120,18 @@ There is also possibility to test video via local loop to check if there are you
 
 -   -   are large enough receiving buffers available to hold at least a frame? (sysctl net.inet.udp.recvspace (Mac)/net.core.rmem_max(Linux))
     -   are jumbos set on the interface
-        `ifconfig `*`eth`<n>*` | fgrep MTU`
+        `ifconfig eth<n> | fgrep MTU`
     -   Ultragrid uses Jumbo frames (-m 8500) option
     -   is processor affinity set for each UltraGrid thread
 
-        `taskset -pc `**`<proc_n>`**` `**`<pid_n>`** (Linux)
+        `taskset -pc <proc_n> <pid_n>` (Linux)
     -   are capture card and network interface card in appropriate PCIe (or PCI-X) slots?
     -   are PCIe lanes assigned appropriately (macOS)?
     -   you can also check output of top command, if UG doesn't use whole processor (except of compression)
 
 -   **Network setup**
     -   are jumbos enabled along the whole path?
-        Works for both Linux and macOS: `ping -M do -s 8500 `*`target_ip`*
+        Works for both Linux and macOS: `ping -M do -s 8500 target_ip`
 
 ### Windows - bind returns WSAEACCES error
 
