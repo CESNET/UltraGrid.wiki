@@ -17,9 +17,9 @@ If not stated otherwise, encode/decode with H.264 and HEVC was tested in the set
 
 | GPU     |  OS             | API    | UG version | status |
 | ------- | --------------- | ------ | ---------- | ------ |
-| RX 580  |  Ubuntu 18.04   | VA-API |            | +/- works<sup>1,2</sup> |
-| RX 580  |  Ubuntu 18.04   | VDPAU  |            | works, decode only |
-| RX 580  |  Windows 10     | AMF⁴   |            | works, encode only |
+| RX 580  |  Ubuntu 18.04   | VA-API | pre-1.8    | +/- works<sup>1,2</sup> |
+| RX 580  |  Ubuntu 18.04   | VDPAU  | pre-1.8    | works, decode only³ |
+| RX 580  |  Windows 10     | AMF⁴   | pre-1.8    | works, encode only |
 | RX 580  |  Arch 10/2023   | VA-API | 1.8.5      | encode works⁵ |
 | RX 580  |  Arch 10/2023   | VA-API | [ac110f1](https://github.com/CESNET/UltraGrid/commit/ac110f1b49a15a326f53e6fac2a8b8300380cebc)    | works⁵ |
 | RX 7600 |  Arch 10/2023   | VA-API | 1.8.5      | encode works |
