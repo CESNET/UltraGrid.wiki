@@ -29,11 +29,10 @@ or with audio
 
 If you omit audio/video compression, some suitable will be chosen.
 
-Client than can play the stream with:
+Client than can play the stream with either of:
 
-ffplay rtsp://<ip>:8554/ultragrid
-
-**Note:** mpv 0.36.0 seems to have problems playing the stream with current UltraGrid  (2024-01-08).
+    ffplay rtsp://<ip>:8554/ultragrid
+    mpv --rtsp-transport=udp rtsp://<ip>:8554/ultragrid
 
 ## SDP
 `uv -t <video_capture> -s <audio_capture> --protocol sdp <receiver>`
