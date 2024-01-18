@@ -59,7 +59,7 @@ to autoconf run smoothly. Place it to
 
 Following command is recommended to install needed dependencies inside *MSYS2*:
 
-    pacman -Sy autoconf automake libtool make $MINGW_PACKAGE_PREFIX-toolchain pkgconf
+    pacman -Sy autoconf automake make $MINGW_PACKAGE_PREFIX-toolchain pkgconf
 
 **Note**: The whole toolchain is not necessary, you may come along with only `mingw-w64-clang-x86_64-clang` and `mingw-w64-clang-x86_64-winpthreads-git` for _clang64_ environment.
 
