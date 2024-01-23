@@ -1,5 +1,7 @@
 **Control port API** allows runtime control of various UltraGrid parts. It opens a plain text TCP socket for the control (optionally can also connect to already opened socket).
 
+**Please note** that the control port API is intended for internal UltraGrid purposes, not for the end users, so do not ask developers for any support.
+
 ## Table of Contents
 
    * [Table of Contents](#table-of-contents)
