@@ -4,6 +4,7 @@ UltraGrid supports video encoding and decoding libavcodec HW acceleration with V
 
    * [AMD support](#amd-support)
    * [QuickSync](#quicksync)
+      * [Software requirements](#software-requirements)
       * [Intel XE-Lp Alder Lake-P Graphics (Gen 12)](#intel-xe-lp-alder-lake-p-graphics-gen-12)
          * [Encode](#encode)
             * [HEVC](#hevc)
@@ -37,6 +38,10 @@ If not stated otherwise, encode/decode with H.264 and HEVC was tested in the set
 ⁵ slices are not supported by the encoder, `:slices=1` need to be set
 
 ## QuickSync
+
+### Software requirements
+
+- Debian 12 - libmfx-gen1.2 installed
 
 ### Intel XE-Lp Alder Lake-P Graphics (Gen 12)
 
