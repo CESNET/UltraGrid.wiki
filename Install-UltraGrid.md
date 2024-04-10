@@ -134,30 +134,27 @@ If you see something like this:
 
 That means that your distribution is no longer supported with binary builds (but you might still be able to compile UltraGrid from sources!)
 
-Current continuous adn stable AppImage is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with (last checked 2023-03-04):
+Current continuous adn stable AppImage is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with (last checked 2024-04-10):
 
-  - **Alma** Linux 9.1
+  - **Alma** Linux 9.3
   - **Arch Linux**
-  - **Debian** 11
-  - **Fedora** 37, 38 <sup>[1]</sup>
-  - **openSUSE** Tumbleweed, Leap 15.4
-  - **Ubuntu** 20.04, 22.04
+  - **Debian** 11, 12
+  - **Fedora** 39
+  - **openSUSE** Tumbleweed, Leap 15.6
+  - **Ubuntu** 20.04<sup>[1]</sup>, 22.04, 23.10
 
-<sup>[1]</sup> tested 2023-04-20
+<sup>[1]</sup> not tested, but since the builds are done on that system, it is trival
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested.
 
 Neither current version runs on:
 
-  - Alpine Linux 3.15, 3.16<sup>[1]</sup>
-  - Alma/Rocky Linux 8.7 (release 1.8.2 works on 8.x)
-  - *CentOS* 6, 7 (release 1.5 works for CentOS 7)
-  - _Ubuntu_ 16.04, 18.04 (release 1.8.2 works on 18.04)
-  - in general _any_ distribution with _glibc < 2.31_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch); _v1.8.2_ requres 2.27)
+  - **Alpine** Linux
+  - **CentOS** 7, **Alma/Centos/Rocky** Linux 8.x ([alternative builds](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) work)
+  - **Debian** 10 (the above alternative build should work)
+  - in general _any_ distribution with _glibc < 2.31_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch))
 
-  <sup>**[1]**</sup> last check 2022-01-25, 2022-06-01<br/>
-
-If really needed to run on **old Linux**, rarely rebuild [AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) built with **CentOS 7** is available without a guarantee.
+The occasionally rebuild [alternative AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) is built with **CentOS 7** and requires at least _glibc_ 2.17
 
 #### ARM
 
