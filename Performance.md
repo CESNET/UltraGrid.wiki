@@ -96,6 +96,8 @@ Below you can see the encoding performance of individual compression modules. We
 | mjpeg             | 1080p | 10 | NZ      | VIA Nano | 1.5d |
 
 Legend:
+<details>
+
 * **kypo**\
   i7-4770S, NV GTX 980, 4x8G DDR3@1600 (kypowall0)
 * **hd12**\
@@ -122,6 +124,7 @@ Legend:
   New Zealand UYVY
 * **NZ2500**\
   New Zealand frame 2500 UYVY
+</details>
 
 ### Latency
 
