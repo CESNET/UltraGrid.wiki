@@ -214,6 +214,7 @@ for more details and tutorial.
     [UltraGrid-nightly-alt.dmg](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-nightly-alt.dmg)
     - also current build, intended systems with older macOS versions
     (**10.12+**)
+    - as the build is not notarized (possible from 10.15), you'll need to [explicitly allow the application](../Media/macos-allow-unidentified.png)
   - version **1.9.2** (29th Apr 2024) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.9.2/UltraGrid-arm64-1.9.2.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.9.2/UltraGrid-x86_64-1.9.2.dmg)
     - requires macOS **12** for x86_64 and **14** for arm64
   - version **1.9** (13th Feb 2024) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.9/UltraGrid-arm64-1.9.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.9/UltraGrid-x86_64-1.9.dmg)
