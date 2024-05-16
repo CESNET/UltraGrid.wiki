@@ -1,3 +1,11 @@
+## Table of Contents
+
+- [Using srt-live-transmit](#using-srt-live-transmit)
+  * [Audio](#audio)
+- [Native SRT transport](#native-srt-transport)
+
+## Using srt-live-transmit
+
 Right now, SRT cannot be used directly, but UltraGrid packets can be encapsulated inside srt packets. A setup utilizing _srt-live-transmit_ is following:
 
 1. generate video signal
