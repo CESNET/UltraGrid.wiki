@@ -2,6 +2,7 @@
 
 - [Using srt-live-transmit](#using-srt-live-transmit)
   * [Audio](#audio)
+- [Using FFmpeg and RTSP](#using-ffmpeg-and-rtsp)
 - [Native SRT transport](#native-srt-transport)
 
 ## Using srt-live-transmit
@@ -37,6 +38,18 @@ If using audio, _srt-live-transmit_ instances need to be doubled:
 * step 3
 
        srt-live-transmit srt://:5602 udp://:5006
+
+## Using FFmpeg and RTSP
+
+_Originally posted [here](https://github.com/CESNET/UltraGrid/issues/59#issuecomment-674308974)_
+
+Use FFmpeg + RTSP to localhost:
+
+    uv -t <vcap> -s <acap> -x rtsp 127.0.0.1
+    ffmpeg -i rtsp://127.0.0.1:8554/ultragrid -c copy -f mpegts \
+      'srt://0.0.0.0:7000?pkt_size=1128&mode=listener&nakreport=1&listen_timeout=-1'
+
+(not tested which of FFmpeg SRT options are necessary)
 
 ## Native SRT transport
 
