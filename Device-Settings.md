@@ -265,15 +265,15 @@ used.
 
 ### Raspberry Pi 4 video decoding
 
+<details>
+<summary><b>Click here for old /dev/rpivid-hevcmem based solution</b></summary>
+
 #### Requirements
 
 To build and run UltraGrid with rpi4 hw. decoding support, a patched ffmpeg, libmmal and libbcm_host are required. 
 On Raspbian the the `ffmpeg` package already contains the required patches. Libmmal and libbcm_host are provided
 in the `libraspberrypi-dev` package.
 
-**Note:** You may need to [increase GPU
-memory](https://www.raspberrypi.org/documentation/configuration/config-txt/memory.md)
-to 128 or 256 MB in order to get rid of eventual MMAL errors).
 
 #### Rpi4 display
 
@@ -287,6 +287,18 @@ The video dimension and position are however controllable using the `force-size`
 To use hw. decoding:
 
 `uv -d rpi4 --param use-hw-accel`
+
+</details>
+
+To build and run UltraGrid with rpi4 hw. decoding support, a patched ffmpeg is required. 
+On Raspbian the the `ffmpeg` package already contains the required patches.
+
+For best performance it is recommended to display the decoded video using the `drm` video display.
+When using this display no graphic environment (X11, Wayland, etc.) can be running. The `drm` display also doesn't support any scaling at the moment, so the display device connected to the rpi needs to support a video mode appropriate for the received video.
+
+**Note:** You may need to [increase GPU
+memory](https://www.raspberrypi.org/documentation/configuration/config-txt/memory.md)
+to 128 or 256 MB in order to get rid of eventual MMAL errors).
 
 **Note:** Only video with a subsampling of 4:2:0 is supported.
 
