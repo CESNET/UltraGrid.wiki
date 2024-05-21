@@ -2,15 +2,18 @@ UltraGrid supports video encoding and decoding libavcodec HW acceleration with V
 
 ## Table of Contents
 
-   * [AMD support](#amd-support)
-   * [QuickSync](#quicksync)
-      * [Software requirements](#software-requirements)
-      * [Intel XE-Lp Alder Lake-P Graphics (Gen 12)](#intel-xe-lp-alder-lake-p-graphics-gen-12)
-         * [Encode](#encode)
-            * [HEVC](#hevc)
-         * [Decode](#decode)
-            * [HEVC](#hevc-1)
-   * [Vulkan](#vulkan)
+- [Table of Contents](#table-of-contents)
+- [AMD support](#amd-support)
+- [QuickSync](#quicksync)
+  * [Software requirements](#software-requirements)
+    + [Debugging](#debugging)
+  * [Intel XE-Lp Alder Lake-P Graphics (Gen 12)](#intel-xe-lp-alder-lake-p-graphics-gen-12)
+    + [Encode](#encode)
+      - [HEVC](#hevc)
+    + [Decode](#decode)
+      - [HEVC](#hevc-1)
+  * [Intel Arc A770 (DG2, Gen 12.7)](#intel-arc-a770-dg2-gen-127)
+- [Vulkan](#vulkan)
 
 ## AMD support
 
@@ -41,8 +44,15 @@ If not stated otherwise, encode/decode with H.264 and HEVC was tested in the set
 
 ### Software requirements
 
-- Debian 12 - `libmfx-gen1.2` and `intel-media-va-driver-non-free` installed
-- user member of **render** group (`sudo gpasswd -a <user> render; newgrp render`)
+- Debian 12/Ubuntu 24.04 - `libmfx-gen1.2` and `intel-media-va-driver-non-free` installed
+- user should be a member of **render** group (`sudo gpasswd -a <user> render; newgrp render`)
+
+#### Troubleshooting
+
+1. Check the output of `vpl-inspect` (package _onevpl-tools_) and `vainfo`.
+2. try to set `LIBVA_DRIVER_NAME=iHD`
+3. with an older distro, build own [libvpl](https://github.com/intel/libvpl) (instead of package _libmfx-gen1.2_), [media driver](https://github.com/intel/media-driver.git) (instead of _intel-media-va-driver-non-free_, also see [the notes](https://github.com/intel/media-driver?tab=readme-ov-file#known-issues-and-limitations))
+4. if building own FFmpeg, libvpl-dev is required
 
 ### Intel XE-Lp Alder Lake-P Graphics (Gen 12)
 
