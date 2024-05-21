@@ -45,7 +45,7 @@ If not stated otherwise, encode/decode with H.264 and HEVC was tested in the set
 ### Software requirements
 
 - Debian 12/Ubuntu 24.04 - `libmfx-gen1.2` and `intel-media-va-driver-non-free` installed
-- user should be a member of **render** group (`sudo gpasswd -a <user> render; newgrp render`)
+- user should be a member of **render** group (the output of cmd `groups` should contain "_render_", if not, use `sudo gpasswd -a <user> render; newgrp render`)
 
 #### Troubleshooting
 
