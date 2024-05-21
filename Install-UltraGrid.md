@@ -207,8 +207,8 @@ macOS 10.15 Catalina. See
 for more details and tutorial.
 
   - **continuous build**
-    [arm64](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-arm64-continuous.dmg)
-    | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-x86_64-continuous.dmg)
+    [arm64](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-arm64.dmg)
+    | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.dmg)
     - most recent build, requires macOS at least **12** for x86_64 and **14** for arm64
   - **alternative build**
     [UltraGrid-nightly-alt.dmg](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-nightly-alt.dmg)
