@@ -172,6 +172,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | Vulkan | vulkan sdl2 | libvulkan-dev libsdl2 | vulkan-loader-devel SDL2-devel | | no |
 | V4L2 | (libv4lconvert) | (libv4l-dev) | (libv4l-devel) | libv4lconvert dependency is optional | |
 | zfec (Reed-Solomon) | - | python(3)-zfec or src | - | checks python-zfec or `/usr[/local]/src/zfec` | no |
+| DRM display | libdrm | libdrm-dev | libdrm-devel | | no |
 
 **¹** If applicable, requirements are in pkg-config compatible format.
 
