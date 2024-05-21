@@ -1,3 +1,7 @@
+# This page is outdated
+
+The info here is very old and concerns old unsupported OS versions.
+
 For Raspberry Pi 4 [see here](https://github.com/CESNET/UltraGrid/wiki/Device-Settings#raspberry-pi-4-video-decoding).
 
 Testing
