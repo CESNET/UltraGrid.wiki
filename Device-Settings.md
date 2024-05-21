@@ -268,6 +268,8 @@ used.
 <details>
 <summary><b>Click here for old /dev/rpivid-hevcmem based solution</b></summary>
 
+This section is about the old and deprecated acceleration. To use this you need an old enough raspberry kernel which still exposes the `/dev/rpivid-hevcmem` device (version 5.10 probably works) and old enough UltraGrid build which still has this implemented (the 1.9 is the last stable branch containing this).
+
 #### Requirements
 
 To build and run UltraGrid with rpi4 hw. decoding support, a patched ffmpeg, libmmal and libbcm_host are required. 
