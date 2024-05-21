@@ -41,7 +41,8 @@ If not stated otherwise, encode/decode with H.264 and HEVC was tested in the set
 
 ### Software requirements
 
-- Debian 12 - libmfx-gen1.2 installed
+- Debian 12 - `libmfx-gen1.2` and `intel-media-va-driver-non-free` installed
+- user member of **render** group (`sudo gpasswd -a <user> render; newgrp render`)
 
 ### Intel XE-Lp Alder Lake-P Graphics (Gen 12)
 
@@ -65,6 +66,10 @@ If not stated otherwise, encode/decode with H.264 and HEVC was tested in the set
 - not sure if there are not artifacts
 
 The above color space issues can be tracked [here](https://github.com/intel/cartwheel-ffmpeg/issues/222).
+
+### Intel Arc A770 (DG2, Gen 12.7)
+
+Ubuntu at least 23.10 is recommended (unless drivers from Intel are used).
 
 ## Vulkan
 
