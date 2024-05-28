@@ -1,6 +1,15 @@
-UltraGrid is bundled with a packet reflector. There are 2 flavors of reflector - first is **hd-rum**, which a simple packet reflector that retransmits a received flow to multiple recepients. Second is **hd-rum-transcode** which is capable of transcoding data flows and changing other parameters of flow.
+UltraGrid is bundled with a packet reflector. There are multiple flavors of reflector:
 
-**Hd-rum-transcode** is a superset of hd-rum in terms of features (it supports packet retransmit as well) but has extensive dependencies (basically the same as UltraGrid). **Hd-rum** on the other hand has only minimal compile and run-time dependencies but cannot be compiled in *Windows*.
+- **[hd-rum](#hd-rum)**
+
+   a simple packet reflector that retransmits a received flow to multiple recepients; has minimal dependencies but it cannot be compiled in Windows
+- **[hd-rum-transcode](#hd-rum-transcode)**
+
+   a superset of **hd-rum** in terms of features (it supports packet retransmit as well) but has extensive dependencies (basically the same as UltraGrid).
+
+- **hd-rum-av**
+
+   a **wrapper** around **hd-rum-transcode** which respawns 2 instances to handle both _audio_ and _video_. The control is similar to hd-rum-transcode; special modes are supported as well (conference, server mode).
 
 ## Table of Contents
 - [Hd-rum](#hd-rum)
