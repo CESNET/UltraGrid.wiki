@@ -9,11 +9,11 @@ See also [[Multipoint Setup]] if you want to omit mixing and run the multipoint 
 ## Table of Contents
 
 - [Video Mixer](#video-mixer)
+  * [Control Port](#control-port)
 - [Audio Mixer](#audio-mixer)
 - [Example Use Case](#example-use-case)
+- [A/V combined (reflector hd-rum-av)](#av-combined-reflector-hd-rum-av)
 - [See also](#see-also)
-
-## Video Mixer
 
 **Note:** Videoconference must be compiled-in. If not, check [[Compile UltraGrid (Source)#Conference]]. You can verify presence of the module with following command:
 
@@ -100,6 +100,14 @@ If there is a separate host **M** that mixes the streams, commands will be:
     C$ uv -t testcard -s testcard -d gl -r alsa -c libavcodec --audio-codec OPUS M
     M$ uv -r mixer:codec=OPUS
     M$ hd-rum-transcode -conference 1920:1080:30 8M 5004 -c libavcodec:codec=H.264:bitrate=10M A B C
+
+## A/V combined (reflector hd-rum-av)
+
+A reflector **hd-rum-av** is able to handle both audio and video, in case of the _videoconferencing_ mode it means that it starts both _video_ and _audio_ mixer at the same time. The usage is simple:
+
+    hd-rum-av -r 1920:1080 8M 5004
+
+(parameters identical as those for [video mixer](#video-mixer))
 
 ## See also
 - [[Multipoint Setup]]
