@@ -133,7 +133,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 
 | Module | Required libraries¹ | Ubuntu packages | Fedora packages | Notes | Non-free² |
 | ------ | ------------------ | --------------- | --------------- | ----- | ---------- |
-| [AJA](#aja) | AJA SDK       |                 |                 |       | yes        |
+| [AJA](#aja) | libajantv2    |                 |                 |        | no        |
 | ALSA | alsa | libasound-dev | alsa-lib-devel | | |
 | avfoundation | AV Foundation Kit Framework (preinstalled in OS X) | | | | |
 | [BitFlow](#bitflow) | BitFlow SDK | | | | yes        |
@@ -183,62 +183,41 @@ yourself.
 
 ## AJA
 
-In order to compile support for AJA cards with native API, you have to have obtained SDK
-from AJA called NTV2.
+see also the corresponding [CI script](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/install-common-deps.sh)
 
-### Linux
-For Linux, the library **libajantv2.a** need to be
-compiled. Also, set environment variable AJA\_DIRECTORY to path to SDK
-location:
+Get the [libajantv2](https://github.com/aja-video/libajantv2) source codes, eg.:
+```
+git clone --depth 1 https://github.com/aja-video/libajantv2.git
+```
 
-`cd ~/ntv2sdklinux_15.5.3.1/ajalibraries/ajantv2`  
-`make`
+Compile:
+```     
+export MACOSX_DEPLOYMENT_TARGET=10.13 # needed only for arm64 mac
+cmake -DAJANTV2_DISABLE_DEMOS=ON  -DAJANTV2_DISABLE_DRIVER=ON \
+        -DAJANTV2_DISABLE_TOOLS=ON  -DAJANTV2_DISABLE_TESTS=ON \
+        -DAJANTV2_DISABLE_PLUGINS=ON  -DAJANTV2_BUILD_SHARED=ON \
+        -DCMAKE_BUILD_TYPE=Release -Blibajantv2/build -Slibajantv2
+cmake --build libajantv2/build --config Release -j "$(nproc)"
+```
 
-Then, define AJA\_DIRECTORY environment variable pointing to path to the
-SDK to tell UltraGrid configure, where to find the SDK, eg.:
+Then install it:
 
-`export AJA_DIRECTORY=${HOME}/ntv2sdklinux`
+* Linux
 
-### macOS
+       sudo cmake --install libajantv2/build
 
-Go to *\<ntv2\_dir\>/ajalibraries/ajantv2/build*.
-<!--
-In *ajantv2.xcodeproj/project.pbxproj* replace (all occurences) of
+* Windows (MSYS2 environment)
 
-`CLANG_CXX_LIBRARY = "libstdc++";`
+        cp libajantv2/build/ajantv2/Release/ajantv2.dll /usr/local/bin/
+        cp libajantv2/build/ajantv2/Release/ajantv2.lib /usr/local/lib/
 
-to
+   then run the `data/scripts/build_aja_lib_win64.sh` UltraGrid script to create the AJA wrapper
 
-`CLANG_CXX_LIBRARY = "libc++";`
-
--->
-
-Run:
-
-`xcodebuild -project ajantv2.xcodeproj`  
-`sudo rm -f /usr/local/lib/libajantv2.dylib`  
-`sudo cp ../../../bin/ajantv2.dylib /usr/local/lib/libajantv2.dylib`  
-`sudo ln -fs /usr/local/lib/libajantv2.dylib /usr/local/lib/ajantv2.dylib`
-
-And set *AJA\_DIRECTORY* to your *NTV2SDK*, eg.:
-
-`export AJA_DIRECTORY=/Users/toor/ntv2sdkmac_15.5.3.10`
-
-Then you should be able to configure and compile UltraGrid with AJA
-support:
+Then you should be able to configure and compile UltraGrid with AJA support:
 
 `./autogen.sh --enable-aja`
 
 (--enable-aja is not necessary but ensures that AJA will be either compiled-in or configure script fails)
-
-### Windows
-
-  - download [AJA SDK](http://sdksupport.aja.com) for Windows
-  - compile NTV2 lib with the MSVS project in SDK root (x86, Release) if
-    needed (prebuilt is for VS12 only)
-  - open `build_aja_lib_win64.sh` in UltraGrid and adjust paths to match
-    your installation (MSYS2 and MSVS)
-  - configure UltraGrid witn `--enable-aja` (on MSW disabled by default)
 
 ## BitFlow
 
