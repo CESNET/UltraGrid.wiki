@@ -95,7 +95,8 @@ Installation steps:
 
    - copy (as root) libraries to `/usr/local/lib`:
 
-         cp -a NDI\ SDK\ for\ Linux/lib/x86_64-linux-gnu/lib* /usr/local/lib
+         cp -a NDI\ SDK\ for\ Linux/lib/x86_64-linux-gnu/lib* /usr/local/lib/
+         cp -a NDI\ SDK\ for\ Linux/include/* /usr/local/include/      # (headers optional, can be omitted)
 
    - **or** export path to the library before running UG (or to system environment):
 
