@@ -667,17 +667,9 @@ underscores:
 
 `sudo mv "/Library/NDI SDK for Apple" /Library/NDI`
 
-Sometimes links are not created, if so, run:
-
-`cd /Library/NDI/lib/x64`  
-`sudo ln -s libndi.?.dylib libndi.dylib  `
-
-Then you need to add headers/libs to your paths:
+Then you need to add headers to search path:
 
     export CPATH=${CPATH:+"$CPATH:"}/Library/NDI/include
-    export LIBRARY_PATH=${LIBRARY_PATH:+"$LIBRARY_PATH:"}/Library/NDI/lib/x64
-    export DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH:+"$DYLD_LIBRARY_PATH:"}/Library/NDI/lib/x64
-    export DYLIBBUNDLER_FLAGS="${DYLIBBUNDLER_FLAGS:+$DYLIBBUNDLER_FLAGS }-s /Library/NDI/lib/x64" # for dylib bunlder v2
 
 UltraGrid then detects NDI automatically.
 
@@ -685,13 +677,11 @@ UltraGrid then detects NDI automatically.
 
 Make sure that configure is able to find the library
 *Processing.NDI.Lib.x64* and headers (by default installed to
-"C:\\Program Files\\NewTek\\NewTek NDI X.Y SDK"). This is possible 
+"C:\\Program Files\\NDI\\NDI X SDK"). This is possible 
 by setting environment variables:
 
-    NDI_D=$(ls -d /c/Program\ Files/NewTek/*SDK | tail -n 1)
+    NDI_D=$(ls -d /c/Program\ Files/NDI/*SDK | tail -n 1)
     export CPATH=${CPATH:+"$CPATH:"}$NDI_D/Include
-    export LIBRARY_PATH=${LIBRARY_PATH:+"$LIBRARY_PATH:"}$NDI_D/Lib/x64
-    export PATH=${PATH:+"$PATH:"}$NDI_D/Bin/x64
 
 **Note:** If the environment variable *NDI_SDK_DIR* is set, `configure` will try to add those paths automatically.
 
