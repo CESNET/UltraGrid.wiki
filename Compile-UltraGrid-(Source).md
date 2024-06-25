@@ -642,16 +642,15 @@ Recommended instructions how to build and install SPOUT library for UltraGrid bu
 
 ### Linux
 
-Obtain the [ <https://www.newtek.com/ndi/sdk/>](SDK "wikilink") and run
+Obtain the [ <https://ndi.video/for-developers/ndi-sdk/download/>](SDK "wikilink") and run
 the script:
 
-`./InstallNDISDK_v4_Linux.sh`
+`./Install_NDI_SDK_v6_Linux.sh`
 
 which creates you directory *"NDI SDK for Linux"* after agreeing
 license. Then copy headers and libs to system path:
 
 `sudo cp -r NDI\ SDK\ for\ Linux/include/* /usr/local/include`  
-`sudo cp -r NDI\ SDK\ for\ Linux/lib/x86_64-linux-gnu/* /usr/local/lib`
 
 After that, UltraGrid should detect installed NDI.
 
@@ -659,7 +658,7 @@ After that, UltraGrid should detect installed NDI.
 
 You can install the NDI package with GUI installer or by running:
 
-`sudo installer -pkg InstallNDISDK_v4_Apple.pkg -target /`
+`sudo installer -pkg Install_NDI_SDK_v6_Apple.pkg -target /`
 
 NDI installes itself usually to "/Library/NDI SDK for Apple/" (may
 differ in different versions). In order to avoid problems I'd recommend
