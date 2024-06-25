@@ -648,9 +648,13 @@ the script:
 `./Install_NDI_SDK_v6_Linux.sh`
 
 which creates you directory *"NDI SDK for Linux"* after agreeing
-license. Then copy headers and libs to system path:
+license. Then copy headers to system path:
 
-`sudo cp -r NDI\ SDK\ for\ Linux/include/* /usr/local/include`  
+`sudo cp -r NDI\ SDK\ for\ Linux/include/* /usr/local/include/`  
+
+__optionally__ you can copy libraries as well as a [run-time dependency](https://github.com/CESNET/UltraGrid/wiki/Syphon,-Spout-and-NDI#ndi-linux-installation):
+
+`cp -a NDI\ SDK\ for\ Linux/lib/x86_64-linux-gnu/lib* /usr/local/lib/`
 
 After that, UltraGrid should detect installed NDI.
 
