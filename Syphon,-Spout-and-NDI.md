@@ -77,19 +77,21 @@ audio without a video.
 
 ### NDI Linux installation
 
+This step is required to add **run-time** dependency, for compilation see [here](https://github.com/CESNET/UltraGrid/wiki/Compile-UltraGrid-(Source)#ndi).
+
 Installation steps:
 
-1. [download](https://ndi.tv/sdk/#download) and extract the installer:
+1. [download](https://ndi.video/for-developers/ndi-sdk/download/) and extract the installer:
 
-       tar xaf Install_NDI_SDK_v5_Linux.tar.gz
+       tar xaf Install_NDI_SDK_v6_Linux.tar.gz
 
 2. install the NDI
 
-       ./Install_NDI_SDK_v5_Linux.sh
+       ./Install_NDI_SDK_v6_Linux.sh
 
 3. this creates directory `"NDI SDK for Linux"` directory in current path
 
-4. make the contained library `libndi.so.5` visible to UltraGrid, this can be done in two ways:
+4. make the contained library `libndi.so.6` visible to UltraGrid, this can be done in two ways:
 
    - copy (as root) libraries to `/usr/local/lib`:
 
@@ -97,7 +99,7 @@ Installation steps:
 
    - **or** export path to the library before running UG (or to system environment):
 
-         export NDI_RUNTIME_DIR_V5=<NDI_SDK_root>/lib/x86_64-linux-gnu/lib/
+         export NDI_RUNTIME_DIR_V6=<NDI_SDK_root>/lib/x86_64-linux-gnu/lib/
          ./UltraGrid*AppImage [...]
    
 
