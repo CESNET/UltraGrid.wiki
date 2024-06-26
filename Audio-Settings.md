@@ -99,10 +99,12 @@ to get list of available playback devices issue **`uv -r help`**
 
 Other options used when playing received audio are:
 
-  - **–audio-channel-map** - can remap audio channels, mix/split them
-    etc. For more info issue ‘uv –audio-channel-map help’
-  - **–audio-scale** - scale audio signal, either by a constant value or
-    adaptively, pleas see ‘uv –audio-scale help’ for details
+- **--audio-channel-map** - can remap audio channels, mix/split them
+   etc. For more info issue `uv –audio-channel-map help`
+- **--audio-scale** - scale audio signal, either by a constant value or
+   adaptively, pleas see `uv –audio-scale help` for details
+- **--audio-delay <N>** - delay audio by **<N>** milliseconds to compensate
+   A/V desync, negative values allowed to delay the video instead
 
 ## Codecs
 
