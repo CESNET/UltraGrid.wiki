@@ -35,21 +35,21 @@ needs to be present and indicates which HW device to use sound from.
 
   - send video and analog audio (XLR-connected) from Decklink
 
-`uv -t decklink:0:6:UYVY -s analog <destIP>`
+    `uv -t decklink:0:6:UYVY -s analog <destIP>`
 
   - Send system’s default audio, without any video stream
 
-`uv -s portaudio 192.0.43.20 # sender`
+    `uv -s portaudio 192.0.43.20 # sender`
 
   - the same, but with ALSA, Coreaudio or JACK
 
-`uv -s alsa 192.0.43.20 # use default ALSA device`  
-`uv -s coreaudio 192.0.43.20 # use default Coreaudio device`  
-`uv -s jack:system:capture 192.0.43.20 # send sound captured with JACK`
+    `uv -s alsa 192.0.43.20 # use default ALSA device`  
+    `uv -s coreaudio 192.0.43.20 # use default Coreaudio device`  
+    `uv -s jack:system:capture 192.0.43.20 # send sound captured with JACK`
 
   - send selected audio source (CoreAudio)
 
-`uv -t dvs:37:UYVY -s coreaudio:1`
+    `uv -t dvs:37:UYVY -s coreaudio:1`
 
 to get list of available audio devices, issue:
 
@@ -63,28 +63,28 @@ You can specify number of captured (and sent) audio channels:
 
   - receive sound and embed it into SDI (DeckLink and DELTACAST)
 
-`uv -d decklink -r embedded`  
-`uv -d deltacast -r embedded`
+    `uv -d decklink -r embedded`  
+    `uv -d deltacast -r embedded`
 
   - playback video and play audio through AES/EBU (note that, however,
     Decklinks always play audio through all available outputs - analog,
     AES/EBU and embedded into SDI):
 
-`uv -d decklink -r AESEBU`
+    `uv -d decklink -r AESEBU`
 
   - receive only audio with PortAudio (Windows/OS X/Linux)
 
-`uv -r portaudio # use default system sound device`
+    `uv -r portaudio # use default system sound device`
 
   - the same with CoreAudio/ALSA/JACK
 
-`uv -r coreaudio # use default CoreAudio device (OS X)`  
-`uv -r alsa # use ALSA (Linux)`  
-`uv -r jack:system:playback # playback received audio with JACK Audio Connection Kit`
+    `uv -r coreaudio # use default CoreAudio device (OS X)`  
+    `uv -r alsa # use ALSA (Linux)`  
+    `uv -r jack:system:playback # playback received audio with JACK Audio Connection Kit`
 
   - receive video with deltacast card, audio with ALSA PulseAudio plugin
 
-`uv -d deltacast -r alsa:pulse`
+    `uv -d deltacast -r alsa:pulse`
 
   - you can also use Decklink as a playback driver. The difference
     compared to “-r embedded” is that here is DeckLink used solely for
@@ -93,7 +93,7 @@ You can specify number of captured (and sent) audio channels:
     device for video playback. If you want so, use “-d decklink -r
     embedded” option.
 
-`uv -r decklink:0`
+    `uv -r decklink:0`
 
 to get list of available playback devices issue **`uv -r help`**
 
@@ -128,7 +128,7 @@ Recommended codec for most use cases is _Opus_. It is preferred over FFmpeg nati
     both input and output (you can list available devices with `-r/-s
     help` paramaters);
 
-`uv -r portaudio:3 -s portaudio:3 <dest_addr>`
+    `uv -r portaudio:3 -s portaudio:3 <dest_addr>`
 
 # Using echo-cancelling microphones (Chat 150)
 
