@@ -124,11 +124,17 @@ Recommended codec for most use cases is _Opus_. It is preferred over FFmpeg nati
 
 ## Other examples
 
-  - send and receive only audio, use Portaudio sound device nr. 3 for
-    both input and output (you can list available devices with `-r/-s
-    help` paramaters);
+- send and receive only audio, use Portaudio sound device nr. 3 for
+   both input and output (you can list available devices with `-r/-s
+   help` paramaters):
 
     `uv -r portaudio:3 -s portaudio:3 <dest_addr>`
+
+- **delay** audio to video by 200 _milliseconds_ (to compensate A/V desync)
+
+    `uv -d decklink -r analog --audio-delay 200`
+
+    (negative values also possible to compensate the opposite problem - video is _ahead_ of audio)
 
 # Using echo-cancelling microphones (Chat 150)
 
