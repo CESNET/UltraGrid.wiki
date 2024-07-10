@@ -129,11 +129,11 @@ uv -t deltacast -c libavcodec:help <addr>        # prints available codecs/encod
 
 ## HW accelerations
 
+See also a separate page [Hw. acceleration support](Hw.-acceleration-support "wikilink").
+
 _UltraGrid_ offers some hardware compression accelerations. _Encoders_ are always standalone, therefore specifying `encoder=<name>` is sufficient. For _decoders_ there are on one hand also standalone decoders that may be used similarly but also so called hardware accelerations (currently implemented in UG only for Linux).
 
 Please note that the HW decoders may not be able to decode arbitrary video. If decoder refuses to decode, it is useful to try to set **encoder** to encode 8-bit 4:2:0 YCbCr video. You can try `-c libavcodec[other_opts]:subsampling=420`, if it doesn't help. `:disable_intra_refresh` may also improve compatibility. Color depth should be ideally controlled at the source (eg. `-t decklink:codec=UYVY`).
-
-See also a separate page [Hw. acceleration support](Hw.-acceleration-support "wikilink").
 
 ### Encode
 
