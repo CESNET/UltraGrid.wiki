@@ -9,7 +9,6 @@
   * [AV1](#av1)
     + [Decoding](#decoding)
     + [Encoding](#encoding)
-      - [libsvtav1](#libsvtav1)
   * [Other compressions](#other-compressions)
 - [HW accelerations](#hw-accelerations)
   * [Encode](#encode)
