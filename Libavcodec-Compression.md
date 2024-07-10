@@ -2,24 +2,27 @@
 (but not all) may be used with UltraGrid.
 
 ## Table of Contents
-
-   * [Basics](#basics)
-      * [MJPEG](#mjpeg)
-      * [H.264](#h264)
-      * [HEVC](#hevc)
-      * [Other compressions](#other-compressions)
-   * [HW accelerations](#hw-accelerations)
-      * [Encode](#encode)
-      * [Decode](#decode)
-         * [VA-API and VDPAU (Linux)](#va-api-and-vdpau-linux)
-         * [CUVID, QuickSync](#cuvid-quicksync)
-      * [Compatibility table](#compatibility-table)
-   * [Advanced](#advanced)
-      * [Specifying lavc/lavd pixel format](#specifying-lavclavd-pixel-format)
-         * [Checking available pixel formats](#checking-available-pixel-formats)
-         * [Checking supported pixel formats](#checking-supported-pixel-formats)
-            * [NVENC/NVDEC](#nvencnvdec)
-            * [VDPAU/VAAPI](#vdpauvaapi)
+- [Basics](#basics)
+  * [MJPEG](#mjpeg)
+  * [H.264](#h264)
+  * [HEVC](#hevc)
+  * [AV1](#av1)
+    + [Decoding](#decoding)
+    + [Encoding](#encoding)
+      - [libsvtav1](#libsvtav1)
+  * [Other compressions](#other-compressions)
+- [HW accelerations](#hw-accelerations)
+  * [Encode](#encode)
+  * [Decode](#decode)
+    + [VA-API and VDPAU (Linux)](#va-api-and-vdpau-linux)
+    + [CUVID, QuickSync](#cuvid-quicksync)
+  * [Compatibility table](#compatibility-table)
+- [Advanced](#advanced)
+  * [Fine-tuning stream parameters](#fine-tuning-stream-parameters)
+    + [Checking available pixel formats](#checking-available-pixel-formats)
+    + [Checking supported pixel formats](#checking-supported-pixel-formats)
+      - [NVENC/NVDEC](#nvencnvdec)
+      - [VDPAU/VAAPI](#vdpauvaapi)
 
 ## Basics
 
@@ -37,6 +40,8 @@ Basic, but still useful and computationally decent compression is *MJPEG* which 
 **Note:** _quality_ can be affected only by the "**q**" parameter. Other quality-affecting parameters like "**bitrate**" are not honored.
 
 ### H.264
+
+In contrary to HEVC and AV1, H.264 supports _interlaced_ video so it could be the preferred choice for interlaced content.
 
 Usage:
 
@@ -76,13 +81,43 @@ the decoder currently adds some 4 frames of latency\!)*:
 
     uv -d gl --param force-lavd-decoder=hevc_cuvid
 
+### AV1
+
+AV1 is supposed to be more efficient than HEVC but also more performance demanding, mainly on the encoder.
+
+#### Decoding
+
+Nothing special is required for the decompression, _libdav1d_ is the preferred decoder.
+
+#### Encoding
+
+There are multiple encoders - _rav1e_, _libaom-av1_ and _libsvtav1_. The later 2 are recommended since _rav1e_ currently (2024) lags behind those 2 in terms of performance. _libsvtav1_ is usually faster but there are some exceptions, like ARM-based Macs.
+
+Examples:
+
+* **SVT AV1**: `uv -t <cap> -c lavc:enc=libsvtav1[:crf=35]`
+
+   CRF=35 is implicit/default, range 0-63, the smaller value the better compression (higher bitrate)
+
+* **SVT AV1** with CRF and bitrate: `uv -t <cap> -c lavc:enc=libsvtav1:crf=35:bitrate=3M`
+
+   uses CRF=35 with bitrate limited to 3 Mbps
+
+* (SVT AV1 with bitrate: `uv -t <cap> -c lavc:enc=libsvtav1:bitrate=3M`)
+
+   use VBR with 3 Mbps. Currently **not** recommended because (with current options) greatly increases latency. **CBR** is currently not possible to set due to [incorrect settings in FFmpeg](https://github.com/FFmpeg/FFmpeg/blob/ac6263945ae802605635c99534d23c3c681a0f34/libavcodec/libsvtav1.c#L224).
+   <details>setting cpb_props->max_bitrate to non-zero is <a href="https://gitlab.com/AOMediaCodec/SVT-AV1/-/blob/81348a157ae79c3e3501380cfc15772a9db8424c/Source/Lib/Globals/enc_settings.c#L169">refused by SVT AV1 in CBR mode</a></details>
+
+* **SVT AV1** with QP: `uv -t <cap> -c lavc:enc=libsvtav1:cqp=30`
+
+* **AOM AV1**: `uv -t <cap> -c lavc:enc=libaom-av1:bitrate=3M`
+
 ### Other compressions
 
 Besides H.264/HEVC, UltraGrid supports also few other codecs that may be
 used, eg.:
 
 - **VP8/VP9**
-- **AV1**
 - **J2K** - FFMPEG's implementation of J2K is however very slow
 
 ```
