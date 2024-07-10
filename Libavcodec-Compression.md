@@ -92,6 +92,8 @@ Nothing special is required for the decompression, _libdav1d_ is the preferred d
 
 There are multiple encoders - _rav1e_, _libaom-av1_ and _libsvtav1_. The later 2 are recommended since _rav1e_ currently (2024) lags behind those 2 in terms of performance. _libsvtav1_ is usually faster but there are some exceptions, like ARM-based Macs.
 
+**libsvtav1** supports multiple rate-control modes with different properties: **VBR** is triggered by passing _bitrate_ option without cbr/cqp; not recommended, increases latency, see below), **CBR** (cannot be selected by now, see also below), **CRF** (implicit recommended) and **CQP** (also OK). For both CRF and CQP, the _bitrate_ can be specified which sets [MaxBitRate](https://github.com/BlueSwordM/SVT-AV1/blob/master/Docs/Parameters.md#rate-control-options).
+
 Examples:
 
 * **SVT AV1**: `uv -t <cap> -c lavc:enc=libsvtav1[:crf=35]`
