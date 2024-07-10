@@ -96,16 +96,18 @@ Examples:
 
 * **SVT AV1**: `uv -t <cap> -c lavc:enc=libsvtav1[:crf=35]`
 
+   Use [CRF](https://trac.ffmpeg.org/wiki/Encode/AV1#CRF) as the rate control mode (recommended).
+
    CRF=35 is implicit/default, range 0-63, the smaller value the better compression (higher bitrate)
 
 * **SVT AV1** with CRF and bitrate: `uv -t <cap> -c lavc:enc=libsvtav1:crf=35:bitrate=3M`
 
-   uses CRF=35 with bitrate limited to 3 Mbps
+   also uses CRF=35 with bitrate limited to 3 Mbps
 
 * (SVT AV1 with bitrate: `uv -t <cap> -c lavc:enc=libsvtav1:bitrate=3M`)
 
-   use VBR with 3 Mbps. Currently **not** recommended because (with current options) greatly increases latency. **CBR** is currently not possible to set due to [incorrect settings in FFmpeg](https://github.com/FFmpeg/FFmpeg/blob/ac6263945ae802605635c99534d23c3c681a0f34/libavcodec/libsvtav1.c#L224).
-   <details>setting cpb_props->max_bitrate to non-zero is <a href="https://gitlab.com/AOMediaCodec/SVT-AV1/-/blob/81348a157ae79c3e3501380cfc15772a9db8424c/Source/Lib/Globals/enc_settings.c#L169">refused by SVT AV1 in CBR mode</a></details>
+   use VBR with 3 Mbps. Currently **not recommended** because (with current options) greatly increases latency. **CBR** is unfortunately not possible to set by now due to [incorrect settings in FFmpeg](https://github.com/FFmpeg/FFmpeg/blob/ac6263945ae802605635c99534d23c3c681a0f34/libavcodec/libsvtav1.c#L224).
+   <details>setting cpb_props->max_bitrate to a non-zero is <a href="https://gitlab.com/AOMediaCodec/SVT-AV1/-/blob/81348a157ae79c3e3501380cfc15772a9db8424c/Source/Lib/Globals/enc_settings.c#L169">refused by SVT AV1 in CBR mode</a>. max_bitrate is must be set to >0 otherwise the FFmpeg plugin doesn't set CBR (see the link few lines above)</details>
 
 * **SVT AV1** with QP: `uv -t <cap> -c lavc:enc=libsvtav1:cqp=30`
 
