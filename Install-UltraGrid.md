@@ -136,16 +136,16 @@ If you see something like this:
 
 That means that your distribution is no longer supported with binary builds (but you might still be able to compile UltraGrid from sources!)
 
-Current continuous adn stable AppImage is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with (last checked 2024-04-10):
+Latest continuous and stable AppImage (related to the date of testing) is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with (last checked 2024-04-10 if not stated otherwise):
 
-  - **Alma** Linux 9.3
+  - **Alma** Linux 9.4<sup>[1]</sup>, **Rocky** Linux 9.4<sup>[1]</sup>
   - **Arch Linux**
   - **Debian** 11, 12
   - **Fedora** 39
   - **openSUSE** Tumbleweed, Leap 15.6
-  - **Ubuntu** 20.04<sup>[1]</sup>, 22.04, 23.10
+  - **Ubuntu** 20.04<sup>[1]</sup>, 22.04, 23.10, 24.04<sup>[1]</sup>
 
-<sup>[1]</sup> not tested, but since the builds are done on that system, it is trival
+<sup>[1]</sup> tested 2024-07-18
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested.
 
