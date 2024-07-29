@@ -88,11 +88,13 @@ variables adjusted:
 For CUDA, you will also need to have **Microsoft Visual Studio** installed and to have the **MSVC** compiler (cl.exe) in 
 path, eg. something like the following (VS 2019):
 
-    PATH=$PATH:/C/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/2019/Community/VC/Tools/MSVC/14.24.28314/bin/Hostx64/x64/
+    PATH=$PATH:$(echo /c/Program\ Files/Microsoft\ Visual\ Studio/*/Community/VC/Tools/MSVC/*/bin/Hostx64/x64
+
+(if only one MSVS edition is installed, otherwise replace first asterisk or use eg. `find`)
 
 **Note:** You may also use _vswhere_ to locate VS installation (this is the preferred alternative for VS 2017 and newer), see [here](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/Windows/find_msvc.ps1).
 
-Furthermore, you need to have nvcc (CUDA compiler) in your path (usually already so, if not, add it).
+Furthermore, you need to have `CUDA_PATH` environment variable set to CUDA toolkit root or `nvcc` in PATH (usually both done by CUDA installator).
 
 ## macOS prerequisites
 
