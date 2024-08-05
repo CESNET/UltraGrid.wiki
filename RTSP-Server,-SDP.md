@@ -34,6 +34,8 @@ Client than can play the stream with either of:
     ffplay rtsp://<ip>:8554/ultragrid
     mpv --rtsp-transport=udp rtsp://<ip>:8554/ultragrid
 
+The current list of supported codecs can be obtained by `-x rtsp:help`.
+
 ## SDP
 `uv -t <vcap> -s <acap> -x sdp <receiver>`
 
@@ -49,6 +51,8 @@ UltraGrid can also use a multicast address as a receiver. In that case all recei
     sender$ uv -t <video_capture> -s <audio_capture> --protocol sdp ff02::20 # send IPv6
     
     receiver$ mpv http://93.184.216.34:8554/ug.sdp # receivers IPv4
+
+The current list of supported codecs can be obtained by `-x sdp:help`.
 
 ### Autorun
 
