@@ -66,14 +66,14 @@ It works as a very simple _session management_ - UltraGrid will send data to the
 **Note:** Avoid sending the URL over services (eg. Facebook) that deliberately open the sent links.
 
 ## Supported formats
+
 ### Audio
 - 1 channel PCMA/PCMU 8000 Hz (G.711) - `--audio-codec u-law:sample-rate=8000`
-- 1 channel PCMA/PCMU or OPUS 48000 Hz
-- 2 channel PCMA/PCMU 48000 Hz (`--audio-codec u-law --audio-capture-format channels=2`)
-
+- any other PCMA/PCMU (arbitrary number of channels or sampling frequency), the packet type will be specified in SDP
+- 1 channel Opus
 
 not working:
-- OPUS with 2 or more channels
+- MP3 or Opus with 2 or more channels
 
 may be working:
 - 1 channel OPUS with supported sampling rates (8, 12, 16, 24 and 48 kHz)
