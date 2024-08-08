@@ -68,18 +68,18 @@ It works as a very simple _session management_ - UltraGrid will send data to the
 ## Supported formats
 
 ### Audio
-- 1 channel PCMA/PCMU 8000 Hz (G.711) - `--audio-codec u-law:sample-rate=8000`
-- any other PCMA/PCMU (arbitrary number of channels or sampling frequency), the packet type will be specified in SDP
-- 1 channel Opus
 
-not working:
-- MP3 or Opus with 2 or more channels
+**working:**
+- 1 channel **PCMA**/**PCMU** 8000 Hz (**G.711**) - `--audio-codec u-law:sample-rate=8000`
+- **any** other **PCMA**/**PCMU** (arbitrary number of channels or sampling frequency), the packet type will be specified in SDP
+- 1 channel **MP3** or **Opus** (arbitrary codec-supported sampling frequency - Opus allows only 8, 12, 16, 24 and 48 kHz but the others may be resampled to the supported value)
 
-may be working:
-- 1 channel OPUS with supported sampling rates (8, 12, 16, 24 and 48 kHz)
-- multi-channel PCMA/PCMU with various sample rates
+**not** working:
+
+- **MP3** or **Opus** with **2 or more channels**
 
 ### Video
+
 **H.264** and **JPEG** are currently supported for video. H.264 is set automatically if no compression is explicitly given.
 
 For best compatibility it is recommended to turn of Intra Frame Refresh and possibly reduce the bitrate for _H.264_:
@@ -90,6 +90,6 @@ _JPEG_ encapsulation is quite rigid according to RFC 2435. Only interleaved, YUV
 
     -c GPUJPEG:interleaved
     # or
-    -c libavcodec:encoder=mpjpeg:subsampling=420   # libavcodec uses RFC-incompatible component order for 422, thus only 420 can be used
+    -c libavcodec:encoder=mjpeg:subsampling=420   # libavcodec uses RFC-incompatible component order for 422, thus only 420 can be used
 
 ### Latency considerations
