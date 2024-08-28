@@ -215,7 +215,7 @@ for more details and tutorial.
     - also current build, intended systems with older macOS versions
     (**10.12+**)
     - as the build is not notarized (possible from 10.15), you'll need to [explicitly allow the application](Media/macos-allow-unidentified.png)
-  - version **1.9.6** (20th Aug 2024) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.9.6/UltraGrid-arm64-1.9.6.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.9.6/UltraGrid-x86_64-1.9.6.dmg)
+  - version **1.9.6** (28th Aug 2024) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.9.6/UltraGrid-arm64-1.9.6.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.9.6/UltraGrid-x86_64-1.9.6.dmg)
     - requires macOS **12** for x86_64 and **14** for arm64
   - version **1.9** (13th Feb 2024) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.9/UltraGrid-arm64-1.9.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.9/UltraGrid-x86_64-1.9.dmg)
   - version **1.8** (9th Dec 2022) <https://github.com/CESNET/UltraGrid/releases/download/v1.8/UltraGrid-1.8.dmg>
@@ -234,7 +234,7 @@ for more details and tutorial.
 
 ## Latest stable release
 
-  - version **1.9.6** (released 20th Aug 2024)
+  - version **1.9.6** (released 28th Aug 2024)
     ([tar.gz](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.9.6.tar.gz),
     [zip](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.9.6.zip))
 
