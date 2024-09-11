@@ -84,13 +84,15 @@ redundant symbols per frame (25% redundancy):
 
 ## Audio
 
-_Reed-Solomon_ encoding is done separately per every audio channel so it is not always eligible, namely for the situations where there is one packet per channel (typically when the audio is compressed). It can be considered over **mult** when the audio is uncompressed and spawns multiple packets (eg. 16- or 32-bit samples from DeckLink at 24p yield 4 (2) * 2000 (samples) = 8000 (4000) bytes)). For _compressed_ audio, the audio frame usually fits one packet, so that **mult** is better choice.
+**Reed-Solomon** is generally suitable for **uncompressed** audio only. For **compressed** audio, where the audio frame usually fits one packet, is **mult** is a better choice.
 
-The contraindication is also short uncompressed audio frames (eg. captured at 60 Hz), which usually fit one packet as well.
+The encoding is done separately per every audio channel so it is not always eligible in situations, where there is one packet per channel (typically when the audio is compressed). It can be considered only when the audio _spawns multiple packets_ (eg. 16- or 32-bit samples from DeckLink at 24p yield 4 (2) * 2000 (samples) = 8000 (4000) bytes)). On the other hand the uncompressed audio frames captured at 60 Hz usually fit one packet, which is contraindication as well.
 
 Example (50% redundancy):
 
 `uv -s testcard -a bps=32 -f A:rs:160:240`
+
+Since the source packet count is generally lower (let say 3-6 pkts), it is advisable to use **higher redundancy ratios** (compared to those for video). 50 percent as in the example is generally a good starting point. 100% redundancy (eg `-f A:rs:120:240`) should protect against loss of **any 2 packets** (compared to `-f mult:2` where both "siblings" must not be lost).
 
 # LDGM
 
