@@ -12,10 +12,13 @@ available).
 
 - [General](#general)
 - [Interleaved multiplied stream](#interleaved-multiplied-stream)
-- [Reed–Solomon](#reedsolomon)
+- [Reed–Solomon](#reed%E2%80%93solomon)
+  * [Video](#video)
+  * [Audio](#audio)
 - [LDGM](#ldgm)
   * [Selecting encoding device](#selecting-encoding-device)
 
+<!-- generated with jonschlinkert/markdown-toc -->
 
 # General
 
@@ -70,12 +73,23 @@ parameters of RS directly with following syntax:
 
 `k` around 200 is recommended because neither k nor n should exceed 255.
 
-Therefore, following command causes the use of 200 symbols plus 50
+
+**Note:** as for _LDGM_, the redundancy is given on a **per frame** basis, it means that if you encounter _burst loss_ (more packets lost in a single frame than the redundancy), it won't be possible to reconstruct. So that UG reported packet loss should be taken only informatively, because it reports average values per 5 second interval.
+
+## Video
+
+For example, following command causes the use of 200 symbols plus 50
 redundant symbols per frame (25% redundancy):
 
 `uv -f rs:200:250 -t <capture> -c libavcodec:codec=H.264`
 
-**Note:** as for _LDGM_, the redundancy is given on a **per frame** basis, it means that if you encounter _burst loss_ (more packets lost in a single frame than the redundancy), it won't be possible to reconstruct. So that UG reported packet loss should be taken only informatively, because it reports average values per 5 second interval.
+## Audio
+
+_Reed-Solomon_ is done per (audio) channel so it is suitable only at **some circumstances**. It can be considered over **mult** when the audio is uncompressed and spawns multiple packets (eg. 16- or 32-bit samples from DeckLink at 24p yield 4 (2) * 2000 (samples) = 8000 (4000) bytes)). For _compressed_ audio, the audio frame usually fits one packet, so that **mult** is better choice.
+
+Example (50% redundancy):
+
+`uv -s testcard -a bps=32 -f A:rs:160:240`
 
 # LDGM
 
