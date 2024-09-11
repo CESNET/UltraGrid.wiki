@@ -1,12 +1,10 @@
 **Forward error correction** can be turned on on sender, while
-recognized automatically with receiver. All schemes can be used for
-video while first one (multiplied stream) is eligible also for audio.
+recognized automatically with receiver. LDGM scheme is unsuitable and cannot be used for audio.
 
 For **video** prefer _Reed-Solomon_ unless you have high-bitrate stream
 for which is _Reed-Solomon_ too slow. Then use LDGM, which is faster.
 
-For **audio**, interleaved multiplied stream is recommended (although Reed-Solomon is also
-available).
+For **audio**, interleaved multiplied stream is recommended for compressed audio. **Reed-Solomon** may be considered for uncompressed audio (see [below](#audio)).
 
 # Table of Contents
 
@@ -30,13 +28,14 @@ where:
 
   - optional **A** or **V** letter specifies whether FEC applies to
     audio or video. *If no prefix given, **video is assumed** (same as V).*
-  - **\<fec\>** - one of FEC schemes introduced below. For audio only
-    suitable scheme is **mult** (interleaved multipiled stream).
+  - **\<fec\>** - one of FEC schemes introduced below. For audio the
+    suitable scheme is **mult** (interleaved multiplied stream) or
+    Reed-Solomon ([uncompressed audio](#audio)).
 
 Following rules are _recommended_ for _FEC_ selection:
 
-1.  for **audio**, if FEC is needed, use prefer interleaved multiplied
-    stream (R-S is supported as well)
+1.  for **audio** use interleaved multiplied
+    stream (or R-S for [uncompressed audio](#audio))
 2.  for **video** up to the order of 1 Gbps use **Reed-Solomon**
 3.  if **Reed-Solomon** is not fast enough, use **LDGM**
 
