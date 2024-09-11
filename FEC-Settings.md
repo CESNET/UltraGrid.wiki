@@ -84,7 +84,9 @@ redundant symbols per frame (25% redundancy):
 
 ## Audio
 
-_Reed-Solomon_ is done per (audio) channel so it is suitable only at **some circumstances**. It can be considered over **mult** when the audio is uncompressed and spawns multiple packets (eg. 16- or 32-bit samples from DeckLink at 24p yield 4 (2) * 2000 (samples) = 8000 (4000) bytes)). For _compressed_ audio, the audio frame usually fits one packet, so that **mult** is better choice.
+_Reed-Solomon_ encoding is done separately per every audio channel so it is not always eligible, namely for the situations where there is one packet per channel (typically when the audio is compressed). It can be considered over **mult** when the audio is uncompressed and spawns multiple packets (eg. 16- or 32-bit samples from DeckLink at 24p yield 4 (2) * 2000 (samples) = 8000 (4000) bytes)). For _compressed_ audio, the audio frame usually fits one packet, so that **mult** is better choice.
+
+The contraindication is also short uncompressed audio frames (eg. captured at 60 Hz), which usually fit one packet as well.
 
 Example (50% redundancy):
 
