@@ -14,11 +14,23 @@
 
 ## NDI
 
-Since UltraGrid version **1.7.2**, binary builds include [NDI<sup>®</sup>](#footnotes). NDI library is dynamically loaded, therefore you need to have the NDI runtime installed:
+Since UltraGrid version **1.7.2**, binary builds include [NDI<sup>®</sup>](#footnotes). NDI library is dynamically loaded, therefore you need to have the NDI runtime installed, for **macOS** and **Windows** the simplest way is to get it together with **NDI tools**
 
-- macOS: http://new.tk/NDIRedistV5Apple
-- Windows: http://new.tk/NDIRedistV5
-- Linux - NewTek doesn't provide redistributable version so you need to download [the SDK](https://ndi.tv/sdk/#download) and follow the [installation instructions below](#ndi-linux-installation)
+- **macOS** and **Windows**: https://ndi.video/type/ndi-tools/
+- Linux - NewTek doesn't provide **NDI Tools**  so you need to download [the SDK](https://ndi.tv/sdk/#download) and follow the [installation instructions below](#ndi-linux-installation)
+
+### Firewall
+
+If a firewall is filtering the traffic, you'll need to allow the traffic.
+
+You'd need to allow following _recv_ ports (assuming that outgoing traffic is not filtered) for UltraGrid to work:
+* **Sender** (NDI display) - _TCP/5960-6000_
+* **Receiver** (NDI capture) - _UDP/5960-6000_
+* (optional) for discovery (both sides) - _UDP/5353_ (the absence can be avoided by using _extra\_ips=_ vidcap parameters)
+
+(The range for port numbers from _5960_ is somewhat arbitrary, just the single port _5960_ or few ports may be sufficient for single stream but 40 port above was chosen as a marging of safety.)
+
+(Complete listing of ports used by _NDI_ can be found [here](https://docs.ndi.video/docs/white-paper/ndi-related-network-ports).)
 
 ### Capture
 
