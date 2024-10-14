@@ -8,6 +8,7 @@ Since UltraGrid version **1.7.2**, binary builds include [NDI<sup>®</sup>](#foo
 - [Firewall](#firewall)
 - [Capture](#capture)
   * [Audio](#audio)
+  * [`extra_ips`](#extra_ips)
 - [Display](#display)
 - [NDI Linux installation](#ndi-linux-installation)
 - [Footnotes](#footnotes)
@@ -19,7 +20,7 @@ If a firewall is filtering the traffic, you'll need to allow the traffic.
 You'd need to allow following _recv_ ports (assuming that outgoing traffic is not filtered) for UltraGrid to work:
 * **Sender** (NDI display) - _TCP/5960-6000_
 * **Receiver** (NDI capture) - _UDP/5960-6000_
-* (optional) for discovery (both sides) - _UDP/5353_ (the absence can be avoided by using _extra\_ips=_ vidcap parameters)
+* (optional) for discovery (both sides) - _UDP/5353_ (the absence can be avoided by using _extra\_ips=_ vidcap parameters, see [extra_ips](#extra_ips))
 
 (The range for port numbers from _5960_ is somewhat arbitrary, just the single port _5960_ or few ports may be sufficient for single stream but 40 port above was chosen as a marging of safety.)
 
@@ -34,16 +35,18 @@ Basic usage is simply:
 The above command picks first source found on a local network and sends
 the data to the receiver.
 
-You may also specify **name** and/or **URL** (either in form *ip_addr*
+You may also specify **name** (in form "*MACHINE (source)*") and/or **URL** (either in form *ip_addr*
 or *ip_addr:port*, exact URL format may change with future NDI releases)
 to capture from, eg.:
 
     uv -t "ndi:name=HD10 (DeckLink 4K Extreme)" -c JPEG ultragrid-receiver.example.net
+    uv -t "ndi:name=uv"               # source can be specified without MACHINE
+    uv -t "ndi:name=HD10"             # vice versa - MACHINE without explicit service
     uv -t ndi:url=192.0.2.15 -c JPEG ultragrid-receiver.example.net
     uv -t ndi:url=192.0.2.15:5961 -c JPEG ultragrid-receiver.example.net
 
-(Note that the apostrophes in the first command are because the resource
-name contains spaces.)
+**Note**: the apostrophes in the first command are because the resource
+name contains spaces
 
 You can also let UltraGrid discover available **sources** on a local
 network:
@@ -51,7 +54,7 @@ network:
     uv -t ndi:help
 
 (The list doesn't need to be complete - UltraGrid waits only limited
-amount of time to response.)
+amount of time to response. If DNS-SD is not operable, see [extra_ips](#extra_ips) below.)
 
 If you want to capture including **alpha channel**, select a mode that captures _RGBA_ (alpha is currently stripped from YCbCr formats):
 
@@ -70,6 +73,17 @@ If the *NDI source* is **audio only**, it is possible to capture the
 audio with the NDI vidcap module even in the absence of video signal:
 
     uv -t ndi:name=mic -s embedded --audio-codec OPUS ultragrid-receiver.example.net   # if "mic" is audio only NDI source, no video is sent
+
+### `extra_ips`
+
+If service discovery (DNS-SD) isn't working or is filtered, you'd need to use a parameter `:extra_ips` to explicitly specify the _sender_ IP address(es) to be probed, examples:
+```
+uv -t ndi:extra_ips=10.0.1.24:help           # server listing running on 10.0.1.24
+uv -t ndi:extra_ips=10.0.1.24,10.0.1.25:help # multiple addresses can be specified as well
+uv -t ndi:extra_ips=10.0.1.24:name=uv        # capture NDI sender named "uv" send with 10.0.1.24
+```
+
+**Note:** If DNS-SD is required, in Linux _Avahi_ is required to be run for NDI DNS-SD to work.
 
 ## Display
 
