@@ -1,7 +1,9 @@
-Since UltraGrid version **1.7.2**, binary builds include [NDI<sup>®</sup>](#footnotes). NDI library is dynamically loaded, therefore you need to have the NDI runtime installed, for **macOS** and **Windows** the simplest way is to get it together with **NDI tools**
+Since UltraGrid version **1.7.2**, binary builds include [NDI<sup>®</sup>](#footnotes). NDI library is dynamically loaded, therefore you need to have the NDI runtime installed, for **macOS** and **Windows** the simplest way is to get it together with **NDI tools**:
 
 - **macOS** and **Windows**: https://ndi.video/type/ndi-tools/
 - Linux - NDI doesn't provide **NDI Tools**  so you need to download [the SDK](https://ndi.tv/sdk/#download) and follow the [installation instructions below](#ndi-linux-installation)
+
+After the installation **system reboot** is _recommended_ for the environment values to reload.
 
 ## Table of Contents
 
