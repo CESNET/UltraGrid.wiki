@@ -654,7 +654,7 @@ license. Then copy headers to system path:
 
 `sudo cp -r NDI\ SDK\ for\ Linux/include/* /usr/local/include/`  
 
-__optionally__ you can copy libraries as well for a [run-time dependency](https://github.com/CESNET/UltraGrid/wiki/Syphon,-Spout-and-NDI#ndi-linux-installation):
+__optionally__ you can copy libraries as well for a [run-time dependency](https://github.com/CESNET/UltraGrid/wiki/NDI#ndi-linux-installation):
 
 `cp -a NDI\ SDK\ for\ Linux/lib/x86_64-linux-gnu/lib* /usr/local/lib/`
 
