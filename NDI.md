@@ -24,7 +24,7 @@ You'd need to allow following _recv_ ports (assuming that outgoing traffic is no
 * **Receiver** (NDI capture) - _UDP/5960-6000_
 * (optional) for discovery (both sides) - _UDP/5353_ (for DNS-SD - its absence can be circumvented by using _extra\_ips=_ vidcap parameters, see [extra_ips](#extra_ips))
 
-(The range for port numbers from _5960_ is somewhat arbitrary, just the single port _5960_ or few ports may be sufficient for single stream but 40 port above was chosen as a marging of safety.)
+(The range for port numbers from _5960_ is somewhat arbitrary, just few ports starting with _5960_ may be sufficient for the stream but 40 port above was chosen as a margin of safety.)
 
 (Complete listing of ports used by _NDI_ can be found [here](https://docs.ndi.video/docs/white-paper/ndi-related-network-ports).)
 
