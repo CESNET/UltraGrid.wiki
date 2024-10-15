@@ -1,1 +1,1 @@
-![macOS unidentified developer warning](wiki/Media/macos-unidentified-warn.png)
+![macOS unidentified developer warning](Media/macos-unidentified-warn.png)
