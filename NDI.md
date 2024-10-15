@@ -22,7 +22,7 @@ If a firewall is filtering the traffic, you'll need to allow the traffic.
 You'd need to allow following _recv_ ports (assuming that outgoing traffic is not filtered) for UltraGrid to work:
 * **Sender** (NDI display) - _TCP/5960-6000_
 * **Receiver** (NDI capture) - _UDP/5960-6000_
-* (optional) for discovery (both sides) - _UDP/5353_ (the absence can be avoided by using _extra\_ips=_ vidcap parameters, see [extra_ips](#extra_ips))
+* (optional) for discovery (both sides) - _UDP/5353_ (for DNS-SD - its absence can be circumvented by using _extra\_ips=_ vidcap parameters, see [extra_ips](#extra_ips))
 
 (The range for port numbers from _5960_ is somewhat arbitrary, just the single port _5960_ or few ports may be sufficient for single stream but 40 port above was chosen as a marging of safety.)
 
