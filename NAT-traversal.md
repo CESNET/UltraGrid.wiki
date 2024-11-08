@@ -135,6 +135,9 @@ if the nat-helper and STUN server are running on the same ip and standard ports 
 
 Note that this technique works only if the NAT used preserves the <internal port>:<external port> mapping between connections to other addresses.
 
+Sometimes, IPv6 or having multiple network interfaces/addresses can cause the client to not generate the required candidate addresses. When this happens you can see the remote client name in the log output, but no connection is made. To work around this you should specify the local address of the interface that should be used for the connection with the ``:bind_ip=<ip address>`` option.
+
+
 Another option is to host a relay/translator on some third party host with public IP address. To realize such a scenario, you can use [reflectors](Reflector-settings "wikilink").
 One of techniques bellow may also be used.
 
