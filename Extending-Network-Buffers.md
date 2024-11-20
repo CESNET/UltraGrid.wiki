@@ -12,7 +12,7 @@ For streams using bandwidth up to tens or hundreds of Mbps, the information belo
 
 You can extend maximal network buffer sizes by doing following steps:
 
-1. add the following text to file `/etc/sysctl.conf` (create file if not present):
+1. add the following text to file `/etc/sysctl.d/60-ultragrid.conf` (create file if not present):
 
     ````
     # Extended network buffers for UltraGrid
@@ -20,7 +20,7 @@ You can extend maximal network buffer sizes by doing following steps:
     net.core.rmem_max=72990720   # suitable for uncompressed 8K
     ````
 
-2. after the file is edited, run `sudo sysctl -p` to apply the changes
+2. after the file is edited, run `sudo sysctl -p /etc/sysctl.d/60-ultragrid.conf` to apply the changes
 
 3. you can check current values by running `sysctl net.core.wmem_max` (and similarly for _rmem_max_)
 
