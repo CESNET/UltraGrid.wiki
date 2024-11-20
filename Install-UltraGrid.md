@@ -103,6 +103,7 @@ without needing a superuser permissions. Available versions for
 
   - **continuous** -
     [UltraGrid-continuous-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage)
+     - **alternative** version compiled against glibc 2.17 - [UltraGrid-alt-glibc2.17-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage)
   - version **1.9.8** -
     [UltraGrid-1.9.8-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.9.8/UltraGrid-1.9.8-x86_64.AppImage)
   - version **1.9** -
