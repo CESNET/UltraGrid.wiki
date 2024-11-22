@@ -12,6 +12,7 @@ On this page there is an incomplete list of example device usage.
       - [Capture](#capture)
       - [Display](#display)
   * [DeckLink](#decklink)
+    * [DeckLink IP](#decklink-ip)
     * [Synchronous A/V output](#synchronous-av-output)
   * [File](#file)
   * [Screen Capture](#screen-capture)
@@ -147,6 +148,27 @@ There are plenty of other options that may be used, see:
 
 `uv -t decklink:help`  
 `uv -d decklink:help`
+
+## DeckLink IP
+
+For SMPTE 2110 DeckLink devices, you can specify the _Ethernet_ as the connection:
+
+`uv -t decklink:conn=Ethernet`
+
+Additionally you may need to set configuration values like the IP address. This can be changed either with Blackmagic's _BlackmagicDesktopVideoSetup_ tool or directly with UltraGrid:
+
+`uv -d 'decklink:nsip=10.0.0.3:nssm=255.255.255.0:nsgw=10.0.0.1:noaa=239.255.194.26\:16384:noav=239.255.194.26\:163888`
+
+(as for other options set by UG, the values are set run-time only)
+
+You can list some options by:
+
+`uv -d decklink:help=FourCC`
+
+You could also need the NMOS controller, see this references:
+- <https://github.com/rhastie/easy-nmos>
+- <https://support.medialooks.com/hc/en-us/articles/14682754679058-Blackmagic-Design-SMPTE-ST-2110-How-to-configure>
+
 
 ### Synchronous A/V output
 
