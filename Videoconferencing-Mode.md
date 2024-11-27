@@ -11,6 +11,8 @@ See also [[Multipoint Setup]] if you want to omit mixing and run the multipoint 
 - [Video Mixer](#video-mixer)
   * [Control Port](#control-port)
 - [Audio Mixer](#audio-mixer)
+  * [Passive Participants](#passive-participants)
+  * [Sender Selection](#sender-selection)
 - [Example Use Case](#example-use-case)
 - [A/V combined (reflector hd-rum-av)](#av-combined-reflector-hd-rum-av)
 - [See also](#see-also)
@@ -83,6 +85,36 @@ Notes:
 	for the UltraGrid instance that is part of the conference (**not** the mixer!).
 
 3. you can use `--param low-latency-audio` to improve the **latency** (but double check if the audio is stable in this case)
+
+### Passive Participants
+
+Passive participants can join the conference by using _passive_ pseudo-capture, eg.:
+
+    $ uv -s passive -r portaudio <mixer>
+
+### Sender Selection
+
+The mixer can be restricted to a single sender by the message over control
+socket to **audio.receiver.data**. Assuming that the mixer was run with
+`--control-port 8888`:
+
+    # restrict to stream from 10.0.1.111:54181
+    mixer$ echo 'audio.receiver.data restrict 10.0.1.111:54181' | nc localhost 8888
+
+    # if the command on 10.0.1.111 is run with: -P 5004:5004:6000:5006
+    mixer$ echo 'audio.receiver.data restrict 10.0.1.111:6000' | nc localhost 8888
+
+    # IPv6, including link-local addresses are supported as well, eg.:
+    mixer$ echo 'audio.receiver.data restrict [100::1234:5678]:6000' | nc localhost 8888
+    mixer$ echo 'audio.receiver.data restrict [fe80::111%p7p1.54]:55754' | nc localhost 8888
+
+    # to return back to normal operation (mixing all /active/ participants, issue):
+    mixer$ echo 'audio.receiver.data restrict flush' | busybox nc localhost 8888
+
+    # "help" is understood as well (prints to UltraGrid terminal):
+    mixer$ echo 'audio.receiver.data help' | busybox nc localhost 8888
+
+Currently it is possible to restrict to just one sender (or mix all together normally).
 
 ## Example Use Case
 In this use case will be presented case with 3 parties **A**, **B** and **C**. Mixers will be running on **A** - without that it will be easier because you won't need to fiddle with ports:
