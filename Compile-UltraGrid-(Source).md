@@ -141,7 +141,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | [BitFlow](#bitflow) | BitFlow SDK | | | | yes        |
 | [Bluefish444](#bluefish-444) | bluefish444 SDK | | | | yes        |
 | [Cineform](#cineform) | Cineform SDK  | uuid-dev (dependency) |              | Requires cmake, ossp-uuid (Mac, Homebrew)  | no |
-| Comprimato J2K | [UltraJ2K](https://comprimato.com/products/comprimato-jpeg2000) | | | expects libs/headers in common path | yes |
+| Comprimato J2K | [UltraJ2K](https://comprimato.com/products/comprimato-jpeg2000) | | | expects libs/headers in common path⁴ | yes |
 | [Conference](#conference) | OpenCV | libopencv-dev | opencl-devel |     | no         |
 | CUDA DXT | CUDA | nvidia-cuda-toolkit | | | |
 | DVS | DVS SDK | | | | yes        |
@@ -153,7 +153,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | JACK transport | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
 | JPEG to DXT | CUDA libgpujpeg | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories) | | | |
 | [Libavcodec](#libavcodec) | libavcodec libavutil | libavcodec-dev libavutil-dev | ffmpeg-devel | | |
-| [NDI](Compile-UltraGrid-\(Source\)#ndi "wikilink") | [NDI SDK](https://www.newtek.com/ndi/sdk/) headers | | | expects headers in common path | yes |
+| [NDI](Compile-UltraGrid-\(Source\)#ndi "wikilink") | [NDI SDK](https://www.newtek.com/ndi/sdk/) headers | | | expects headers in common path⁴ | yes |
 | OpenSSL \| wolfSSL | crypto (OpenSSL) \| wolfssl | libssl-dev \| wolfssl-dev | openssl-devel | | |
 | [Portaudio](#portaudio) | portaudio-2.0 | portaudio19-dev | portaudio-devel | | |
 | Qt GUI | Qt5 \| Qt6 | qtbase5-dev \| qt6-base-dev | qt5-qtbase-devel | | |
@@ -182,6 +182,8 @@ It is recommended that whenever you modify an environment variable, you may add 
 yourself.
 
 **³** Soxr/SpeexDSP is very **recommended** if using audio (otherwise resampling won't work)
+
+**⁴** eg. libs in _/usr/local/lib_, headers _/usr/local/include_ (or in _/usr/{include,lib}_ directly). Alternatively the path for libs can be added to environment variable `LIBRARY_PATH` and headers to `CPATH`.
 
 ## AJA
 
