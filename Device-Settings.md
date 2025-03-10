@@ -51,6 +51,28 @@ works. However the following:
 
 **doesn't** work.
 
+**Note:** The PortAudio library shipped in UltraGrid builds doesn't contain the _ASIO_ backend
+for licensing reasons so you need to replace the _libportaudio.dll_ with ASIO-enabled PortAudil
+build by yourself. PortAudio build instructions:
+
+<details>
+You can build the library either using MSVC or using MinGW (the later one is slightly recommended):
+<ol>
+<li>MinGW (MSYS2):<br>
+<code>cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DPA_USE_ASIO=ON -DPA_BUILD_SHARED_LIBS=ON &lt;path_to_PA&gt;</code><br>
+<code>cmake --build . --parallel 4</code>
+</li>
+<li>MSVC:<br>
+<code>"C:\Program Files\CMake\bin\cmake.exe" -DPA_USE_ASIO=ON -DPA_BUILD_SHARED_LIBS=ON &lt;path_to_PA&gt;</code><br>
+<code>"C:\Program Files\CMake\bin\cmake.exe" --build . --parallel 4 --config Release</code><br>
+<code>move "Release\portaudio.dll" libportaudio.dll</code><br>
+</li>
+
+Then copy the produced _libportaudio.dll_ to the UltraGrid directory replacing
+the already present dll. ASIO should be supported by PortAudio module from now on.
+
+</details>
+
 # Video
 
 ## AJA
