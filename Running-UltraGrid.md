@@ -39,7 +39,7 @@ use whole path to the binary inside the bundle:
     ./uv-qt.app/Contents/MacOS/uv
 
 Path may be '.' (a dot) only or any absolute/relative
-path to the bundle (_Disk Images_ are usually mounted in `Volumes`) .
+path to the bundle (_Disk Images_ are usually mounted in `Volumes`) . See also [[macOS allow unidentified developer]] if running the **alternative build**.
 
 To run an **AppImage** on Linux, make sure you [make it
 executable](Install-UltraGrid#AppImage "wikilink"). Then you can run it:
@@ -264,11 +264,11 @@ pass the path with *--with-uv* parameter:
     $ gui/QT/uv-qt --with-uv bin/uv
     $ gui/QT/uv-qt.app/Contents/MacOS/uv-qt --with-uv bin/uv   # in macOS
 
-If running via a **OS GUI** (a file manager), you will perhaps invoke
+If running via the **Finder** (file manager), you will perhaps invoke
 the *UltraGrid GUI* as usual (by double-clicking etc.). This requires
 either officially distributed UltraGrid, or refer to
 [bundling](Compile-UltraGrid-\(Source\)#bundling "wikilink") for
-homemade builds.
+homemade builds. For **alternative build** you may also need the [[macOS allow unidentified developer]].
 
 ### UltraGrid GUI Usage
 
