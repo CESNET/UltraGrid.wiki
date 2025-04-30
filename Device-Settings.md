@@ -14,6 +14,7 @@ On this page there is an incomplete list of example device usage.
   * [DeckLink](#decklink)
     * [DeckLink IP](#decklink-ip)
     * [Synchronous A/V output](#synchronous-av-output)
+  * [DELTACAST](#deltacast)
   * [File](#file)
   * [Screen Capture](#screen-capture)
   * [Webcam](#webcam)
@@ -218,6 +219,18 @@ can help if sender clock is faster, **b** in the opposite case).
 
 **Note:** The synchronized mode adds additional latency - additional 100
 ms might be approximately the expected value with default settings.
+
+## DELTACAST
+
+### Switchable bidirectional channels
+
+Some DELTACAST SDI devices support switchable bidirectional channels. Its availability
+can be shown with `-t deltacast:fullhelp`. If present, the ratio between RX and TX
+channels can be set. If required to set, UltraGrid contains a option `:ch_layout`
+in a format "**&lt;Rx&gt;&lt;Tx&gt;**", eg.:
+- 80 - 8 Rx channels, none Tx
+- 17 - 1 Rx channels, 7 Tx
+- 04 - no Rx channel, 4 Tx (for a 4 channel device)
 
 ## File
 
