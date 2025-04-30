@@ -365,37 +365,22 @@ For CUDA-accelerated OpenCV build, follow instructions
 
 ## DELTACAST
 
-### Linux and Windows
+Drivers can be freely obtained from [here](https://www.deltacast.tv/support/download-center) (the **Redist** packages).
+
+### Linux
+
+- install the Redist package from DELTACAST download path (above)
+- download also SDK, extract it and copy the headers from `include/videomaster` to `/usr/local/include`
+- set `/usr/local/include` to _CPATH_
+
+### Windows
+
+See also _install\_deltacast_ function in [CI script](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/Windows/prepare_msys.sh).
 
   - download SDK from [DELTACAST download
     center](http://www.deltacast.tv/support/download-center)
-  - extract it to directory of your choice, eg. *$HOME/VideoMasterHD*
-  - install libraries:
-
-        for n in $HOME/VideoMasterHD/Library/*; do
-            make -C $n/x64 install
-        done
-
-  - install drivers:
-
-        # for HDMI devices and newer SDI devices, or select X400
-        make -C $HOME/VideoMasterHD/Drivers/X300/x64
-        make -C $HOME/VideoMasterHD/Drivers/X300/x64 install
-
-    **Note:** Drivers for Windows can be freely obtained from [here](https://www.deltacast.tv/support/download-center) without need of SDK.
-
-  - finally, let UltraGrid know where is the SDK, you can do it this
-    way:
-
-        export DELTACAST_DIRECTORY=$HOME/VideoMasterHD
-
-  - then, you can configure UltraGrid and DELTACAST support should be
-    detected automatically
-
-#### DKMS
-
-In *Linux* you may wish to [ create a DKMS](DELTACAST_DKMS "wikilink")
-to allow automatical drivers build with new kernels.
+  - copy _DLLs_ to `/usr/local/bin/` and _headers_ to `/usr/local/include/`
+  - set `CPATH` and `LIBRARY_PATH` to `/usr/local/..` paths if not already done
 
 ### OS X
 
