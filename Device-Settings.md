@@ -229,8 +229,8 @@ can be shown with `-t deltacast:fullhelp`. If present, the ratio between RX and 
 channels can be set. If required to set, UltraGrid contains a option `:ch_layout`
 in a format "**&lt;Rx&gt;&lt;Tx&gt;**", eg.:
 - 80 - 8 Rx channels, none Tx
-- 17 - 1 Rx channels, 7 Tx
-- 04 - no Rx channel, 4 Tx (for a 4 channel device)
+- 17 - 1 Rx channel, 7 Tx
+- 04 - no Rx channel, 4 Tx (device with 4 channels)
 
 ## File
 
