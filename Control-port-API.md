@@ -91,11 +91,11 @@ See [[below | Control port API#statistics-and-events]].
 
 Compression can be changed with:
 
-`compresss <new_compression>`
+`compress <new_compression>`
 
 eg.:
 
-`compresss libavcodec:encoder=libx264:bitrate=10M`
+`compress libavcodec:encoder=libx264:bitrate=10M`
 
 ### FEC change
 
