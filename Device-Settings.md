@@ -53,8 +53,8 @@ works. However the following:
 **doesn't** work.
 
 **Note:** The PortAudio library shipped in UltraGrid builds doesn't contain the _ASIO_ backend
-for licensing reasons so you need to replace the _libportaudio.dll_ with ASIO-enabled PortAudil
-build by yourself. PortAudio build instructions:
+for licensing reasons so you need to replace the _libportaudio.dll_ with ASIO-enabled PortAudio
+build by yourself. PortAudio build instructions (cmake will automatically download the ASIO SDK):
 
 <details>
 You can build the library either using MSVC or using MinGW (the later one is slightly recommended):
