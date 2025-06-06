@@ -7,7 +7,7 @@ Additionally you may need to set configuration values like the IP address. This 
     uv -d "decklink:DHCP=no:nsip=10.0.0.3:nssm=255.255.255.0:nsgw=10.0.0.1:\
     noaa=239.255.194.26\:16384:noav=239.255.194.26\:163888"
 
-As for other options set by UG, the values are set run-time only; the "-quotation is necessary here to retain escaped colon in `\:`.
+As for other options set by UG, the values are set run-time only; the "-quotation is necessary here to retain escaped colon in `\:` between multicast address and port.
 
 You can list some options by:
 
