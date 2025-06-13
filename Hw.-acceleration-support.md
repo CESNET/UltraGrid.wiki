@@ -28,8 +28,8 @@ If not stated otherwise, encode/decode with H.264 and HEVC was tested in the set
 | RX 580  |  Arch 10/2023   | VA-API | [ac110f1](https://github.com/CESNET/UltraGrid/commit/ac110f1b49a15a326f53e6fac2a8b8300380cebc)    | works⁵ |
 | RX 7600 |  Arch 10/2023   | VA-API | 1.8.5      | encode works |
 | RX 7600 |  Arch 10/2023   | VA-API | [ac110f1](https://github.com/CESNET/UltraGrid/commit/ac110f1b49a15a326f53e6fac2a8b8300380cebc) | works 
-| RX 7600 |  Arch 20250613  | AMF⁴ | [3c16751b](https://github.com/CESNET/UltraGrid/commit/3c16751ba1b9dda8f7868d3f66bc1d4b337c476b) | H.264/HEVC/AV1 encode works |
-| RX 7600 |  Arch 20250613  | Vulkan | [3c16751b](https://github.com/CESNET/UltraGrid/commit/3c16751ba1b9dda8f7868d3f66bc1d4b337c476b) | H.264/HEVC encode works |
+| RX 7600 |  Arch 20250613  | AMF⁴   | [7d53ff95](https://github.com/CESNET/UltraGrid/commit/7d53ff95c4df495a58d58de33db74540639bd004) | H.264/HEVC/AV1 encode works |
+| RX 7600 |  Arch 20250613  | Vulkan | [7d53ff95](https://github.com/CESNET/UltraGrid/commit/7d53ff95c4df495a58d58de33db74540639bd004) | H.264/HEVC encode works |
 
 
 ¹ encoded stream _H.264_ was not decodable until amdgpu-pro-19.20-812932-ubuntu-18.04 and kernel 5.0.0-17-generic installed, _HEVC_ broken
