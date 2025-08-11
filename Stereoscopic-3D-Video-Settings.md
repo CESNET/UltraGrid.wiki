@@ -5,6 +5,7 @@ UltraGrid supports multiple modes and there are two options to capture (provided
 ## Table of Contents
 
    * [Using single 3D-aware card](#using-single-3d-aware-card)
+   * [Temporarily altered 3D](#temporarily-altered-3d)
    * [Using multiple cards](#using-multiple-cards)
       * [Sending](#sending)
          * [Testcard](#testcard)
@@ -44,6 +45,34 @@ If using **HDMI** output, also packing can be specified:
 uv -d decklink:3D:HDMI3DPacking=SideBySideHalfLineByLine
 uv -d decklink:fullhelp # to see full list of packings
 ```
+
+## Temporarily altered 3D
+
+In this mode left and right eye alter temporarily as described by [here](https://ffmpeg.org/doxygen/7.0/group__lavu__video__stereo3d.html#gga12fe9672eeaeb8980960faa96d2fcee6aa23e3e6b40107100e62fa16ea536aa07):
+```
+ frame0   frame1   frame2   ...
+LLLLLLLL RRRRRRRR LLLLLLLL
+LLLLLLLL RRRRRRRR LLLLLLLL
+LLLLLLLL RRRRRRRR LLLLLLLL
+...      ...      ...
+```
+
+This mode can be used by UltraGrid in following way:
+```
+sender$ uv -F temporal_3d -t <vcapture> -c <compression> <receiver>
+receiver$ uv -p temporal_3d -d <display> <sender>
+```
+(so _temporal\_3d_ on both ends, on sender as a capture-filter, on the receiver as a video postprocessor)
+
+Notes:
+1. it is random whether first is acquired left or right eye; so it must be tweaked either on device or by restarting UG
+2. once started, the order (left-right) of the frames should be preserved
+3. in case of insufficient performance, an option `:nodelay` may be used for the _receiver_ video postprocess (so `-p temporal_3d:nodelay`)
+
+Basically using _temporal\_3d_ preprocess+postprocess solves 2 things:
+
+1. _inter-frame_ compression codecs: both eyes have its own compression context
+2. frame order: once left-right order is set, it won't change during the transmission eg. due lost frame in network transmission
 
 ## Using multiple cards
 
