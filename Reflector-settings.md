@@ -7,7 +7,7 @@ UltraGrid is bundled with a packet reflector. There are multiple flavors of refl
 
    a superset of **hd-rum** in terms of features (it supports packet retransmit as well) but has extensive dependencies (basically the same as UltraGrid).
 
-- **hd-rum-av**
+- **hd-rum-av.sh**
 
    a **wrapper** around **hd-rum-transcode** which respawns 2 instances to handle both _audio_ and _video_. The control is similar to hd-rum-transcode; special modes are supported as well (conference, server mode).
 
