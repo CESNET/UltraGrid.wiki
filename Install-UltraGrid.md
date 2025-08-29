@@ -137,27 +137,27 @@ If you see something like this:
 
 That means that your distribution is no longer supported with binary builds (but you might still be able to compile UltraGrid from sources!)
 
-Latest continuous and stable AppImage (related to the date of testing) is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with (last checked 2024-04-10 if not stated otherwise):
+Latest continuous and stable AppImage (related to the date of testing) is **compatible** (tested - testcard+libavcodec+SDL2, GUI) with (last checked 2024-08-29):
 
-  - **Alma** Linux 9.4<sup>[1]</sup>, **Rocky** Linux 9.4<sup>[1]</sup>
+  - **Alma** Linux 10<sup>[1]</sup>
   - **Arch Linux**
-  - **Debian** 11, 12
-  - **Fedora** 39
+  - **Debian** 12, 13
+  - **Fedora** 42
   - **openSUSE** Tumbleweed, Leap 15.6
-  - **Ubuntu** 20.04<sup>[1]</sup>, 22.04, 23.10, 24.04<sup>[1]</sup>
+  - **Ubuntu** 22.04, 24.04, 25.04<sup>[1]</sup>
 
-<sup>[1]</sup> tested 2024-07-18
+<sup>[1]</sup> release _1.9.11_ has some troubles with lavc; _continuous_ OK
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested.
 
 Neither current version runs on:
 
   - **Alpine** Linux
-  - **CentOS** 7, **Alma/Centos/Rocky** Linux 8.x ([alternative builds](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) work)
-  - **Debian** 10 (the above alternative build should work)
-  - in general _any_ distribution with _glibc < 2.31_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch))
+  - **CentOS** 7, **Alma/Centos/Rocky** Linux 8.x and 9.x ([alternative builds](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) work)
+  - **Debian** 10, 11 (the above alternative build should work)
+  - in general _any_ distribution with _glibc < 2.35_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch))
 
-The occasionally rebuild [alternative AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) is built with **CentOS 7** and requires at least _glibc_ 2.17
+The occasionally rebuild [alternative AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) is built with **CentOS 7** and requires at least _glibc_ 2.17.
 
 #### ARM
 
