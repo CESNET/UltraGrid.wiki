@@ -153,7 +153,7 @@ For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relati
 Neither current version runs on:
 
   - **Alpine** Linux
-  - **CentOS** 7, **Alma/Centos/Rocky** Linux 8.x and 9.x ([alternative builds](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) work)
+  - **CentOS** 7 and 8, **Alma/Rocky** Linux 8.x and 9.x ([alternative builds](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) work)
   - **Debian** 10, 11 (the above alternative build should work)
   - in general _any_ distribution with _glibc < 2.35_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch))
 
