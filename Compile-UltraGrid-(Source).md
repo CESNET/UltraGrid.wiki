@@ -131,7 +131,9 @@ and of course if you are cloning from GIT:
 
 This section lists dependencies for **optional** UltraGrid modules and instructions how to install that dependencies and configure UltraGrid. When content with the selection, continue to [Compile section](#compiling-ultragrid).
 
-It is recommended that whenever you modify an environment variable, you may add the appropriate `export` command also to your shell initializiton file (eg. *.bashrc*) to make it persist for further shell sessions.
+It is recommended that, whenever you modify an environment variable, you may add the appropriate `export` command also to your shell initializiton file (eg. *.bashrc*) to make it persist for further shell sessions.
+
+_Not all_ modules are listed, also dependencies for some modules are straightforward, like _fluidsynth_ (module name matching the library dependency).
 
 | Module | Required libraries¹ | Ubuntu packages | Fedora packages | Notes | Non-free² |
 | ------ | ------------------ | --------------- | --------------- | ----- | ---------- |
@@ -164,7 +166,7 @@ It is recommended that whenever you modify an environment variable, you may add 
 | SDP/HTTP transport | [EmbeddableWebServer.h](https://github.com/hellerf/EmbeddableWebServer/blob/master/EmbeddableWebServer.h) | | | | | no
 | scale | gl | libgl1-mesa-dev | | | |
 | screen | none (macOS,Win) x11 \| pipewire (Linux) | libx11-dev \| libpipewire-dev | | | |
-| SDL | sdl2 | libsdl2-dev | SDL2-devel | | |
+| SDL | sdl2 \| sdl3 | libsdl2-dev\| libsdl3-dev | SDL2-devel \| SDL3-devel | | no |
 | Soxr | soxr | libsoxr-dev | soxr-devel | for audio resampling³ | no |
 | SpeexDSP | speexdsp | libspeexdsp-dev | speexdsp-devel | -"- | no |
 | [SPOUT](#spout) | | | | | |
