@@ -142,7 +142,7 @@ _Not all_ modules are listed, also dependencies for some modules are straightfor
 | avfoundation | AV Foundation Kit Framework (preinstalled in OS X) | | | | |
 | [BitFlow](#bitflow) | BitFlow SDK | | | | yes        |
 | [Bluefish444](#bluefish-444) | bluefish444 SDK | | | | yes        |
-| [Cineform](#cineform) | Cineform SDK  | uuid-dev (dependency) |              | Requires cmake, ossp-uuid (Mac, Homebrew)  | no |
+| [Cineform](#cineform) | Cineform SDK \| libcineform | uuid-dev (dependency) |              | Requires cmake, ossp-uuid (Mac, Homebrew)  | no |
 | Comprimato J2K | [UltraJ2K](https://comprimato.com/products/comprimato-jpeg2000) | | | expects libs/headers in common path⁴ | yes |
 | [Conference](#conference) | OpenCV | libopencv-dev | opencl-devel |     | no         |
 | CUDA DXT | CUDA | nvidia-cuda-toolkit | | | |
@@ -284,6 +284,12 @@ BlueFish cards.
 First you need to clone Cineform:
 
 `git clone https://github.com/gopro/cineform-sdk`
+
+Alternatively you can use libcineform fork:
+
+`git clone https://github.com/emericg/libcineform`
+
+which fixes [problems with incorrect library name in .pc file](https://github.com/CESNET/UltraGrid/issues/462) (or you can apply [this patch](https://raw.githubusercontent.com/CESNET/UltraGrid/refs/heads/master/.github/scripts/0001-CMakeList.txt-remove-output-lib-name-force-UNIX.patch) in the official Git repo).
 
 ### Linux & macOS
 
