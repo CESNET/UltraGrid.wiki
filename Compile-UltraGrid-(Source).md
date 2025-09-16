@@ -289,7 +289,7 @@ Alternatively you can use libcineform fork:
 
 `git clone https://github.com/emericg/libcineform`
 
-which fixes [problems with incorrect library name in .pc file](https://github.com/CESNET/UltraGrid/issues/462) (or you can apply [this patch](https://raw.githubusercontent.com/CESNET/UltraGrid/refs/heads/master/.github/scripts/0001-CMakeList.txt-remove-output-lib-name-force-UNIX.patch) in the official Git repo).
+which fixes [problems with incorrect library name in .pc file](https://github.com/CESNET/UltraGrid/issues/462) (or you can apply [this patch](https://raw.githubusercontent.com/CESNET/UltraGrid/refs/heads/master/.github/scripts/0001-CMakeList.txt-remove-output-lib-name-force-UNIX.patch) in the CineForm SDK repo).
 
 ### Linux & macOS
 
