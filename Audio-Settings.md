@@ -7,6 +7,7 @@
 - [Using echo-cancelling microphones (Chat 150)](#using-echo-cancelling-microphones-chat-150)
 - [Multi-channel setup](#multi-channel-setup)
 - [JACK transport](#jack-transport)
+- [AES67](#aes67)
 - [Echo cancellation](#echo-cancellation)
   * [Echo cancellation through Pulseaudio](#echo-cancellation-through-pulseaudio)
 - [Loopback](#loopback)
@@ -213,6 +214,22 @@ Usage:
   via JACK (eg. netjack) and passes it to quicktime driver
 
       uv -d quicktime:65561 -r embedded -j pi[=system:caputre]
+
+## AES67
+
+You can receive AES67 on local network.
+
+Usage:
+- Receiver
+
+If there are multiple sessions or multiple streams within a session present, you can select a specific one
+using the `sess=<hash>` and `stream=<stream index>` parameters.
+
+
+    uv -s aes67:if=<network_interface>
+
+**Note:** On Windows the network interface is identified by an index number, which can be obtained by running the
+`route print` command and looking at the Interface List.
 
 ## Echo cancellation
 
