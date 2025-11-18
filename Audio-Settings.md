@@ -22,6 +22,7 @@ Currently you can choose following capture/playback devices:
   - **alsa** - use Advanced Linux Sound Architecture (ALSA)
   - **coreaudio** - use Core Audio (macOS)
   - **wasapi** - use WASAPI (Windows)
+  - **pipewire** - use Pipewire (Linux)
 
 Further 3 devices are used to capture/playback audio with device
 currently used for video. Therefore, **-d \<device\>** option always
