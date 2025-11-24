@@ -144,9 +144,9 @@ Latest continuous (related to the date of testing) and AppImage v1.10 is **compa
   - **Debian** 12, 13
   - **Fedora** 43
   - **openSUSE** Tumbleweed
-  - **Ubuntu** 22.04, 24.04, 25.10 **[1]**
+  - **Ubuntu** 22.04, 24.04, 25.10 <sup>**[1]**</sup>
 
-**[1]** Ubuntu 25.10 requires installation of libopengl0 for the GUI.
+<sup>**[1]**</sup> Ubuntu 25.10 requires installation of libopengl0 for the GUI.
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested. All distributions except Arch Linux are tested using a live medium (most common version used if multiple options, eg. _KDE_ for openSUSE).
 
