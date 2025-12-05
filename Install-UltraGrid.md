@@ -139,16 +139,14 @@ If you see something like this:
 
 That means that your distribution is no longer supported with binary builds (but you might still be able to compile UltraGrid from sources!)
 
-Latest continuous (related to the date of testing) and AppImage v1.10 is **compatible** (tested - testcard+libavcodec+SDL, GUI) with (last checked 2025-11-21):
+Latest continuous (related to the date of testing) and AppImage v1.10.1 is **compatible** (tested - testcard+libavcodec+SDL, GUI) with (last checked 2025-12-05):
 
   - **Alma** Linux 10
   - **Arch Linux**
   - **Debian** 12, 13
   - **Fedora** 43
   - **openSUSE** Tumbleweed
-  - **Ubuntu** 22.04, 24.04, 25.10 <sup>**[1]**</sup>
-
-<sup>**[1]**</sup> Ubuntu 25.10 requires installation of libopengl0 for the GUI.
+  - **Ubuntu** 22.04, 24.04, 25.10
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested. All distributions except Arch Linux are tested using a live medium (most common version used if multiple options, eg. _KDE_ for openSUSE).
 
