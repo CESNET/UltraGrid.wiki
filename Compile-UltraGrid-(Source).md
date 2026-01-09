@@ -59,11 +59,11 @@ to autoconf run smoothly. Place it to
 
 Following command is recommended to install needed dependencies inside *MSYS2*:
 
-    pacman -Sy autoconf automake make $MINGW_PACKAGE_PREFIX-toolchain pkgconf
+    pacman -Sy autoconf automake make $MINGW_PACKAGE_PREFIX-toolchain $MINGW_PACKAGE_PREFIX-pkgconf
 
 **Note**: The whole toolchain is not necessary, you may come along with only `mingw-w64-clang-x86_64-clang` and `mingw-w64-clang-x86_64-winpthreads` for _clang64_ environment.
 
-Only [MSYS2 environments](https://www.msys2.org/docs/environments/) using UCRT are supported, clang64 is highly recommended and it seems that is only way to compile now (gcc/ucrt64 build seem to be broken).
+Only [MSYS2 environments](https://www.msys2.org/docs/environments/) using UCRT are supported, clang64 is recommended for better compatibility.
 
 ### Building libraries
 
