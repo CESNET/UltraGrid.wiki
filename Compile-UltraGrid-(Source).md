@@ -150,7 +150,7 @@ _Not all_ modules are listed, also dependencies for some modules are straightfor
 | CUDA DXT | CUDA | nvidia-cuda-toolkit | | | |
 | DVS | DVS SDK | | | | yes        |
 | DeckLink | _none_ | | |  | |
-| [DELTACAST](#deltacast) | VideoMasterHD SDK | | | | yes        |
+| [DELTACAST](#deltacast) | VideoMaster SDK | | | | yes        |
 | GL | glew GLFW gl | libglew-dev libgl1-mesa-dev libglfw3-dev                              | mesa-libGL-devel glfw-devel glew-devel | | no |
 | [GPUJPEG](#gpujpeg) | libgpujpeg | | | | |
 | JACK audio driver | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
@@ -375,28 +375,14 @@ For CUDA-accelerated OpenCV build, follow instructions
 
 ## DELTACAST
 
-Drivers can be freely obtained from [here](https://www.deltacast.tv/support/download-center) (the **Redist** packages).
+### Running
 
-### Linux
+Drivers can be freely obtained from [here](https://www.deltacast.tv/support/download-center) (the **Redist** packages) if UltraGrid is already
+built with DELTACAST support ([official releases](https://github.com/CESNET/UltraGrid/releases/) build DELTACAST for macOS and Windows).
 
-- install the Redist package from DELTACAST download path (above)
-- download also SDK, extract it and copy the headers from `include/videomaster` to `/usr/local/include`
-- set `/usr/local/include` to _CPATH_
+### Build
 
-### Windows
-
-See also _install\_deltacast_ function in [CI script](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/Windows/prepare_msys.sh).
-
-  - download SDK from [DELTACAST download
-    center](http://www.deltacast.tv/support/download-center)
-  - copy _DLLs_ to `/usr/local/bin/` and _headers_ to `/usr/local/include/`
-  - set `CPATH` and `LIBRARY_PATH` to `/usr/local/..` paths if not already done
-
-### OS X
-
-Install VideoMasterHD SDK downloaded from DELTACAST download center.
-UltraGrid should recognize the framework and add support for DELTACAST
-automatically.
+Download VideoMaster SDK from [DELTACAST download center](http://www.deltacast.tv/support/download-center). Prefer using the OS package/installer and install it to the system. UltraGrid should then locate the SDK automatically. If not possible use the installer and archive must be used, either set the _DELTACAST_DIRECTORY_ path to the extracted archive or copy the headers/libs to system paths or paths specified by _CPATH_ and _LIBRARY_PATH_.
 
 ## GPUJPEG
 
