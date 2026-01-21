@@ -103,7 +103,7 @@ without needing a superuser permissions. Available versions for
 
   - **continuous** -
     [UltraGrid-continuous-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage)
-     - **alternative** builds, eg. compiled against glibc 2.17 or supporting Kepler GPUs for **nvenc** can be obtained [here](https://frakira.fi.muni.cz/~xpulec/ug-alt-builds/).
+     - **alternative** builds, eg. compiled against glibc 2.17 or supporting Kepler GPUs for **nvenc** can be obtained [here](https://ces.net/UltraGridAltBuilds).
   - version **1.10.2** -
     [UltraGrid-1.10.2-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.10.2/UltraGrid-1.10.2-x86_64.AppImage)
   - version **1.10** -
