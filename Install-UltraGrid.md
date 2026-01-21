@@ -212,7 +212,7 @@ for more details and tutorial.
   - **continuous build**
     [arm64](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-arm64.dmg)
     | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.dmg)
-    - most recent build, requires macOS at least **13** for x86_64 and **14** for arm64
+    - most recent build, requires macOS at least **15** for x86_64 and **14** for arm64
   - **alternative build**
     [UltraGrid-nightly-alt.dmg](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-nightly-alt.dmg)
     - also current build, intended systems with older macOS versions
