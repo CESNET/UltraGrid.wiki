@@ -616,12 +616,12 @@ configured with following option:
 
 ## SPOUT
 
-For SPOUT you will need [SPOUT](https://spout.zeal.co/), ideally from
-[GitHub repo](https://github.com/leadedge/Spout2). UltraGrid expects headers to be
-inside `SpoutSDK` subdirectory.
+For SPOUT you will need **patched** [SPOUT](https://spout.zeal.co/) with [this patch](https://github.com/MartinPulec/Spout2/commit/26571494d068e696e789c413ab9861da31734098) as of 17th Feb '26. It is recommended to take the code from the 
+[official GitHub repo](https://github.com/leadedge/Spout2) and patch it, however (not using the [MartinPulec/Spout2](https://github.com/MartinPulec/Spout2) where is the patch directly, because I rebase it onto upstream seldom if ever).
 
-Recommended instructions how to build and install SPOUT library for UltraGrid build with MSYS can be found
-[in this UltraGrid GitHub CI script](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/Windows/install_spout.sh).
+The CI build script used by UltraGrid official builds is
+[here](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/Windows/install_spout.sh).
+It assumes that the _SpoutLibrary.lib_, _SpoutLibrary.dll_ and _SpoutLibrary.h_ are in compiler search path.
 
 ## NDI
 
