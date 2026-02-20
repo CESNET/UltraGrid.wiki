@@ -104,8 +104,8 @@ without needing a superuser permissions. Available versions for
   - **continuous** -
     [UltraGrid-continuous-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.AppImage)
      - **alternative** builds, eg. compiled against glibc 2.17 or supporting Kepler GPUs for **nvenc** can be obtained [here](https://ces.net/UltraGridAltBuilds).
-  - version **1.10.2** -
-    [UltraGrid-1.10.2-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.10.2/UltraGrid-1.10.2-x86_64.AppImage)
+  - version **1.10.3** -
+    [UltraGrid-1.10.3-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.10.3/UltraGrid-1.10.3-x86_64.AppImage)
   - version **1.10** -
     [UltraGrid-1.10-x86\_64.AppImage](https://github.com/CESNET/UltraGrid/releases/download/v1.10/UltraGrid-1.10-x86_64.AppImage)
   - version **1.9** -
@@ -139,7 +139,7 @@ If you see something like this:
 
 That means that your distribution is no longer supported with binary builds (but you might still be able to compile UltraGrid from sources!)
 
-Latest continuous (related to the date of testing) and AppImage v1.10.2 is **compatible** (tested - testcard+libavcodec+SDL, GUI) with (last checked 2026-01-21):
+Latest continuous (related to the date of testing) and AppImage v1.10.2 (for v1.10.3 see below) is **compatible** (tested - testcard+libavcodec+SDL, GUI) with (last checked 2026-01-21):
 
   - **Alma** Linux 10
   - **Arch Linux**
@@ -147,6 +147,10 @@ Latest continuous (related to the date of testing) and AppImage v1.10.2 is **com
   - **Fedora** 43
   - **openSUSE** Tumbleweed
   - **Ubuntu** 22.04, 24.04, 25.10
+
+The current version **1.10.3** was not re-tested but there has not been
+any disrupting changes that should have change the compatibility (except
+of the changes in external libraries).
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested. All distributions except Arch Linux are tested using a live medium (most common version used if multiple options, eg. _KDE_ for openSUSE).
 
@@ -182,8 +186,8 @@ There exists an [AUR repository for UltraGrid](https://aur.archlinux.org/package
 
   - **continuous build** -
     <https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-win64.zip>
-  - version **1.10.2** -
-    <https://github.com/CESNET/UltraGrid/releases/download/v1.10.2/UltraGrid-1.10.2-win64.zip>
+  - version **1.10.3** -
+    <https://github.com/CESNET/UltraGrid/releases/download/v1.10.3/UltraGrid-1.10.3-win64.zip>
   - version **1.10** -
     <https://github.com/CESNET/UltraGrid/releases/download/v1.10/UltraGrid-1.10-win64.zip>
   - version **1.9** -
@@ -218,7 +222,7 @@ for more details and tutorial.
     - also current build, intended systems with older macOS versions
     (**10.12+**)
     - as the build is not notarized (possible from 10.15), you'll need to [explicitly allow the application](Media/macos-allow-unidentified.png)
-  - version **1.10.2** (21st Jan 2026) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.10.2/UltraGrid-1.10.2-arm64.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.10.2/UltraGrid-1.10.2-x86_64.dmg)
+  - version **1.10.3** (20th Feb 2026) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.10.3/UltraGrid-1.10.3-arm64.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.10.3/UltraGrid-1.10.3-x86_64.dmg)
     - requires macOS **15** for x86_64 and **14** for arm64
   - version **1.10** (14th Nov 2025) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.10/UltraGrid-1.10-arm64.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.10/UltraGrid-1.10-x86_64.dmg)
     - requires macOS **13** for x86_64 and **14** for arm64
@@ -239,9 +243,9 @@ for more details and tutorial.
 
 ## Latest stable release
 
-  - version **1.10.2** (released 21th Jan 2026)
-    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.10.2.tar.gz),
-    [zip](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.10.2.zip))
+  - version **1.10.3** (released 20th Feb 2026)
+    ([tar.gz](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.10.3.tar.gz),
+    [zip](https://github.com/CESNET/UltraGrid/archive/refs/tags/v1.10.3.zip))
 
 ## Older versions
 
