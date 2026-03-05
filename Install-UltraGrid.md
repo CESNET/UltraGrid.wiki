@@ -20,6 +20,7 @@ either source release or binary packages suitable for your system.
     + [Arch Linux](#arch-linux)
   * [Windows binaries](#windows-binaries)
   * [macOS binaries](#macos-binaries)
+  * [Alternative builds](#alternative-builds)
 - [Source](#source)
   * [Latest stable release](#latest-stable-release)
   * [Older versions](#older-versions)
@@ -207,12 +208,6 @@ There exists an [AUR repository for UltraGrid](https://aur.archlinux.org/package
 
 ## macOS binaries
 
-For version 1.5 and below, it is necessary to allow to open apps from
-unidentified developers on macOS. This requires additional steps on
-macOS 10.15 Catalina. See
-<https://www.geekrar.com/how-to-allow-third-party-apps-install-on-macos-catalina/>
-for more details and tutorial.
-
   - **continuous build**
     [arm64](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-arm64.dmg)
     | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-continuous-x86_64.dmg)
@@ -221,7 +216,6 @@ for more details and tutorial.
     [UltraGrid-nightly-alt.dmg](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-nightly-alt.dmg)
     - also current build, intended systems with older macOS versions
     (**10.12+**)
-    - as the build is not notarized (possible from 10.15), you'll need to [explicitly allow the application](Media/macos-allow-unidentified.png)
   - version **1.10.3** (20th Feb 2026) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.10.3/UltraGrid-1.10.3-arm64.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.10.3/UltraGrid-1.10.3-x86_64.dmg)
     - requires macOS **15** for x86_64 and **14** for arm64
   - version **1.10** (14th Nov 2025) [amd64](https://github.com/CESNET/UltraGrid/releases/download/v1.10/UltraGrid-1.10-arm64.dmg) | [x86_64](https://github.com/CESNET/UltraGrid/releases/download/v1.10/UltraGrid-1.10-x86_64.dmg)
@@ -238,6 +232,10 @@ for more details and tutorial.
     [UltraGrid-1.4.dmg](https://github.com/CESNET/UltraGrid/releases/download/v1.4/UltraGrid-1.4.dmg)
   - version **1.3** (23rd Dec 2014)
     [UltraGrid-1.3-OSX.dmg](https://github.com/CESNET/UltraGrid/releases/download/v1.3/UltraGrid-1.3-OSX.dmg)
+
+## Alternative builds
+
+See <https://ces.net/UltraGridAltBuilds> for builds targetting old systems no longer officially supported (macOS 10.12-10.14, old Linuxes, NVENC acceleration for NVidia Kepler cards).
 
 # Source
 
