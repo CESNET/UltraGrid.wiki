@@ -1,4 +1,4 @@
-The macOS builds for older systems (alternative) as can be downlowded from [here](https://github.com/CESNET/UltraGrid/wiki/Install-UltraGrid#macos-binaries) or [GitHub continuous releases](https://github.com/CESNET/UltraGrid/releases/tag/continuous) are not signed. Therefore you can get this error when trying to open it for the first time:
+The macOS builds for older systems (alternative) as can be downlowded from [here](https://ces.net/UltraGridAltBuilds) are not signed. Therefore you can get this error when trying to open it for the first time:
 
 ![macOS unidentified developer warning](Media/macos-unidentified-warn.png)
 
