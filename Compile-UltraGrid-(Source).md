@@ -200,12 +200,11 @@ git clone --depth 1 https://github.com/aja-video/libajantv2.git
 
 Compile:
 ```     
-export MACOSX_DEPLOYMENT_TARGET=10.13 # needed only for arm64 mac
 cmake -DAJANTV2_DISABLE_DEMOS=ON  -DAJANTV2_DISABLE_DRIVER=ON \
         -DAJANTV2_DISABLE_TOOLS=ON  -DAJANTV2_DISABLE_TESTS=ON \
         -DAJANTV2_DISABLE_PLUGINS=ON  -DAJANTV2_BUILD_SHARED=ON \
         -DCMAKE_BUILD_TYPE=Release -Blibajantv2/build -Slibajantv2
-cmake --build libajantv2/build --config Release -j "$(nproc)"
+cmake --build libajantv2/build --config Release -j "$(getconf NPROCESSORS_ONLN)"
 ```
 
 Then install it:
