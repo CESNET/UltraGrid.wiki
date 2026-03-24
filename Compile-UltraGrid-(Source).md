@@ -271,7 +271,7 @@ SDK](http://bluefish444.com/support/downloads.html) for in your system.
 Extract the archive and then execute following command in extracted
 directory:
 
-`cd apis/BlueVelvetC/lin`  
+`cd BlueVelvetC/lin`  
 `make install`  
 
 Then export path to the the SDK directory, eg.:
