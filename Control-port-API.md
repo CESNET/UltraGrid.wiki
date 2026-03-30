@@ -199,10 +199,6 @@ Further commands will work on sender only and should not be send to receiver or 
 
 #### Receiver
 
-* set port for receiving video (audio)
-
-    `receiver-port <RXport>|<videoRXport>:<audioRXport>`
-
 * set AV delay in ms (positive - audio is delayed, negative - video is delayed
 
     `av-delay <delay>`
