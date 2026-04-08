@@ -181,9 +181,8 @@ audio.sender.filter.data[0] 5000
 
 #### Sender
 
-* restart stream SSRC (both audio and video):
-
-    `reset-ssrc`
+* `reset-ssrc` was removed 8th Apr '26
+    
 
 Further commands will work on sender only and should not be send to receiver or combined sender/receiver:
     
