@@ -569,42 +569,6 @@ to 2015.08.07). If you install it, you can reconfigure ultragrid with:
 
 `--enable-rtsp-server --with-live555=/usr/local`
 
-## SAGE
-
-### Setup SAGE
-
-If you have a working version of SAGE client already present on your
-computer, you can link it with Ultragrid upon configuration. Otherwise
-you can download and compile it using the manual below.
-
-#### Configuring UltraGrid with SAGE suppport
-
-You can configure UltraGrid to use SAGE client library by adding the
-parameter *--with-sage=\<path\>* to the configuration script of
-ultragrid:
-
-`./configure --with-sage=/home/sageuser/sage3.0`
-
-#### Compiling SAGE client
-
-To compile a SAGE client, download it from
-[here](http://www.sagecommons.org/resources/for-developers/) and save it
-to the UltraGrid root directory.
-
-**Note:** Since UltraGrid has the name pre-set statically, make sure the
-directory you created is named "sage3.0". The other option is to use
-*--with-sage=\<dir\>*
-
-Enter the directory and compile SAGE library:
-
-`cd sage3.0 && make`
-
-### Running
-
-To be able to use the SAGE display, you need to run from a directory,
-where is placed SAGE application configuration file. The configuration
-file must be named “`ultragrid.conf`”.
-
 ## Syphon
 
 On OS X, you can compile in support for Syphon by downloading and
