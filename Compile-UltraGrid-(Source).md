@@ -175,7 +175,8 @@ _Not all_ modules are listed, also dependencies for some modules are straightfor
 | [Syphon](#syphon) | | | | | |
 | swmix | gl | libgl1-mesa-dev | | | |
 | UYVY | CUDA | nvidia-cuda-toolkit | | | |
-| Vulkan | vulkan sdl2 | libvulkan-dev libsdl2 | vulkan-loader-devel SDL2-devel | | no |
+| vMix | libomtnet (libomt libvmx) | | | see CI for build/install | |
+| Vulkan | vulkan sdl2\|sdl3 | libvulkan-dev libsdl2\|libsdl3 | vulkan-loader-devel SDL2-devel\|SDL3-devel | | no |
 | V4L2 | (libv4lconvert) | (libv4l-dev) | (libv4l-devel) | libv4lconvert dependency is optional | |
 | zfec (Reed-Solomon) | - | python(3)-zfec or src | - | checks python-zfec or `/usr[/local]/src/zfec` | no |
 | DRM display | libdrm | libdrm-dev | libdrm-devel | | no |
