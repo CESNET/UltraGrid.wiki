@@ -80,13 +80,11 @@ where 65549 is QT's card index obeyed by calling uv -d quicktime:help
 
 **Note:** For DeckLink card we recommend to use DeckLink API instead of QuickTime, although both work (QuickTime capture doesn't currently support tiled video).
 
-### 4K SW displays - SDL, OpenGL, SAGE
+### 4K SW displays - SDL, OpenGL
 
 `uv -d sdl -M tiled-4K`
 
 `uv -d gl -M tiled-4K`
-
-`uv -d sage -M tiled-4K`
 
 If using SDL under Mac OS X, it is recommended to run binary from application bundle. This way of running UltraGrid is recommended to use everytime:
 

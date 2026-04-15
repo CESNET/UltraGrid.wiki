@@ -15,7 +15,7 @@ Features
 -   **OpenGL** and **SDL** software displays
 -   *CUDA* accelerated **JPEG** compression, low-complexity GPU accelerated **DXT** compression, support for **Comprimato J2K** codec
 -   **FFmpeg**-backed compressions (i.a. **H.264**/**HEVC**) including HW acceleration, **CineForm**
--   **Syphon**, **SPOUT**, **NDI<sup>®</sup>**<sup>[1]</sup> and **SAGE** support
+-   **Syphon**, **SPOUT** and **NDI<sup>®</sup>**<sup>[1]</sup>support
 -   Support for various [[SDI and HDMI cards|Tested-cards]] (**AJA**, **BlackMagic**, **BlueFish444**, **Deltacast**, **DVS**, **XIMEA**), generic capture APIs (**DirectShow**, **AVFoundation**, **V4L2**), and computer screen capture
 -   Support for **system audio**, **JACK** or **SDI**-embedded sound
 -   uncompressed (PCM) or compressed audio transmission - subset of **FFmpeg**-backed compressions available - i.a. _OPUS_, _FLAC_, _A/u-law_ or _MP3_

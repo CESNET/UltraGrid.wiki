@@ -223,7 +223,6 @@ corresponding sections:
   - [Recording and Playback](Recording-and-Playback "wikilink")
   - [Reflector settings](Reflector-settings "wikilink")
   - [RTSP Server, SDP](RTSP-Server,-SDP "wikilink")
-  - [SAGE Settings](SAGE-Settings "wikilink")
   - [Screen Capture](Screen-Capture "wikilink")
   - [Spout and Syphon](Spout-and-Syphon "wikilink")
   - [Stereoscopic 3D Video

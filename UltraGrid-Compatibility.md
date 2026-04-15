@@ -21,7 +21,6 @@ Codecs
 | DeckLink  | yes  | yes            | yes  | yes       | t.t. v210 |
 | DVS       | no   | yes            | no   | no        | yes       |
 | QuickTime | yes  | yes            | yes  | yes       | yes       |
-| SAGE      | yes  | yes            | yes  | t.t. UYVY | t.t. UYVY |
 | SDL       | yes  | yes            | yes  | t.t. UYVY | t.t. UYVY |
 | OpenGL    | yes  | yes            | yes  | t.t. UYVY | t.t. UYVY |
 ||
