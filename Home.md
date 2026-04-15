@@ -12,13 +12,16 @@ Features
 -   As low as **83ms** end-to-end latency
 -   Support for various video standards (**PAL/NTSC**, **HD**, **2K**, **4K** - both tiled and untiled)
 -   Runs on **macOS**, **Windows**, and various **Linux** distributions, shipped with a cross-platform **GUI**
--   **OpenGL** and **SDL** software displays
+-   **OpenGL**, **SDL** and **Vulkan** software displays
 -   *CUDA* accelerated **JPEG** compression, low-complexity GPU accelerated **DXT** compression, support for **Comprimato J2K** codec
--   **FFmpeg**-backed compressions (i.a. **H.264**/**HEVC**) including HW acceleration, **CineForm**
--   **Syphon**, **SPOUT** and **NDI<sup>®</sup>**<sup>[1]</sup>support
+-   **FFmpeg**-backed compressions (i.a. **H.264**/**HEVC**/**AV1**)
+including HW acceleration, **CineForm**, **SVT-JPEG-XS**
+-   **Syphon**, **SPOUT**, **NDI<sup>®</sup>**<sup>[1]</sup> and **vMix** support
 -   Support for various [[SDI and HDMI cards|Tested-cards]] (**AJA**, **BlackMagic**, **BlueFish444**, **Deltacast**, **DVS**, **XIMEA**), generic capture APIs (**DirectShow**, **AVFoundation**, **V4L2**), and computer screen capture
 -   Support for **system audio**, **JACK** or **SDI**-embedded sound
--   uncompressed (PCM) or compressed audio transmission - subset of **FFmpeg**-backed compressions available - i.a. _OPUS_, _FLAC_, _A/u-law_ or _MP3_
+-   uncompressed (PCM) or compressed audio transmission - subset of
+**FFmpeg**-backed compressions available - i.a. _AAC_, _OPUS_, _FLAC_,
+_A/u-law_ or _MP3_
 -   **3D** support, **encryption** support, **10/12 bit** depth video support (including *RGB* and *4:4:4* subsampling)
 -   Flexible [RTP-based format](http://www.sitola.cz/files/4K-packet-format.pdf) for up to 8K video or standard **SDP**/**RTSP** source
 -   Support for **multicast**, included **packet reflectors** for application-level multi-point distribution
