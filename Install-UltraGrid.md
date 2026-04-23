@@ -155,14 +155,19 @@ of the changes in external libraries).
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested. All distributions except Arch Linux are tested using a live medium (most common version used if multiple options, eg. _KDE_ for openSUSE).
 
-Neither current version runs on:
+The occasionally rebuilt [alternative Linux AppImage](
+https://ces.net/UltraGridAltBuildsDl?path=%2F&files=UltraGrid-glibc2.28-x86_64.AppImage)
+built with **AlmaLinux 8** requires at least _glibc_ 2.28 and should
+work on:
+  - RHEL 8 and 9 compatible distros like **Alma Linux** or **Rocky Linux**
+  - **Debian** 10 and 11
+
+Neither binary version runs on (but it may be possible to compile from
+sources):
 
   - **Alpine** Linux
-  - **CentOS** 7 and 8, **Alma/Rocky** Linux 8.x and 9.x ([alternative builds](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) work)
-  - **Debian** 10, 11 (the above alternative build should work)
-  - in general _any_ distribution with _glibc < 2.35_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch))
-
-The occasionally rebuild [alternative AppImage](https://github.com/CESNET/UltraGrid/releases/download/continuous/UltraGrid-alt-glibc2.17-x86_64.AppImage) is built with **CentOS 7** and requires at least _glibc_ 2.17.
+  - **RHEL** 7 and below
+  - in general _any_ distribution with _glibc < 2.28_ (can be verified eg. on [DistroWatch](https://distrowatch.com/search.php?pkg=glibc&relation=less&pkgver=2.26&distrorange=InLatest#pkgsearch))
 
 #### ARM
 
