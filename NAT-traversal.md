@@ -36,7 +36,7 @@ _Advantage of this approach is that both peers can be behind NAT._
 If _one side has a public IP address_, it can act as a server. In this mode it awaits for a connection from a receiver and sends data _in a response_, which should pass through NAT and even a firewall (depending on configuration). This obviously makes sense only if the peer behind NAT wants to receive the stream (otherwise no special handling is needed).
 
 Current limitations:
-1. As soon as the "connection" is established, receiver cannot be changed (the server sends to the receiver until stopped).
+1. <del>As soon as the "connection" is established, receiver cannot be changed (the server sends to the receiver until stopped).</del> Since the update in May 2026 (UG version after v1.10), it doesn't hold - client can be restarted or even change location **but** only if only one client is active at the time (see the next point).
 2. Multiple clients are not supported.
 
 Usage:
