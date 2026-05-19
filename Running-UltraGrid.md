@@ -229,7 +229,7 @@ corresponding sections:
     Settings](Stereoscopic-3D-Video-Settings "wikilink")
   - [SW Video Mix](SW-Video-Mix "wikilink")
   - [Traffic shaping](Traffic-shaping "wikilink")
-  - [Video Postprocessors](Video-Postprocessors "wikilink")
+  - [Video Filters](Video-Filters "wikilink")
   - [Video Switcher](Video-Switcher "wikilink")
   - [Videoconferencing Mode](Videoconferencing-Mode "wikilink")
 
