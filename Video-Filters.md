@@ -1,6 +1,6 @@
 This page is commom for both **video postprocessors** (receiver) and
 **capture filters** (sender). Although both classes are implemented
-separately, most of the filters is shared (can be used) as both capture
+separately, most of the filters is shared and can be used both as capture
 filter and video postprocessor.
 
 Video postprocessors can modify incoming video in several ways. Example
@@ -8,7 +8,7 @@ usage is following:
 
 `uv -p <postprocessor> -d gl`
 
-Eg.
+Eg.;
 
 `uv -p "text:My text"`
 
@@ -25,7 +25,9 @@ uv -p help
 ```
 
 For individual modules, it is advisable to look directly to the module
-command-line documentation, this page is meant merely as an overview.
+command-line documentation, this page is meant merely as an overview, eg.:
+
+`uv -F add_frame:help`
 
 Available filters:
 
@@ -62,8 +64,9 @@ Available filters:
 - [text](#text)
 
 add_frame
---------
-**TODO**
+---------
+
+Use for frame stuffing, eg. _25p->50p_ or _50p->60p_
 
 Although both CF and VOPP name the same, those are actually separate
 implementations.
@@ -71,7 +74,8 @@ implementations.
 
 blank (capture filter only)
 ---------------------------
-**TODO**
+
+Clears the input with a single color.
 
 border
 ------
@@ -88,111 +92,168 @@ Creates 8 pixel red border.
 
 change_pixfmt
 -------------
-**TODO**
+
+pixel format change
 
 color
 -----
-**TODO**
+
+**[development only]** Computes central color statistic (print on console).
 
 crop
 ----
-**TODO**
+
+frame cropping
 
 deinterlace
 -----------
-**TODO**
+
+simple linear deinterlace (blend) -> from 50i makes 25p (no temporal
+change, except of both fields are presnted at one time)
 
 deinterlace_blend
 -----------------
-**TODO**
+
+alias for **deinterlace** (pp only)
 
 deinterlace_bob
 ---------------
-**TODO**
+
+field doubler - every field line is doubled, achieves 50p from 50i
+
+correlates with: **deinterlace_linear**, **double_framerate**
 
 deinterlace_linear
 ------------------
-**TODO**
+
+deinterlacer doubles every field to full resolution by interpolating missing lines
+
+correlates with: **deinterlace_bob**, **double_framerate**
 
 delay (pp only)
 ---------------
-**TODO**
+
+Delays incomming video frame by given number of seconds or frames.
+
+The granularity is adjusted to multpiles of frames, so no slight timing adjustnment
+like 10 ms possible. This can be achieved with `--audio-delay -10` instead, anyways.
 
 double_framerate
 ----------------
-**TODO**
+
+linear deinterlace but combining temporarily fields producing 50p signal from 50i
+
+may be combined with blending when `:d` option added
+
+correlates with: **deinterlace_bob**, **deinterlace_linear**
 
 dummy
 -----
-**TODO**
+
+dummy (pass) filter
 
 every
 -----
-**TODO**
+
+drops evern **nth** frame, a fraction may be given
+
+This can be eg used for 60p->50p or 60p->30p conversion.
+
+related: **every**
 
 flip
 ----
-**TODO**
+
+vertical flip
 
 gamma
 -----
-**TODO**
+
+image gamma manipulation
 
 grayscale
 ---------
-**TODO**
+
+makes the image grayscale
 
 interlace
 ---------
-**TODO**
+
+creates interlaced picture form progressive by dropping lines, eg. 50p->50i
 
 interlaced_3d (pp only)
 -----------------------
-**TODO**
+
+merges left and right eye into line-interleaved 3D
 
 logo (capture filter only)
 --------------------------
-**TODO**
+
+draws PAM (with alpha) over the video
 
 matrix
 ------
-**TODO**
+
+do matrix operation on pixel triplet
 
 matrix2
 -------
-**TODO**
+
+do matrix operation on YCbCr color spaces, namely conversion between
+color spaces (601 to 709 or similar)
 
 mirror
 ------
-**TODO**
+
+horizontal picture mirror
 
 noise (capture filter only)
 ---------------------------
-**TODO**
+
+add white noise to the image
+
+Mostly for development.
 
 override_prop
 -------------
-**TODO**
+
+Override the video preferences without altering the data.
+
+Use with caution - mostly useful eg to change interlaced/progressive scan.
 
 rate_limit (capture filter only)
 --------------------------------
-**TODO**
+
+Rate limts the video frame, eg. if received frame arives earlier than
+its frame time, it is dropped.
+
+relates to: **every**
 
 resize
 ------
-**TODO**
+
+resize image using OpenCV
+
+supported pixel formats: **RGB**, **RGBA**, **I420**, **UYVY**, **YUYV**, **RG48**
 
 scale
 -----
-**TODO**
+
+resize image using OpenGL (only RGB and UYVY)
 
 split
 -----
-**TODO**
+
+splits image into multiple tiles
+
+There are just special use cases for this - eg. split side-by-side 3D
+(or top-bottom) or eg. split to tiles to allow parallel compression if
+the codec scales poorly.
 
 temporal_3d
 -----------
-**TODO**
+
+combines 2 temporarily interleaved 3D frames (eyes) into single, 2 tile stream
 
 text
 ----
