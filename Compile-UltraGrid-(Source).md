@@ -192,7 +192,7 @@ yourself.
 
 ## AJA
 
-see also the corresponding [CI script](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/install-common-deps.sh)
+see also the corresponding [CI script](https://github.com/CESNET/UltraGrid/blob/master/.github/scripts/install-common-deps.sh) (function _install_aja_)
 
 Get the [libajantv2](https://github.com/aja-video/libajantv2) source codes, eg.:
 ```
