@@ -36,7 +36,7 @@ There is also a extra section dedicated [GUI compilation](#gui).
 
 In general, a working _build environment_ including a **C** and **C++** compiler and **make**+**pkg-config**/**pkgconf** is requested. **POSIX shell** is also required to run the _configure_ script. Also _autotools_ (autoconf, automake) are strongly recommended to be able to generate the _configure_ script if not present (only in releases).
 
-Compiler with decent **C23** and **C++17** support is required. The required extent is currently fulfilled with at least **GCC 11** or **Clang 13** but not eg. with **MSVC**, which still doesn't support full extent of _C99_.
+Compiler with decent **C23** and **C++23** support is required. The required extent is currently fulfilled with at least **GCC 11** or **Clang 13** but not eg. with **MSVC**, which still doesn't support full extent of _C99_.
 
 **Pthread** library is also needed.
 
