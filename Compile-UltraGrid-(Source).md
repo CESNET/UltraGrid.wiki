@@ -15,6 +15,7 @@ There is also a extra section dedicated [GUI compilation](#gui).
     + [CUDA](#cuda)  
   * [macOS prerequisites](#macos-prerequisites)
   * [Linux prerequisites](#linux-prerequisites)
+    + [Docker build](#docker-build)
 - [Modules](#modules)
 - [Compiling UltraGrid](#compiling-ultragrid)
   * [Cross-compile (for Windows on Linux)](#cross-compile-for-windows-on-linux)
@@ -132,6 +133,12 @@ script), you also need:
 and of course if you are cloning from GIT:
 
 `sudo apt install git`
+
+### Docker build
+
+You can also use a Docker environment [here](https://github.com/MartinPulec/UltraGrid-build-scripts/blob/master/alma8_docker/README.md) (using _AlmaLinux 8_) for the build. This will allow you deterministic UG build without altering running system.
+
+This environment is used to create Linux alternative build [here](https://ces.net/UltraGridAltBuilds) (with "_glibc_" in name).
 
 # Modules
 
