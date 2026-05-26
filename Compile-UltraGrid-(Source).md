@@ -136,7 +136,7 @@ and of course if you are cloning from GIT:
 
 ### Docker build
 
-You can also use a Docker environment [here](https://github.com/MartinPulec/UltraGrid-build-scripts/blob/master/alma8_docker/README.md) (using _AlmaLinux 8_) for the build. This will allow you deterministic UG build without altering running system.
+You can also use a Docker environment [here](https://github.com/MartinPulec/UltraGrid-build-scripts/blob/master/alma8_docker) (using _AlmaLinux 8_) for the build. This will allow you deterministic UG build without altering running system.
 
 This environment is used to create Linux alternative build [here](https://ces.net/UltraGridAltBuilds) (with "_glibc_" in name).
 
