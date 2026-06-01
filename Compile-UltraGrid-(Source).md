@@ -37,9 +37,11 @@ There is also a extra section dedicated [GUI compilation](#gui).
 
 In general, a working _build environment_ including a **C** and **C++** compiler and **make**+**pkg-config**/**pkgconf** is requested. **POSIX shell** is also required to run the _configure_ script. Also _autotools_ (autoconf, automake) are strongly recommended to be able to generate the _configure_ script if not present (only in releases).
 
-Compiler with decent **C23** and **C++23** support is required. The required extent is currently fulfilled with at least **GCC 11** or **Clang 13** (targetting at least _macOS 10.15_, _AlmaLinux 8_ or _Windows 11_) but not eg. with **MSVC**, which still doesn't support full extent of _C99_.
+Compiler with decent **C23** and **C++23** support is required. The required extent is currently fulfilled with at least **GCC 11** or **Clang 13** but not eg. with **MSVC**, which still doesn't support full extent of _C99_.
 
-**Pthread** library is also needed.
+As for OS versions at least _macOS 10.15_, _AlmaLinux 8_ and  _Windows 11_ is assumed – this has implications mainly for eg. _libc_ that is not distributed with UltraGrid but version from system is taken (in case of alma8 it means glibc 2.28).
+
+POSIX systems are assumed, which is in MSW handled with MSYS2 environment + '''winpthreads'''. Other systems like BSDs or musl-based Linuxes are not officially supported but we seldom try to compile on those so feel free to ask for support if interested.
 
 ## Windows prerequisites
 
