@@ -39,9 +39,9 @@ In general, a working _build environment_ including a **C** and **C++** compiler
 
 Compiler with decent **C23** and **C++23** support is required. The required extent is currently fulfilled with at least **GCC 11** or **Clang 13** but not eg. with **MSVC**, which still doesn't support full extent of _C99_.
 
-_macOS 10.15_, _AlmaLinux 8_ or  _Windows 11_ is assumed at least – this has implications eg. for _libc_ that is not distributed with UltraGrid but version from system is taken (in case of alma8 it means glibc 2.28).
+_macOS 10.15_, _AlmaLinux 8_ or  _Windows 11_ is assumed at least – this has implications eg. for _libc_ that is not distributed with UltraGrid but version from system is taken (in case of alma8 it means _glibc 2.28_).
 
-POSIX systems are assumed, which is in MSW handled with MSYS2 environment + '''winpthreads'''. Other systems like BSDs or musl-based Linuxes are not officially supported but we seldom try to compile on those so feel free to ask for support if interested.
+POSIX systems are assumed, which is in MSW handled with MSYS2 environment + **winpthreads**. Other systems like BSDs or musl-based Linuxes are not officially supported but we seldom try to compile on those so feel free to ask for support if interested.
 
 ## Windows prerequisites
 
