@@ -125,16 +125,20 @@ For bundling, a tool called **dylibbundler** is recommended:
 For Linux build you generally need working build environment, eg. for
 Debian/Ubuntu:
 
-`sudo apt install build-essential`
+`sudo apt install build-essential pkgconf # Ubuntu, Debian`
 
 To be able to build from GIT (that doesn't have generated configure
 script), you also need:
 
-`sudo apt install autoconf automake libtool pkgconf # Ubuntu, Debian`
+`sudo apt install autoconf automake`
 
 and of course if you are cloning from GIT:
 
 `sudo apt install git`
+
+A **decently recent** compiler is required. Old distributions use to ship _GCC_ versions
+fixed to the time when that version was released. In case of enterprise distributions it may not be sufficient.
+In this case, it is recommended to look for for the most **current Clang** shipped.
 
 ### Docker build
 
