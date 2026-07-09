@@ -119,7 +119,7 @@ You can get list of available codecs with `uv --audio-codec help`. This
 parameter has also additional options like changing sample rate of the
 audio.
 
-Recommended codec for most use cases is _Opus_. It is preferred over FFmpeg native AAC endoder because it provides better quality (see [1],[2]). Somehow better than the native encoder is _FDK AAC_, but you'd need to have _custom FFmpeg_ with FDK AAC enabled. Anyways, Opus also defeats the best AAC encoder from Apple ([3],[4]), while _fdk_aac_ scores worse ([1]).
+Recommended codec for most use cases is _Opus_. It is preferred over FFmpeg native AAC endoder because it provides better quality (see [1],[2]). Somehow better than the FFmpeg AAC encoder is _FDK AAC_, but you'd need to have _custom FFmpeg_ with FDK AAC enabled. Anyways, Opus also defeats the best AAC encoder from Apple ([3],[4]), while _fdk_aac_ scores worse ([1]).
 
 [1]: https://trac.ffmpeg.org/wiki/Encode/HighQualityAudio
 [2]: https://superuser.com/questions/1610747/is-fdk-aac-still-better-than-ffmpegs-native-aac-encoder
