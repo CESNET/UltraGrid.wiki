@@ -140,16 +140,17 @@ If you see something like this:
 
 That means that your distribution is no longer supported with binary builds (but you might still be able to compile UltraGrid from sources!)
 
-Latest continuous (related to the date of testing) and AppImage v1.10.2 (for v1.10.7 see below) is **compatible** (tested - testcard+libavcodec+SDL, GUI) with (last checked 2026-01-21):
+Latest continuous (related to the date of testing) and AppImage v1.10.2 (for v1.10.7 see below) is **compatible** (tested - testcard+libavcodec+SDL, GUI) with (last checked 2026-01-21 unless stated otherwise):
 
   - **Alma** Linux 10
   - **Arch Linux**
   - **Debian** 12, 13
-  - **Fedora** 43
+  - **Fedora** 43, 44<b>¹</b>
   - **openSUSE** Tumbleweed
-  - **Ubuntu** 22.04, 24.04, 25.10
+  - **Ubuntu** 22.04, 24.04, 25.10, 26.04<b>¹</b>
 
-The current version **1.10.7** was not re-tested but there has not been
+The current version **1.10.7** was re-tested only on new distributions
+marked with <b>¹</b> on 21 Jul '26. For the others, there has not been
 any disrupting changes that should have change the compatibility (except
 of the changes in external libraries).
 
