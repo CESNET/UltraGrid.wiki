@@ -155,9 +155,10 @@ of the changes in external libraries).
 
 For rolling-release distributions (Arch, OpenSUSE Tumbleweed) the latest (relative to date of the test) version was tested. All distributions except Arch Linux are tested using a live medium (most common version used if multiple options, eg. _KDE_ for openSUSE).
 
+The regular continuous build require _glibc_ at least 2.35 as present in Ubuntu 22.04.
 The occasionally rebuilt [alternative Linux AppImage](
 https://ces.net/UltraGridAltBuildsDl?path=%2F&files=UltraGrid-glibc2.28-x86_64.AppImage)
-built with **AlmaLinux 8** requires at least _glibc_ 2.28 and should
+built with **AlmaLinux 8** runs on _glibc_ 2.28 and higher and should
 work on:
   - RHEL 8 and 9 compatible distros like **Alma Linux** or **Rocky Linux**
   - **Debian** 10 and 11
