@@ -174,6 +174,7 @@ _Not all_ modules are listed, also dependencies for some modules are straightfor
 | JACK transport | jack | libjack-jackd2-dev | jack-audio-connection-kit-devel | | |
 | JPEG to DXT | CUDA libgpujpeg | nvidia-cuda-toolkit (libgpujpeg not available in Ubuntu repositories) | | | |
 | [Libavcodec](#libavcodec) | libavcodec libavutil | libavcodec-dev libavutil-dev | ffmpeg-devel | | |
+| MPEG TS | [libmpeg](https://github.com/kierank/libmpegts) |  |  | | in &lt;UG&gt;/ext-deps/ <details><code>git submodule update --init</code></details>|
 | [NDI](Compile-UltraGrid-\(Source\)#ndi "wikilink") | [NDI SDK](https://www.newtek.com/ndi/sdk/) headers | | | expects headers in common path⁴ | yes |
 | OpenSSL \| wolfSSL | crypto (OpenSSL) \| wolfssl | libssl-dev \| wolfssl-dev | openssl-devel | | |
 | [Portaudio](#portaudio) | portaudio-2.0 | portaudio19-dev | portaudio-devel | | |
