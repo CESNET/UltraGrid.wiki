@@ -37,7 +37,7 @@ There is also a extra section dedicated [GUI compilation](#gui).
 
 In general, a working _build environment_ including a **C** and **C++** compiler and **make**+**pkg-config**/**pkgconf** is required.
 
-Compiler with decent **C23** and **C++23** support is required. The required extent is currently fulfilled with at least both **GCC 11** (Ubuntu 22.04) and **Clang 17** (macOS 15) but not eg. with **MSVC**, which still doesn't support full extent of _C99_.
+Compiler with decent **C23** and **C++23** support is required. The required extent is currently fulfilled with at least **GCC 11** <!--Ubuntu 22.04--> or **Clang 17** <!--macOS 15; 21 is last supported via MP in 10.15--> but not eg. with **MSVC**, which still doesn't support full extent of _C99_.
 <!--
 
 _macOS 10.15_, _AlmaLinux 8_ or  _Windows 11_ is assumed at least – this has implications eg. for _libc_ that is not distributed with UltraGrid but version from system is taken (in case of alma8 it means _glibc 2.28_).
