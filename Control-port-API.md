@@ -35,9 +35,9 @@
 
 Usage:
 
-    --control-port <port>[:s|:c][:ipv6][:global]
+    --control-port <port>[:server|:client][:ipv6][:global]
 
-Defines control socket port to be opened. If <b>:s</b> is appended (eg. --control-port 8000<b>:s</b>), it connects to previously opened socket on localhost as a client (<b>:c</b>, default, starts a server mode). If parameter is absent, dynamic port is opened in a server mode (number can be viewed by pressing <b>'i'</b> in UltraGrid console), the same if 0 is used as the port number.
+Defines control socket port to be opened. If <b>:c</b> (shortcut for client) is appended (eg. --control-port 8000<b>:c</b>), it connects to previously opened socket on localhost as a client (<b>:s</b>, the default, starts a server mode). If parameter is absent, dynamic port is opened in a server mode (number can be viewed by pressing <b>'i'</b> in UltraGrid console), the same if 0 is used as the port number.
 
 Other params:
 <dl>
