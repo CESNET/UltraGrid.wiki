@@ -32,12 +32,24 @@
 
 ## Command-line arguments
 ### Common (UG \& reflector)
+
+Usage:
+
+    --control-port <port>[:s|:c][:ipv6][:global]
+
+Defines control socket port to be opened. If <b>:s</b> is appended (eg. --control-port 8000<b>:s</b>), it connects to previously opened socket on localhost as a client (<b>:c</b>, default, starts a server mode). If parameter is absent, dynamic port is opened in a server mode (number can be viewed by pressing <b>'i'</b> in UltraGrid console), the same if 0 is used as the port number.
+
+Other params:
 <dl>
-<dt>--control-port &lt;port&gt;[:0|:1]</dt>
-<dd>Defines control socket port to be opened. If <b>:1</b> is appended (eg. --control-port 8000<b>:1</b>), it connects to previously opened socket on localhost as a client (<b>:0</b>, default, starts a server mode). If parameter is absent, dynamic port is opened in a server mode (number can be viewed by pressing <b>'i'</b> in UltraGrid console).</dd>
-<dt>--param control-accept-global</dt>
-<dd>Allow remote control (by default disabled).</dd>
+<dt>ipv6</dt>
+<dd>listen with IPv6 instead of default IPv4</dd>
+<dt>global</dt>
+<dd>bind on all addresses</dd>
 </dl>
+
+If none of the above 2 options is used, UG listens on **IPv4** _loopback_-only.
+
+If both **:ipv6** and **:global** is used, connection from both IPv4 and IPv6 are accepted (socket is set **V6_ONLY=0** – accepting both IPv4 and IPv6 whenever supported – unsupported eg. in OpenBSD).
 
 ### Reflector
 
